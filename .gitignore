@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+cms_clfs.db
+output/
+PUF_CLFS_CY2026_Q4V1.*
+CLFS_CY2026_Q4V1_Table.*
