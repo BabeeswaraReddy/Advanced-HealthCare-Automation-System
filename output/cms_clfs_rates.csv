@@ -1,0 +1,2244 @@
+year,hcpcs,modifier,effective_date,indicator,rate,short_description,pricing_type
+2026,0001U,,20260101,N,720.00,Rbc dna hea 35 ag 11 bld grp,National payment amount
+2026,0002M,,20260101,N,503.40,Liver dis 10 assays w/ash,National payment amount
+2026,0002U,,20260101,N,25.00,Onc clrct 3 ur metab alg plp,National payment amount
+2026,0003M,,20260101,N,503.40,Liver dis 10 assays w/nash,National payment amount
+2026,0003U,,20260101,N,950.00,Onc ovar 5 prtn ser alg scor,National payment amount
+2026,0004M,,20260101,N,79.00,Scoliosis dna alys,National payment amount
+2026,0005U,,20260101,N,760.00,Onco prst8 3 gene ur alg,National payment amount
+2026,0006M,,20260101,N,150.00,Onc hep gene risk classifier,National payment amount
+2026,0007M,,20260101,N,375.00,Onc gastro 51 gene nomogram,National payment amount
+2026,0007U,,20260101,N,114.43,Rx test prsmv ur w/def conf,National payment amount
+2026,0008U,,20260101,N,597.91,Hpylori detcj abx rstnc dna,National payment amount
+2026,0009U,,20260101,N,107.00,Onc brst ca erbb2 amp/nonamp,National payment amount
+2026,0010U,,20260101,N,427.26,Nfct ds strn typ whl gen seq,National payment amount
+2026,0011M,,20260101,N,760.00,Onc prst8 ca mrna 12 gen alg,National payment amount
+2026,0011U,,20260101,N,114.43,Rx mntr lc-ms/ms oral fluid,National payment amount
+2026,0012M,,20260101,N,760.00,Onc mrna 5 gen rsk urthl ca,National payment amount
+2026,0013M,,20260101,N,760.00,Onc mrna 5 gen recr urthl ca,National payment amount
+2026,0015M,,20260101,N,1305.37,Adrnl cortcl tum bchm asy 25,National payment amount
+2026,0016M,,20260101,N,3489.63,Onc bladder mrna 219 gen alg,National payment amount
+2026,0016U,,20260101,N,163.96,Onc hmtlmf neo rna bcr/abl1,National payment amount
+2026,0017M,,20260101,N,2510.21,Onc dlbcl mrna 20 genes alg,National payment amount
+2026,0017U,,20260101,N,91.66,Onc hmtlmf neo jak2 mut dna,National payment amount
+2026,0018M,,20260101,N,640.73,Trnsplj rnl meas cd154+cll,National payment amount
+2026,0018U,,20260101,N,3002.09,Onc thyr 10 microrna seq alg,National payment amount
+2026,0019M,,20260101,N,712.40,Cv ds plasma alys prtn bmrk,National payment amount
+2026,0019U,,20260101,N,3675.00,Onc rna tiss predict alg,National payment amount
+2026,0020M,,20260101,N,2500.00,Onc cns alys 30000 dna loci,National payment amount
+2026,0021U,,20260101,N,760.00,Onc prst8 detcj 8 autoantb,National payment amount
+2026,0022U,,20260101,N,1950.00,Tgsap nsm lung neo dna&rna23,National payment amount
+2026,0023U,,20260101,N,248.51,Onc aml dna detcj/nondetcj,National payment amount
+2026,0024U,,20260101,N,34.19,Glyca nuc mr spectrsc quan,National payment amount
+2026,0025U,,20260101,N,114.43,Tenofovir liq chrom ur quan,National payment amount
+2026,0026U,,20260101,N,3600.00,Onc thyr dna&mrna 112 genes,National payment amount
+2026,0027U,,20260101,N,121.91,Jak2 gene trgt seq alys,National payment amount
+2026,0030U,,20260101,N,134.13,Rx metab warf trgt seq alys,National payment amount
+2026,0032U,,20260101,N,174.81,Comt gene,National payment amount
+2026,0034U,,20260101,N,466.17,Tpmt nudt15 genes,National payment amount
+2026,0035U,,20260101,N,540.99,Neuro csf prion prtn qual,National payment amount
+2026,0036U,,20260101,N,4780.00,Xome tum & nml spec seq alys,National payment amount
+2026,0037U,,20260101,N,3500.00,Trgt gen seq dna 324 genes,National payment amount
+2026,0038U,,20260101,N,29.60,Vitamin d srm microsamp quan,National payment amount
+2026,0039U,,20260101,N,13.74,Dna antb 2strand hi avidity,National payment amount
+2026,0040U,,20260101,N,409.90,Bcr/abl1 gene major bp quan,National payment amount
+2026,0041U,,20260101,N,17.21,B brgdrferi antb 5 prtn igm,National payment amount
+2026,0042U,,20260101,N,17.21,B brgdrferi antb 12 prtn igg,National payment amount
+2026,0043U,,20260101,N,14.86,Tbrf b grp antb 4 prtn igm,National payment amount
+2026,0044U,,20260101,N,14.86,Tbrf b grp antb 4 prtn igg,National payment amount
+2026,0045U,,20260101,N,3873.00,Onc brst dux carc is 12 gene,National payment amount
+2026,0046U,,20260101,N,407.43,Flt3 gene itd variants quan,National payment amount
+2026,0047U,,20260101,N,3873.00,Onc prst8 mrna 17 gene alg,National payment amount
+2026,0048U,,20260101,N,2919.60,Onc sld org neo dna 468 gene,National payment amount
+2026,0049U,,20260101,N,407.43,Npm1 gene analysis quan,National payment amount
+2026,0050U,,20260101,N,2916.60,Trgt gen seq dna 194 genes,National payment amount
+2026,0051U,,20260101,N,246.92,Rx mntr lc-ms/ms ur/bld 31,National payment amount
+2026,0052U,,20260101,N,33.86,Lpoprtn bld w/5 maj classes,National payment amount
+2026,0054U,,20260101,N,198.74,Rx mntr 14+ drugs & sbsts,National payment amount
+2026,0055U,,20260101,N,3240.00,Card hrt trnspl 96 dna seq,National payment amount
+2026,0058U,,20260101,N,322.96,Onc merkel cll carc srm quan,National payment amount
+2026,0059U,,20260101,N,322.96,Onc merkel cll carc srm +/-,National payment amount
+2026,0060U,,20260101,N,759.05,Twn zyg gen seq alys chrms2,National payment amount
+2026,0061U,,20260101,N,25.10,Tc meas 5 bmrk sfdi m-s alys,National payment amount
+2026,0062U,,20260101,N,380.72,Ai sle igg&igm alys 80 bmrk,National payment amount
+2026,0063U,,20260101,N,750.00,Neuro autism 32 amines alg,National payment amount
+2026,0064U,,20260101,N,31.33,Antb tp total&rpr ia qual,National payment amount
+2026,0065U,,20260101,N,18.09,Syfls tst nontreponemal antb,National payment amount
+2026,0067U,,20260101,N,1897.00,Onc brst imhchem prfl 4 bmrk,National payment amount
+2026,0068U,,20260101,N,142.63,Candida species pnl amp prb,National payment amount
+2026,0069U,,20260101,N,380.00,Onc clrct microrna mir-31-3p,National payment amount
+2026,0070U,,20260101,N,676.37,Cyp2d6 gen com&slct rar vrnt,National payment amount
+2026,0071U,,20260101,N,600.00,Cyp2d6 full gene sequence,National payment amount
+2026,0072U,,20260101,N,450.91,Cyp2d6 gen cyp2d6-2d7 hybrid,National payment amount
+2026,0073U,,20260101,N,450.91,Cyp2d6 gen cyp2d7-2d6 hybrid,National payment amount
+2026,0074U,,20260101,N,450.91,Cyp2d6 nonduplicated gene,National payment amount
+2026,0075U,,20260101,N,450.91,Cyp2d6 5' gene dup/mlt,National payment amount
+2026,0076U,,20260101,N,450.91,Cyp2d6 3' gene dup/mlt,National payment amount
+2026,0077U,,20260101,N,43.43,Ig paraprotein qual bld/ur,National payment amount
+2026,0080U,,20260101,N,3520.00,Onc lng 5 clin rsk factr alg,National payment amount
+2026,0082U,,20260101,N,246.92,Rx test def 90+ rx/sbsts ur,National payment amount
+2026,0083U,,20260101,N,167.35,Onc rspse chemo cntrst tomog,National payment amount
+2026,0084U,,20260101,N,720.00,Rbc dna gnotyp 10 bld groups,National payment amount
+2026,0086U,,20260101,N,200.00,Nfct ds bact&fng org id 6+,National payment amount
+2026,0087U,,20260101,N,3159.42,Crd hrt trnspl mrna 1283 gen,National payment amount
+2026,0088U,,20260101,N,3159.42,Trnsplj kdn algrft rej 1494,National payment amount
+2026,0089U,,20260101,N,760.00,Onc mlnma prame & linc00518,National payment amount
+2026,0090U,,20260101,N,1950.00,Onc cutan mlnma mrna 23 gene,National payment amount
+2026,0092U,,20260101,N,2488.00,Onc lng 3 prtn bmrk plsm alg,National payment amount
+2026,0093U,,20260101,N,62.14,Rx mntr 65 com drugs urine,National payment amount
+2026,0094U,,20260101,N,7582.20,Genome rapid sequence alys,National payment amount
+2026,0095U,,20260101,N,771.98,Ee 2 prtn bmrk elisa est,National payment amount
+2026,0096U,,20260101,N,35.09,Hpv hi risk types male urine,National payment amount
+2026,0101U,,20260101,N,1743.95,Hered colon ca do 15 genes,National payment amount
+2026,0102U,,20260101,N,1303.95,Hered brst ca rltd do 17 gen,National payment amount
+2026,0103U,,20260101,N,1743.95,Hered ova ca pnl 24 genes,National payment amount
+2026,0105U,,20260101,N,950.00,Neph ckd mult eclia tum nec,National payment amount
+2026,0106U,,20260101,N,874.49,Gstr emptg 7 timed brth spec,National payment amount
+2026,0107U,,20260101,N,16.00,C diff tox ag detcj ia stool,National payment amount
+2026,0108U,,20260101,N,4950.00,Gi barrett esoph 9 prtn bmrk,National payment amount
+2026,0109U,,20260101,N,142.63,Id aspergillus dna 4 species,National payment amount
+2026,0110U,,20260101,N,27.11,Rx mntr 1+oral onc rx&sbsts,National payment amount
+2026,0111U,,20260101,N,682.29,Onc colon ca kras&nras alys,National payment amount
+2026,0112U,,20260101,N,356.13,Iadi 16s&18s rrna genes,National payment amount
+2026,0113U,,20260101,N,760.00,Onc prst8 pca3&tmprss2-erg,National payment amount
+2026,0114U,,20260101,N,1938.01,Gi barretts esoph vim&ccna1,National payment amount
+2026,0115U,,20260101,N,275.35,Respir iadna 18 viral&2 bact,National payment amount
+2026,0116U,,20260101,N,246.92,Rx mntr nzm ia 35+oral flu,National payment amount
+2026,0117U,,20260101,N,840.65,Pain mgmt 11 endogenous anal,National payment amount
+2026,0118U,,20260101,N,2753.25,Trnsplj don-drv cll-fr dna,National payment amount
+2026,0119U,,20260101,N,83.76,Crd ceramides liq chrom plsm,National payment amount
+2026,0120U,,20260101,N,2510.21,Onc b cll lymphm mrna 58 gen,National payment amount
+2026,0121U,,20260101,N,509.20,Sc dis vcam-1 whole blood,National payment amount
+2026,0122U,,20260101,N,526.23,Sc dis p-selectin whl blood,National payment amount
+2026,0123U,,20260101,N,357.63,Mchnl fragility rbc prflg,National payment amount
+2026,0129U,,20260101,N,1303.95,Hered brst ca rltd do panel,National payment amount
+2026,0130U,,20260101,N,584.90,Hered colon ca do mrna pnl,National payment amount
+2026,0133U,,20260101,N,690.29,Hered prst8 ca rltd do 11,National payment amount
+2026,0134U,,20260101,N,748.39,Hered pan ca mrna pnl 18 gen,National payment amount
+2026,0136U,,20260101,N,407.43,Atm mrna seq alys,National payment amount
+2026,0137U,,20260101,N,282.88,Palb2 mrna seq alys,National payment amount
+2026,0138U,,20260101,N,468.33,Brca1 brca2 mrna seq alys,National payment amount
+2026,0140U,,20260101,N,156.75,Nfct ds fungi dna 15 trgt,National payment amount
+2026,0141U,,20260101,N,156.75,Nfct ds bact&fng gram pos,National payment amount
+2026,0142U,,20260101,N,156.75,Nfct ds bact&fng gram neg,National payment amount
+2026,0152U,,20260101,N,2126.20,Nfct ds dna untrgt ngnrj seq,National payment amount
+2026,0153U,,20260101,N,3159.42,Onc breast mrna 101 genes,National payment amount
+2026,0154U,,20260101,N,482.14,Onc urthl ca rna fgfr3 gene,National payment amount
+2026,0155U,,20260101,N,274.83,Onc brst ca dna pik3ca gene,National payment amount
+2026,0156U,,20260101,N,1740.00,Copy number sequence alys,National payment amount
+2026,0157U,,20260101,N,282.88,Apc mrna seq alys,National payment amount
+2026,0158U,,20260101,N,282.88,Mlh1 mrna seq alys,National payment amount
+2026,0159U,,20260101,N,282.88,Msh2 mrna seq alys,National payment amount
+2026,0160U,,20260101,N,282.88,Msh6 mrna seq alys,National payment amount
+2026,0161U,,20260101,N,282.88,Pms2 mrna seq alys,National payment amount
+2026,0162U,,20260101,N,486.54,Hered colon ca trgt mrna pnl,National payment amount
+2026,0163U,,20260101,N,390.75,Onc clrct scr 3 prtn alg,National payment amount
+2026,0164U,,20260101,N,112.02,Gi ibs ia anti-cdtb&vinculin,National payment amount
+2026,0165U,,20260101,N,463.76,Peanut allg asmt epi,National payment amount
+2026,0166U,,20260101,N,503.40,Liver ds 10 biochem asy srm,National payment amount
+2026,0169U,,20260101,N,466.17,Nudt15&tpmt gene com vrnt,National payment amount
+2026,0170U,,20260101,N,1950.00,Neuro asd rna next gen seq,National payment amount
+2026,0171U,,20260101,N,1519.06,Trgt gen seq alys pnl dna 23,National payment amount
+2026,0172U,,20260101,N,3030.00,Onc sld tum alys brca1 brca2,National payment amount
+2026,0173U,,20260101,N,466.17,Psyc gen alys panel 14 genes,National payment amount
+2026,0174U,,20260101,N,1305.37,Onc solid tumor 30 prtn trgt,National payment amount
+2026,0175U,,20260101,N,1336.09,Psyc gen alys panel 15 genes,National payment amount
+2026,0176U,,20260101,N,64.19,Cdtb&vinculin igg antb ia,National payment amount
+2026,0177U,,20260101,N,274.83,Onc brst ca dna pik3ca 11,National payment amount
+2026,0178U,,20260101,N,459.86,Peanut allg asmt epi clin rx,National payment amount
+2026,0179U,,20260101,N,1943.21,Onc nonsm cll lng ca alys 23,National payment amount
+2026,0180U,,20260101,N,274.83,Abo gnotyp abo 7 exons,National payment amount
+2026,0181U,,20260101,N,185.20,Co gnotyp aqp1 exon 1,National payment amount
+2026,0182U,,20260101,N,301.35,Crom gnotyp cd55 exons 1-10,National payment amount
+2026,0183U,,20260101,N,185.20,Di gnotyp slc4a1 exon 19,National payment amount
+2026,0184U,,20260101,N,185.20,Do gnotyp art4 exon 2,National payment amount
+2026,0185U,,20260101,N,185.20,Fut1 gnotyp fut1 exon 4,National payment amount
+2026,0186U,,20260101,N,185.20,Fut2 gnotyp fut2 exon 2,National payment amount
+2026,0187U,,20260101,N,274.83,Fy gnotyp ackr1 exons 1-2,National payment amount
+2026,0188U,,20260101,N,274.83,Ge gnotyp gypc exons 1-4,National payment amount
+2026,0189U,,20260101,N,274.83,Gypa gnotyp ntrns 1 5 exon 2,National payment amount
+2026,0190U,,20260101,N,274.83,Gypb gnotyp ntrns 1 5 seux 3,National payment amount
+2026,0191U,,20260101,N,274.83,In gnotyp cd44 exons 2 3 6,National payment amount
+2026,0192U,,20260101,N,274.83,Jk gnotyp slc14a1 exon 9,National payment amount
+2026,0193U,,20260101,N,282.88,Jr gnotyp abcg2 exons 2-26,National payment amount
+2026,0194U,,20260101,N,185.20,Kel gnotyp kel exon 8,National payment amount
+2026,0195U,,20260101,N,375.25,Klf1 targeted sequencing,National payment amount
+2026,0196U,,20260101,N,185.20,Lu gnotyp bcam exon 3,National payment amount
+2026,0197U,,20260101,N,185.20,Lw gnotyp icam4 exon 1,National payment amount
+2026,0198U,,20260101,N,282.88,Rhd&rhce gntyp rhd1-10&rhce5,National payment amount
+2026,0199U,,20260101,N,274.83,Sc gnotyp ermap exons 4 12,National payment amount
+2026,0200U,,20260101,N,274.83,Xk gnotyp xk exons 1-3,National payment amount
+2026,0201U,,20260101,N,185.20,Yt gnotyp ache exon 2,National payment amount
+2026,0202U,,20260101,N,416.78,Nfct ds 22 trgt sars-cov-2,National payment amount
+2026,0203U,,20260101,N,760.00,Ai ibd mrna xprsn prfl 17,National payment amount
+2026,0205U,,20260101,N,47.00,Oph amd alys 3 gene variants,National payment amount
+2026,0206U,,20260101,N,2215.40,Neuro alzheimer cell aggregj,National payment amount
+2026,0207U,,20260101,N,511.20,Neuro alzheimer quan imaging,National payment amount
+2026,0209U,,20260101,N,787.15,Cytog const alys interrog,National payment amount
+2026,0210U,,20260101,N,18.63,Syphilis tst antb ia quan,National payment amount
+2026,0211U,,20260101,N,8455.00,Onc pan-tum dna&rna gnrj seq,National payment amount
+2026,0212U,,20260101,N,5475.20,Rare ds gen dna alys proband,National payment amount
+2026,0213U,,20260101,N,2709.95,Rare ds gen dna alys ea comp,National payment amount
+2026,0214U,,20260101,N,5224.60,Rare ds xom dna alys proband,National payment amount
+2026,0215U,,20260101,N,2574.65,Rare ds xom dna alys ea comp,National payment amount
+2026,0216U,,20260101,N,1537.02,Neuro inh ataxia dna 12 com,National payment amount
+2026,0217U,,20260101,N,2198.35,Neuro inh ataxia dna 51 gene,National payment amount
+2026,0218U,,20260101,N,2279.00,Neuro musc dys dmd seq alys,National payment amount
+2026,0219U,,20260101,N,725.00,Nfct agt hiv gnrj seq alys,National payment amount
+2026,0220U,,20260101,N,706.25,Onc brst ca ai assmt 12 feat,National payment amount
+2026,0221U,,20260101,N,274.83,Abo gnotyp next gnrj seq abo,National payment amount
+2026,0222U,,20260101,N,282.88,Rhd&rhce gntyp next gnrj seq,National payment amount
+2026,0223U,,20260101,N,416.78,Nfct ds 22 trgt sars-cov-2,National payment amount
+2026,0224U,,20260101,N,51.43,Antibody sars-cov-2 titer(s),National payment amount
+2026,0225U,,20260101,N,416.78,Nfct ds dna&rna 21 sarscov2,National payment amount
+2026,0226U,,20260101,N,42.28,Svnt sarscov2 elisa plsm srm,National payment amount
+2026,0227U,,20260101,N,62.14,Rx asy prsmv 30+rx/metablt,National payment amount
+2026,0228U,,20260101,N,173.03,Onc prst8 ma molec prfl alg,National payment amount
+2026,0229U,,20260101,N,384.00,Bcat1&ikzf1 prmtr mthyln aly,National payment amount
+2026,0230U,,20260101,N,301.35,Ar full sequence analysis,National payment amount
+2026,0231U,,20260101,N,846.27,Cacna1a full gene analysis,National payment amount
+2026,0232U,,20260101,N,274.83,Cstb full gene analysis,National payment amount
+2026,0233U,,20260101,N,274.83,Fxn gene analysis,National payment amount
+2026,0234U,,20260101,N,527.87,Mecp2 full gene analysis,National payment amount
+2026,0235U,,20260101,N,600.00,Pten full gene analysis,National payment amount
+2026,0236U,,20260101,N,602.70,Smn1&smn2 full gene analysis,National payment amount
+2026,0237U,,20260101,N,584.90,Car ion chnlpthy gen seq pnl,National payment amount
+2026,0238U,,20260101,N,584.90,Onc lnch syn gen dna seq aly,National payment amount
+2026,0239U,,20260101,N,3500.00,Trgt gen seq alys pnl 311+,National payment amount
+2026,0242U,,20260101,N,5000.00,Trgt gen seq alys pnl 55-74,National payment amount
+2026,0243U,,20260101,N,64.41,Ob pe biochem assay pgf alg,National payment amount
+2026,0244U,,20260101,N,3500.00,Onc solid orgn dna 257 genes,National payment amount
+2026,0245U,,20260101,N,1266.07,Onc thyr mut alys 10 gen&37,National payment amount
+2026,0246U,,20260101,N,720.00,Rbc dna gnotyp 16 bld groups,National payment amount
+2026,0247U,,20260101,N,750.00,Ob preterm brth igfbp4 shbg,National payment amount
+2026,0248U,,20260101,N,3033.86,Onc sphrd cell cul 12 rx pnl,National payment amount
+2026,0249U,,20260101,N,2219.13,Onc brst alys 32 phsprtn alg,National payment amount
+2026,0250U,,20260101,N,2919.60,Onc sld org neo dna 505 gene,National payment amount
+2026,0251U,,20260101,N,17.27,Hepcidin-25 elisa serum/plsm,National payment amount
+2026,0252U,,20260101,N,759.05,Ftl aneuploidy str alys dna,National payment amount
+2026,0253U,,20260101,N,3159.42,Rprdtve med rna gen prfl 238,National payment amount
+2026,0254U,,20260101,N,759.05,Reprdtve med alys 24 chrmsm,National payment amount
+2026,0255U,,20260101,N,31.60,Andrology infertility assmt,National payment amount
+2026,0256U,,20260101,N,159.95,Tma/tmao prfl lcms/ms ur alg,National payment amount
+2026,0257U,,20260101,N,712.47,Vlcad leuk nzm actv whl bld,National payment amount
+2026,0258U,,20260101,N,3675.00,Ai psor mrna 50-100 gen alg,National payment amount
+2026,0259U,,20260101,N,52.71,Neph ckd nuc mrs meas gfr,National payment amount
+2026,0260U,,20260101,N,1263.53,Rare ds id opt genome mapg,National payment amount
+2026,0261U,,20260101,N,2513.25,Onc clrct ca img alys w/ai,National payment amount
+2026,0262U,,20260101,N,3200.00,Onc sld tum rt-pcr 7 gen,National payment amount
+2026,0263U,,20260101,N,750.00,Neuro asd meas 16 c metblt,National payment amount
+2026,0264U,,20260101,N,1263.53,Rare ds id opt genome mapg,National payment amount
+2026,0265U,,20260101,N,5475.80,Rar do whl gn&mtcdrl dna als,National payment amount
+2026,0266U,,20260101,N,3200.00,Unxpl cnst hrtbl do gn xprsn,National payment amount
+2026,0267U,,20260101,N,6739.33,Rare do id opt gen mapg&seq,National payment amount
+2026,0268U,,20260101,N,608.17,Hem ahus gen seq alys 15 gen,National payment amount
+2026,0269U,,20260101,N,608.17,Hem aut dm cgen trmbctpna 22,National payment amount
+2026,0270U,,20260101,N,608.17,Hem cgen coagj do 20 genes,National payment amount
+2026,0271U,,20260101,N,608.17,Hem cgen neutropenia 24 gen,National payment amount
+2026,0272U,,20260101,N,608.17,Hem genetic bld do 60 genes,National payment amount
+2026,0273U,,20260101,N,608.17,Hem gen hyprfibrnlysis 8 gen,National payment amount
+2026,0274U,,20260101,N,608.17,Hem gen pltlt do 62 genes,National payment amount
+2026,0275U,,20260101,N,18.37,Hem heprn nduc trmbctpna srm,National payment amount
+2026,0276U,,20260101,N,2448.56,Hem inh thrombocytopenia 42,National payment amount
+2026,0277U,,20260101,N,608.17,Hem gen pltlt funcj do 40,National payment amount
+2026,0278U,,20260101,N,608.17,Hem gen thrombosis 14 genes,National payment amount
+2026,0279U,,20260101,N,11.53,Hem vw factor&clgn iii bndg,National payment amount
+2026,0280U,,20260101,N,17.27,Hem vw factor&clgn iv bndg,National payment amount
+2026,0281U,,20260101,N,17.27,Hem vwd propeptide ag lvl,National payment amount
+2026,0282U,,20260101,N,720.00,Rbc dna gntyp 12 bld grp gen,National payment amount
+2026,0283U,,20260101,N,18.40,Vw factor type 2b eval plsm,National payment amount
+2026,0284U,,20260101,N,17.27,Vw factor type 2n eval plsm,National payment amount
+2026,0285U,,20260101,N,443.31,Onc ds prog&rspse mntr radj,National payment amount
+2026,0286U,,20260101,N,134.13,Cep72 nudt15&tpmt gene alys,National payment amount
+2026,0287U,,20260101,N,3600.00,Onc thyr dna&mrna 112 genes,National payment amount
+2026,0288U,,20260101,N,3873.00,Onc lung mrna quan pcr 11&3,National payment amount
+2026,0289U,,20260101,N,760.00,Neuro alzheimer mrna 24 gen,National payment amount
+2026,0290U,,20260101,N,760.00,Pain mgmt mrna gen xprsn 36,National payment amount
+2026,0291U,,20260101,N,1755.00,Psyc mood do mrna 144 genes,National payment amount
+2026,0292U,,20260101,N,1755.00,Psyc strs do mrna 72 genes,National payment amount
+2026,0293U,,20260101,N,760.00,Psyc suicidal idea mrna 54,National payment amount
+2026,0294U,,20260101,N,760.00,Lngvty&mrtlty rsk mrna 18gen,National payment amount
+2026,0295U,,20260101,N,5435.00,Onc brst dux carc 7 proteins,National payment amount
+2026,0296U,,20260101,N,1950.00,Onc orl&/orop ca 20 mlc feat,National payment amount
+2026,0297U,,20260101,N,2919.60,Onc pan tum whl gen seq dna,National payment amount
+2026,0298U,,20260101,N,2919.60,Onc pan tum whl trns seq rna,National payment amount
+2026,0299U,,20260101,N,1863.22,Onc pan tum whl gen opt mapg,National payment amount
+2026,0300U,,20260101,N,4183.13,Onc pan tum whl gen seq&opt,National payment amount
+2026,0301U,,20260101,N,262.72,Iadna bartonella ddpcr,National payment amount
+2026,0302U,,20260101,N,361.37,Iadna brtnla ddpcr flwg liq,National payment amount
+2026,0303U,,20260101,N,2201.62,Hem rbc ads whl bld hypoxic,National payment amount
+2026,0304U,,20260101,N,2075.80,Hem rbc ads whl bld normoxic,National payment amount
+2026,0305U,,20260101,N,662.58,Hem rbc fnclty&dfrm shr strs,National payment amount
+2026,0306U,,20260101,N,3878.45,Onc mrd nxt-gnrj alys 1st,National payment amount
+2026,0307U,,20260101,N,794.49,Onc mrd nxt-gnrj alys sbsq,National payment amount
+2026,0308U,,20260101,N,390.75,Crd cad alys 3 prtn 3 param,National payment amount
+2026,0309U,,20260101,N,390.75,Crd cv ds aly 4 prtn plm alg,National payment amount
+2026,0310U,,20260101,N,390.75,Ped vsclts kd alys 3 bmrks,National payment amount
+2026,0311U,,20260101,N,8.08,Nfct ds bct quan antmcrb sc,National payment amount
+2026,0312U,,20260101,N,840.65,Ai ds sle alys 8 igg autoant,National payment amount
+2026,0313U,,20260101,N,3600.00,Onc pncrs dna&mrna seq 74,National payment amount
+2026,0314U,,20260101,N,1950.00,Onc cutan mlnma mrna 35 gene,National payment amount
+2026,0315U,,20260101,N,8500.00,Onc cutan sq cll ca mrna 40,National payment amount
+2026,0316U,,20260101,N,18.66,B brgdrferi lyme ds ospa evl,National payment amount
+2026,0317U,,20260101,N,2030.00,Onc lung ca 4-prb fish assay,National payment amount
+2026,0318U,,20260101,N,1770.48,Ped whl gen mthyltn alys 50+,National payment amount
+2026,0319U,,20260101,N,2650.00,Neph rna pretrnspl perph bld,National payment amount
+2026,0320U,,20260101,N,2650.00,Neph rna psttrnspl perph bld,National payment amount
+2026,0321U,,20260101,N,634.84,Iadna gu pthgn 20bct&fng org,National payment amount
+2026,0322U,,20260101,N,750.00,Neuro asd meas 14 acyl carn,National payment amount
+2026,0323U,,20260101,N,2126.20,Iadna cns pthgn next gen seq,National payment amount
+2026,0326U,,20260101,N,5000.00,Trgt gen seq alys pnl 83+,National payment amount
+2026,0327U,,20260101,N,795.00,Ftl aneuploidy trsmy dna seq,National payment amount
+2026,0328U,,20260101,N,114.43,Drug assay 120+ rx&metablt,National payment amount
+2026,0329U,,20260101,N,3437.98,Onc neo xome&trns seq alys,National payment amount
+2026,0330U,,20260101,N,416.78,Iadna vag pthgn panel 27 org,National payment amount
+2026,0331U,,20260101,N,1863.22,Onc hl neo opt gen mapping,National payment amount
+2026,0332U,,20260101,N,1142.06,Onc pan tum gen prflg 8 dna,National payment amount
+2026,0333U,,20260101,N,662.32,Onc lvr surveilanc hcc cfdna,National payment amount
+2026,0334U,,20260101,N,3500.00,Onc sld orgn tgsa dna 84/+,National payment amount
+2026,0335U,,20260101,N,5224.60,Rare ds whl gen seq feta,National payment amount
+2026,0336U,,20260101,N,2574.65,Rare ds whl gen seq bld/slv,National payment amount
+2026,0337U,,20260101,N,2435.00,Onc plsm cell do&myeloma id,National payment amount
+2026,0338U,,20260101,N,2435.00,Onc sld tum crcg tum cl slct,National payment amount
+2026,0339U,,20260101,N,760.00,Onc prst8 mrna hoxc6 & dlx1,National payment amount
+2026,0340U,,20260101,N,3590.00,Onc pan ca alys mrd plasma,National payment amount
+2026,0341U,,20260101,N,1900.20,Ftl aneup dna seq cmpr alys,National payment amount
+2026,0342U,,20260101,N,897.00,Onc pncrtc ca mult ia eclia,National payment amount
+2026,0343U,,20260101,N,760.00,Onc prst8 xom aly 442 sncrna,National payment amount
+2026,0344U,,20260101,N,792.17,Hep nafld semiq evl 28 lipid,National payment amount
+2026,0345U,,20260101,N,1336.09,Psyc genom alys pnl 15 gen,National payment amount
+2026,0347U,,20260101,N,1336.09,Rx metab/pcx dna 16 gen alys,National payment amount
+2026,0348U,,20260101,N,742.27,Rx metab/pcx dna 25 gen alys,National payment amount
+2026,0349U,,20260101,N,742.27,Rx metab/pcx dna 27gen rx ia,National payment amount
+2026,0350U,,20260101,N,1336.09,Rx metab/pcx dna 27 gen alys,National payment amount
+2026,0351U,,20260101,N,260.50,Nfct ds bct/viral trail ip10,National payment amount
+2026,0355U,,20260101,N,137.00,Apol1 risk variants,National payment amount
+2026,0356U,,20260101,N,1800.00,Onc orop/anal 17 dna ddpcr,National payment amount
+2026,0358U,,20260101,N,260.50,Neuro alys b-amyl 1-42&1-40,National payment amount
+2026,0359U,,20260101,N,760.00,Onc prst8 ca alys all psa,National payment amount
+2026,0360U,,20260101,N,840.65,Onc lung elisa 7 autoant alg,National payment amount
+2026,0362U,,20260101,N,3600.00,Onc pap thyr ca rna 82&10,National payment amount
+2026,0363U,,20260101,N,760.00,Onc urthl mrna 5 gen alg,National payment amount
+2026,0364U,,20260101,N,2007.25,Onc hl neo gen seq alys alg,National payment amount
+2026,0365U,,20260101,N,897.00,Onc bldr 10 ur hrbr urthl ca,National payment amount
+2026,0366U,,20260101,N,897.00,Onc bldr 10 prb recr bldr ca,National payment amount
+2026,0367U,,20260101,N,902.18,Onc bldr 10 flwg trurl rescj,National payment amount
+2026,0368U,,20260101,N,416.78,Onc clrct ca mut&mthyltn mrk,National payment amount
+2026,0371U,,20260101,N,416.78,Iadna gu pthgn semiq dna16&1,National payment amount
+2026,0372U,,20260101,N,416.78,Nfct ds gu pthgn arg detcj,National payment amount
+2026,0375U,,20260101,N,897.00,Onc ovrn bchm asy 7 prtn alg,National payment amount
+2026,0376U,,20260101,N,706.25,Onc prst8 ca img alys 128,National payment amount
+2026,0377U,,20260101,N,47.58,Cv ds quan advsrm/plsm lprtn,National payment amount
+2026,0378U,,20260101,N,137.00,Rfc1 repeat xpnsj vrnt alys,National payment amount
+2026,0379U,,20260101,N,3288.51,Tgsap sl or neo dna523&rna55,National payment amount
+2026,0381U,,20260101,N,44.12,Maple syrup ur ds mntr quan,National payment amount
+2026,0382U,,20260101,N,51.64,Hyprphenylalninmia mntr quan,National payment amount
+2026,0383U,,20260101,N,52.05,Tyrosinemia typ i mntr quan,National payment amount
+2026,0384U,,20260101,N,750.00,Neph ckd rsk hi stg kdn ds,National payment amount
+2026,0385U,,20260101,N,390.75,Neph ckd alg rsk dbtc kdn ds,National payment amount
+2026,0387U,,20260101,N,948.50,Onc mlnma ambra1&amlo,National payment amount
+2026,0388U,,20260101,N,3500.00,Onc nonsm cll lng ca 37 gen,National payment amount
+2026,0389U,,20260101,N,70.20,Ped fbrl kd ifi27&mcemp1 rna,National payment amount
+2026,0390U,,20260101,N,64.41,Ob pe kdr eng&rbp4 ia alg,National payment amount
+2026,0391U,,20260101,N,3600.00,Onc sld tum dna&rna 437 gen,National payment amount
+2026,0392U,,20260101,N,1336.09,Rx metab genrx ia 16 genes,National payment amount
+2026,0393U,,20260101,N,540.99,Neu prksn msfl a-syncln prtn,National payment amount
+2026,0394U,,20260101,N,198.74,Pfas 16 pfas compnd lc ms/ms,National payment amount
+2026,0395U,,20260101,N,797.45,Onc lng multiomics plsm alg,National payment amount
+2026,0398U,,20260101,N,1755.00,Gi baret esph dna mthyln aly,National payment amount
+2026,0399U,,20260101,N,300.00,Neuro cere folate defncy srm,National payment amount
+2026,0400U,,20260101,N,1456.88,Ob xpnd car scr 145 genes,National payment amount
+2026,0401U,,20260101,N,489.68,Crd c hrt ds 9 gen 12 vrnts,National payment amount
+2026,0402U,,20260101,N,142.63,Nfct agt sti mult amp prb tq,National payment amount
+2026,0403U,,20260101,N,760.00,Onc prst8 mrna 18 gen 1st ur,National payment amount
+2026,0404U,,20260101,N,322.96,Onc brst semiq meas thym kn,National payment amount
+2026,0405U,,20260101,N,1770.48,Onc pncrtc 59 mthltn blk mrk,National payment amount
+2026,0406U,,20260101,N,760.00,Onc lung flow cytmtry 5 mrk,National payment amount
+2026,0407U,,20260101,N,950.00,Neph dbtc ckd mult eclia alg,National payment amount
+2026,0408U,,20260101,N,14.13,Iaad blk ac wv bsnsr sarscv2,National payment amount
+2026,0409U,,20260101,N,2919.60,Onc sld tum dna 80 & rna 36,National payment amount
+2026,0410U,,20260101,N,1160.00,Onc pncrtc dna whl gn seq 5-,National payment amount
+2026,0411U,,20260101,N,1336.09,Psyc genom alys pnl 15 gen,National payment amount
+2026,0412U,,20260101,N,750.00,Beta amyloid ab42/40 imprcip,National payment amount
+2026,0413U,,20260101,N,1263.53,Onc hl neo opt gen mapg dna,National payment amount
+2026,0414U,,20260101,N,706.25,Onc lng aug alg aly whl sld8,National payment amount
+2026,0415U,,20260101,N,390.75,Cv ds acs bld alg 5 yr score,National payment amount
+2026,0417U,,20260101,N,2842.53,Rare ds alys 335 nuc genes,National payment amount
+2026,0418U,,20260101,N,706.25,Onc brst aug alg aly whl sl8,National payment amount
+2026,0419U,,20260101,N,1336.09,Nrpsyc gen seq vrnt aly 13,National payment amount
+2026,0420U,,20260101,N,1328.32,Onc urthl mrna xprsn 6 snp,National payment amount
+2026,0421U,,20260101,N,508.87,Onc clrct scr sgl amp 8 rna,National payment amount
+2026,0422U,,20260101,N,1943.21,Onc pan solid tum alys dna,National payment amount
+2026,0424U,,20260101,N,760.00,Onc prst8 xom alys 53 sncrna,National payment amount
+2026,0425U,,20260101,N,4094.39,Genom rpd seq alys ea cmprtr,National payment amount
+2026,0426U,,20260101,N,7582.20,Genome ultra-rapid seq alys,National payment amount
+2026,0427U,,20260101,N,4.48,Monocyte dstrbj wdth whl bld,National payment amount
+2026,0429U,,20260101,N,35.09,Hpv orop swab 14 hi-risk typ,National payment amount
+2026,0430U,,20260101,N,61.54,Gi malabs aat calpro pncrtc,National payment amount
+2026,0431U,,20260101,N,36.57,Gly rcptr alpha1 igg srm/csf,National payment amount
+2026,0432U,,20260101,N,36.57,Klhl11 antb sr/csf asy qual,National payment amount
+2026,0433U,,20260101,N,760.00,Onc prst8 5 dna reg mrk pcr,National payment amount
+2026,0434U,,20260101,N,416.78,Rx metab advrs vrnt alys 25,National payment amount
+2026,0435U,,20260101,N,3033.86,Onc chemo rx cytox csc 14 rx,National payment amount
+2026,0436U,,20260101,N,1504.24,Onc lng plsm alys 388 prtn,National payment amount
+2026,0437U,,20260101,N,760.00,Psyc anxiety do mrna 15 bmrk,National payment amount
+2026,0438U,,20260101,N,416.78,Rx metab advrs vrnt alys 33,National payment amount
+2026,0439U,,20260101,N,854.00,Crd chd dna alys 5 snp 3 dna,National payment amount
+2026,0440U,,20260101,N,854.00,Crd chd dna alys 10 snp 6dna,National payment amount
+2026,0441U,,20260101,N,444.08,Nfct ds bct fngl/viral semiq,National payment amount
+2026,0442U,,20260101,N,41.38,Nfct ds respir nfctj mxa&crp,National payment amount
+2026,0442U,QW,20260324,N,41.38,Nfct ds respir nfctj mxa&crp,National payment amount
+2026,0443U,,20260101,N,116.23,Neurflmnt lt chn ultrsens ia,National payment amount
+2026,0444U,,20260101,N,2919.60,Onc sld orgn neo tgsap 361,National payment amount
+2026,0445U,,20260101,N,260.50,Abeta42 & ptau181 eclia csf,National payment amount
+2026,0446U,,20260101,N,840.65,Ai ds sle alys 10 cytokine,National payment amount
+2026,0447U,,20260101,N,840.65,Ai ds sle alys 11 cytokine,National payment amount
+2026,0449U,,20260101,N,1824.88,Car scr sev inh cond 5 genes,National payment amount
+2026,0452U,,20260101,N,192.00,Onc bldr mthyl penk lte-qmsp,National payment amount
+2026,0453U,,20260101,N,192.00,Onc clrct ca cfdna qpcr asy,National payment amount
+2026,0454U,,20260101,N,1263.53,Rare ds id opt genome mapg,National payment amount
+2026,0455U,,20260101,N,142.63,Nfct agt sti mult amp prb ur,National payment amount
+2026,0457U,,20260101,N,198.74,Pfas 9 cmpnd lcms/ms pls/sr,National payment amount
+2026,0458U,,20260101,N,260.50,Onc brst ca s100 a8&a9 elisa,National payment amount
+2026,0459U,,20260101,N,260.50,Abeta42 & ttau eclia csf,National payment amount
+2026,0460U,,20260101,N,917.08,Onc whl bld/bucc rtpcr 24gen,National payment amount
+2026,0461U,,20260101,N,917.08,Onc rxgenom alys rtpcr 24gen,National payment amount
+2026,0462U,,20260101,N,17.27,Melatonin lvl tst slp std7/9,National payment amount
+2026,0463U,,20260101,N,760.00,Onc crvx mrna genxprsn 14bmk,National payment amount
+2026,0464U,,20260101,N,591.92,Onc clrct scr qrtsa dna mrk,National payment amount
+2026,0465U,,20260101,N,1938.01,Onc urthl carc dna qmsp 2gen,National payment amount
+2026,0466U,,20260101,N,345.43,Crd cad dna gwas 564856 snp,National payment amount
+2026,0467U,,20260101,N,1519.06,Onc bldr dna ngs 60gen&aneup,National payment amount
+2026,0468U,,20260101,N,251.70,Hep nash mir34a5p a2m ykl40,National payment amount
+2026,0469U,,20260101,N,1197.94,Rare ds whl gen seq ftl samp,National payment amount
+2026,0470U,,20260101,N,597.91,Onc orop detcj mrd 8 dna hpv,National payment amount
+2026,0471U,,20260101,N,760.00,Onc clrc ca 35 vrn kras&nras,National payment amount
+2026,0472U,,20260101,N,27.90,Ca vi psp&sp1 antb sjogren,National payment amount
+2026,0473U,,20260101,N,4500.00,Onc sld tum bld/slv 648 gene,National payment amount
+2026,0474U,,20260101,N,1303.95,Hered pan ca gsap 88gene ngs,National payment amount
+2026,0475U,,20260101,N,1303.95,Hered prst8 ca gsap 23 genes,National payment amount
+2026,0476U,,20260101,N,416.78,Rx metab psyc 14gen&cyp2d6,National payment amount
+2026,0477U,,20260101,N,416.78,Rx metab psy 14&cyp2d6 gn-rx,National payment amount
+2026,0478U,,20260101,N,552.99,Onc nsclc dna&rna dpcr 9gens,National payment amount
+2026,0479U,,20260101,N,17.27,Tau phosphorylated ptau217,National payment amount
+2026,0480U,,20260101,N,2126.20,Nfct ds csf metag ngs alys,National payment amount
+2026,0481U,,20260101,N,674.24,Idh1 idh2&tert promoter ngs,National payment amount
+2026,0482U,,20260101,N,128.82,Ob pe biochem asy sflt1&plgf,National payment amount
+2026,0483U,,20260101,N,35.09,Nfct ds ng gyra s91f pt mut,National payment amount
+2026,0484U,,20260101,N,35.09,Nfct ds mgen 23s rrna pt mut,National payment amount
+2026,0485U,,20260101,N,3649.48,Onc sol tum cfdna&rna ngs gm,National payment amount
+2026,0486U,,20260101,N,1644.25,Onc pan sol tum ngs cfctdna,National payment amount
+2026,0487U,,20260101,N,2919.60,Onc sol tum cfcdna tgsap 84,National payment amount
+2026,0488U,,20260101,N,759.05,Ob fetal ag nipt cfdna alys,National payment amount
+2026,0489U,,20260101,N,1153.62,Ob sgnipt cfdna seq alys 1+,National payment amount
+2026,0490U,,20260101,N,2435.00,Onc cutan/uveal mlnma cd146,National payment amount
+2026,0491U,,20260101,N,2435.00,Onc sol tum ctc slct er prtn,National payment amount
+2026,0492U,,20260101,N,2435.00,Onc sol tum ctc slctn pd-l1,National payment amount
+2026,0493U,,20260101,N,2753.25,Trnspl med quan dd-cfdna ngs,National payment amount
+2026,0494U,,20260101,N,759.05,Rbc ag ftl rhd gene alys ngs,National payment amount
+2026,0495U,,20260101,N,760.00,Onc prst8 alys crcg plsm prt,National payment amount
+2026,0496U,,20260101,N,485.86,Onc clrct cfdna 8/7 genes,National payment amount
+2026,0497U,,20260101,N,3873.00,Onc prst8 mrna rt-pcr 6genes,National payment amount
+2026,0498U,,20260101,N,1345.31,Onc clrct ngs mut detc 43gen,National payment amount
+2026,0499U,,20260101,N,597.91,Onc clrct&lng dna ngs 8genes,National payment amount
+2026,0500U,,20260101,N,175.40,Autoinflam ds vexas synd dna,National payment amount
+2026,0501U,,20260101,N,192.00,Onc clrc bld quan meas cfdna,National payment amount
+2026,0502U,,20260101,N,35.09,Hpv e6/e7 mrk hi-rsk typ crv,National payment amount
+2026,0503U,,20260101,N,750.00,Neuro alz ds bamyl&tau prtn,National payment amount
+2026,0504U,,20260101,N,416.78,Nfct ds uti id 17 path orgs,National payment amount
+2026,0505U,,20260101,N,679.77,Nfct ds vag infctj id 32orgs,National payment amount
+2026,0506U,,20260101,N,1938.01,Gi barretts esophgl cell 89,National payment amount
+2026,0507U,,20260101,N,1160.00,Onc ovr dna whole gen w/5hmc,National payment amount
+2026,0510U,,20260101,N,473.91,Onc pncrtc ca alg alys 16gen,National payment amount
+2026,0511U,,20260101,N,3033.86,Onc sol tum 3dmicroenvir 36+,National payment amount
+2026,0512U,,20260101,N,706.25,Onc prst8 alys dgtz img msi,National payment amount
+2026,0513U,,20260101,N,706.25,Onc prst8 alg alys msi&hrd,National payment amount
+2026,0514U,,20260101,N,38.57,Gi ibd ia quan deter adl lvl,National payment amount
+2026,0515U,,20260101,N,38.57,Gi ibd ia quan deter ifx lvl,National payment amount
+2026,0516U,,20260101,N,416.78,Rx metab rxgenomic gnotyp 40,National payment amount
+2026,0517U,,20260101,N,246.92,Ther rx mntr 80+ psyactiv rx,National payment amount
+2026,0518U,,20260101,N,246.92,Ther rx mntr 90+ pn&mtl hlth,National payment amount
+2026,0519U,,20260101,N,246.92,Ther rx mntr meds p/d/a 110+,National payment amount
+2026,0520U,,20260101,N,246.92,Ther rx mntr 200+ rx/sbsts,National payment amount
+2026,0521U,,20260101,N,51.80,Rf iga&igm ccp antb sr-a ia,National payment amount
+2026,0522U,,20260101,N,260.50,Ca vi psp&sp1 antb ia semiql,National payment amount
+2026,0523U,,20260101,N,1352.09,Onc soltum dna ngs snv 22gen,National payment amount
+2026,0524U,,20260101,N,128.82,Ob pe sflt-1/plgf ia srm/pls,National payment amount
+2026,0525U,,20260101,N,3033.86,Onc sphrd cell cul 11-rx pnl,National payment amount
+2026,0526U,,20260101,L,0.00,Nefro rnl trnspl quan cxcl10,Local contractor pricing / no national rate
+2026,0527U,,20260101,N,142.63,Hsv 1&2 vzv amp prb tq pthgn,National payment amount
+2026,0528U,,20260101,N,634.84,Lrt iad 18bct/8vir&7arg rna,National payment amount
+2026,0529U,,20260101,L,0.00,Hem vte snp f2&f5 gen leiden,Local contractor pricing / no national rate
+2026,0530U,,20260101,N,2919.60,Onc pan-sol tum ctdna 77 gen,National payment amount
+2026,0531U,,20260101,L,0.00,Nfct ds afb&inv fng 673orgs,Local contractor pricing / no national rate
+2026,0532U,,20260101,N,5031.20,Rare ds whlgen&mitochdrl dna,National payment amount
+2026,0533U,,20260101,N,416.78,Rx metab advrs gnotyp 16gens,National payment amount
+2026,0534U,,20260101,L,0.00,Onc prst8 mirna snp 32 vrnt,Local contractor pricing / no national rate
+2026,0535U,,20260101,N,62.14,Pfas lc-ms/ms plsm/srm quan,National payment amount
+2026,0536U,,20260101,N,192.00,Rbcag ftl rhd pcr alys exon4,National payment amount
+2026,0537U,,20260101,N,1495.00,Onc clrct ca cfdna >2500 dmr,National payment amount
+2026,0538U,,20260101,N,2989.55,Onc sol tum ngts ffpe 600gen,National payment amount
+2026,0539U,,20260101,N,3288.51,Onc sol tumor cfctdna 152gen,National payment amount
+2026,0540U,,20260101,N,2753.25,Trnsplj med quan dd-cfdna,National payment amount
+2026,0541U,,20260101,L,0.00,Cv ds hdl rct cec lc-ms/ms 5,Local contractor pricing / no national rate
+2026,0542U,,20260101,L,0.00,Nefro renal trnspl ur nmr 84,Local contractor pricing / no national rate
+2026,0543U,,20260101,N,2989.55,Onc sol tum ngs dna 517 gens,National payment amount
+2026,0545U,,20260101,N,37.73,Achr antb id imfluor livecll,National payment amount
+2026,0546U,,20260101,N,37.73,Ldns lrp4 antb imflr livecll,National payment amount
+2026,0547U,,20260101,N,116.23,Neurflmnt lt chn cleia plsm,National payment amount
+2026,0548U,,20260101,N,116.23,Gfap cleia plasma,National payment amount
+2026,0549U,,20260101,N,760.00,Onc urthl dna mthyltd rt pcr,National payment amount
+2026,0552U,,20260101,L,0.00,Repr med pga gdo te bx locus,Local contractor pricing / no national rate
+2026,0553U,,20260101,N,759.05,Repr med pga embry te strux,National payment amount
+2026,0554U,,20260101,N,759.05,Repr med pga 24chrm te bx qc,National payment amount
+2026,0555U,,20260101,N,759.05,Repr med pga embryonic te qc,National payment amount
+2026,0558U,,20260101,N,20.81,Onc clrct elisa bf7 ag serum,National payment amount
+2026,0559U,,20260101,N,20.81,Onc brs quan elisa bf9ag srm,National payment amount
+2026,0560U,,20260101,N,3878.45,Onc mrd gsa cfdna baseline,National payment amount
+2026,0561U,,20260101,N,794.49,Onc mrd gsa cfdna subsequent,National payment amount
+2026,0562U,,20260101,N,597.91,Onc sol tum tgsa 33gens snvs,National payment amount
+2026,0563U,,20260101,N,416.78,Nfct ds pthgn-sna 11vir&4bct,National payment amount
+2026,0563U,QW,20260101,N,416.78,Nfct ds pthgn-sna 11vir&4bct,National payment amount
+2026,0564U,,20260101,N,416.78,Nfct ds pthgn-sna 10vir&4bct,National payment amount
+2026,0564U,QW,20260101,N,416.78,Nfct ds pthgn-sna 10vir&4bct,National payment amount
+2026,0565U,,20260101,N,1160.00,Onc hcc ngs detc 6626epigalt,National payment amount
+2026,0566U,,20260101,N,416.78,Onc lng qpcr-bsd alys 13dmrs,National payment amount
+2026,0567U,,20260101,N,5031.20,Rare ds whl gen seq srs&lrs,National payment amount
+2026,0568U,,20260101,N,897.00,Neurol dementia bamyl ptau,National payment amount
+2026,0569U,,20260101,L,0.00,Onc sol tum ngs tmm>20000dmr,Local contractor pricing / no national rate
+2026,0570U,,20260101,N,260.50,Neurol tbi alys gfap&uch-l1,National payment amount
+2026,0571U,,20260101,N,2919.60,Onc sol tum dna80&rna10g ngs,National payment amount
+2026,0572U,,20260101,L,0.00,Onc prst8 httl qfish whl bld,Local contractor pricing / no national rate
+2026,0573U,,20260101,L,0.00,Onc pancreas 3bmrk pclf alg,Local contractor pricing / no national rate
+2026,0574U,,20260101,L,0.00,Mtb cfp-10 serum/plsm lc-ms,Local contractor pricing / no national rate
+2026,0575U,,20260101,N,380.00,Trnsplj med lar rtpcr 4genes,National payment amount
+2026,0576U,,20260101,N,3240.00,Trnsplj med lar quan ddcfdna,National payment amount
+2026,0578U,,20260101,N,3873.00,Onc cutan mln rna qpcr 10gen,National payment amount
+2026,0579U,,20260101,N,390.75,Nfro dbtc ckd elisa apoa4,National payment amount
+2026,0580U,,20260101,N,17.21,Bbrgdrferi ld antb detcj 31,National payment amount
+2026,0581U,,20260101,N,325.80,Trnspl med antb nohla 39trgt,National payment amount
+2026,0582U,,20260101,N,7582.20,Rare ds rpd whlgen dna vrnts,National payment amount
+2026,0583U,,20260101,N,3791.10,Rare ds rpd whlgen cmptr dna,National payment amount
+2026,0584U,,20260101,N,540.99,Neuro csf prion prtn qual,National payment amount
+2026,0586U,,20260101,N,2919.60,Onc mrna gen xprsn 216 genes,National payment amount
+2026,0587U,,20260101,N,114.43,Ther rx mntr 60150rx&metabl,National payment amount
+2026,0588U,,20260101,N,760.00,Nfct ds bct/vir 32genes mrna,National payment amount
+2026,0589U,,20260101,N,198.74,Pfas24cmpnd hiperf lc-ms/ms,National payment amount
+2026,0590U,,20260101,L,0.00,Nfct ds bct&fngl dna 44 orgs,Local contractor pricing / no national rate
+2026,0591U,,20260101,N,760.00,Onc prst8 ca alys 3prtns srm,National payment amount
+2026,0592U,,20260101,N,2919.60,Onc hl neo dna tgs 417 genes,National payment amount
+2026,0593U,,20260101,N,634.84,Nfct ds gu pthgn dna 46trgt,National payment amount
+2026,0594U,,20260101,L,0.00,Nfct ds sepsis pncrtc spc,Local contractor pricing / no national rate
+2026,0595U,,20260101,N,262.99,Nfct ds tfp vctrbrn&zoonotic,National payment amount
+2026,0596U,,20260101,L,0.00,Neuro alzds plsm 3dstnct isp,Local contractor pricing / no national rate
+2026,0597U,,20260101,L,0.00,Onc breast rna xprsn 329gens,Local contractor pricing / no national rate
+2026,0598U,,20260101,N,300.00,Gi ibs igg antb 18food items,National payment amount
+2026,0599U,,20260101,N,897.00,Onc pncrtc ca mult ia serum,National payment amount
+2026,0600U,,20260101,L,0.00,Nfct ds wnd infctj 65orgs&30,Local contractor pricing / no national rate
+2026,0601U,,20260101,L,0.00,Nfct ds pji alys 11 bmrks ia,Local contractor pricing / no national rate
+2026,0602U,,20260101,L,0.00,Endocrin dm ins gen mthyltn,Local contractor pricing / no national rate
+2026,0603U,,20260101,L,0.00,Rx asy prsmv 77rx/metablt ur,Local contractor pricing / no national rate
+2026,0604U,,20260101,L,0.00,All&immunology crae 4bk pep,Local contractor pricing / no national rate
+2026,0605U,,20260101,L,0.00,All&immunology hat tpsab1,Local contractor pricing / no national rate
+2026,0606U,,20260101,L,0.00,Hem red cll memb do rbc oge,Local contractor pricing / no national rate
+2026,0607U,,20260101,L,0.00,Reprdtve med ema rtpcr 31bct,Local contractor pricing / no national rate
+2026,0608U,,20260101,L,0.00,Reprdtve med ema rtpcr 10bct,Local contractor pricing / no national rate
+2026,0609U,,20260101,L,0.00,Onc prostate ia tot&free psa,Local contractor pricing / no national rate
+2026,0610U,,20260101,L,0.00,Nfct ds antmcr sc phenotypic,Local contractor pricing / no national rate
+2026,0611U,,20260101,L,0.00,Onc lvr alys >1000 mr cfdna,Local contractor pricing / no national rate
+2026,0612U,,20260101,L,0.00,Onc lvr alys >1000 mr cfdna,Local contractor pricing / no national rate
+2026,0613U,,20260101,L,0.00,Onc uc dna mthyltn&mut 6bmrk,Local contractor pricing / no national rate
+2026,0614U,,20260401,L,0.00,Iem pmd alys 4 nzm cplx page,Local contractor pricing / no national rate
+2026,0615U,,20260401,L,0.00,Bbrgdrferi ld antb detcj 26,Local contractor pricing / no national rate
+2026,0616U,,20260401,L,0.00,Neurol dementia alys >30000,Local contractor pricing / no national rate
+2026,0617U,,20260401,L,0.00,Cv ascvd dna alys >20000,Local contractor pricing / no national rate
+2026,0618U,,20260401,L,0.00,Psyc bd dna mthyl alys>10000,Local contractor pricing / no national rate
+2026,0619U,,20260401,L,0.00,Pulm copd dna alys >18000,Local contractor pricing / no national rate
+2026,0620U,,20260401,L,0.00,Onc hcc dna mthyln alys>5000,Local contractor pricing / no national rate
+2026,0621U,,20260401,L,0.00,Nfct ds lb dna alys>10000,Local contractor pricing / no national rate
+2026,0622U,,20260401,L,0.00,Psyc mdd dna alys >20000,Local contractor pricing / no national rate
+2026,0623U,,20260401,L,0.00,Ai ms dna mthyl alys >5000,Local contractor pricing / no national rate
+2026,0624U,,20260401,L,0.00,Hep nash dna mthyl alys 5000,Local contractor pricing / no national rate
+2026,0625U,,20260401,L,0.00,Endocrinol op dna alys>5000,Local contractor pricing / no national rate
+2026,0626U,,20260401,L,0.00,Neurol pd dna alys >20000,Local contractor pricing / no national rate
+2026,0627U,,20260401,L,0.00,Psyc scz dna alys >15000,Local contractor pricing / no national rate
+2026,0628U,,20260401,L,0.00,Nfro kdn ds genetic cond 449,Local contractor pricing / no national rate
+2026,0629U,,20260401,L,0.00,Nfct ds tb dna aly 1trgt pcr,Local contractor pricing / no national rate
+2026,0630U,,20260401,L,0.00,Onc brst mrna gen prflg 80,Local contractor pricing / no national rate
+2026,0631U,,20260701,L,0.00,Onc sol tum dna seq alys 15,Local contractor pricing / no national rate
+2026,0632U,,20260701,L,0.00,Rbc ag ftl rhd gen alys mpcr,Local contractor pricing / no national rate
+2026,0633U,,20260701,L,0.00,Ob 1-gene n-invas prntl tst,Local contractor pricing / no national rate
+2026,0634U,,20260701,L,0.00,Onc brst ca cfdna evl 11esr1,Local contractor pricing / no national rate
+2026,0635U,,20260701,L,0.00,Ai ad mrna gene xprsn 487gen,Local contractor pricing / no national rate
+2026,0636U,,20260701,L,0.00,Babesia 20 rprtn grps igg,Local contractor pricing / no national rate
+2026,0637U,,20260701,L,0.00,Babesia 20 rprtn grps igm,Local contractor pricing / no national rate
+2026,0638U,,20260701,L,0.00,Bartonella antb detcj 32 igg,Local contractor pricing / no national rate
+2026,0639U,,20260701,L,0.00,Bartonella antb detcj 32 igm,Local contractor pricing / no national rate
+2026,0640U,,20260701,L,0.00,Onc lm tumor cell slctn id,Local contractor pricing / no national rate
+2026,0641U,,20260701,L,0.00,Onc mrd tum dna ngs ffpe 1st,Local contractor pricing / no national rate
+2026,0642U,,20260701,L,0.00,Onc mrd tum dna ngs whl bld,Local contractor pricing / no national rate
+2026,0643U,,20260701,L,0.00,Onc gu ca cfctdna 200gen ngs,Local contractor pricing / no national rate
+2026,0644U,,20260701,L,0.00,Onc leukemia mrd baseline,Local contractor pricing / no national rate
+2026,0645U,,20260701,L,0.00,Onc leukemia mrd based dpcr,Local contractor pricing / no national rate
+2026,0646U,,20260701,L,0.00,Onc mrds wgsa cfdna baseline,Local contractor pricing / no national rate
+2026,0647U,,20260701,L,0.00,Onc mr ds wgsa cfdna ctdna,Local contractor pricing / no national rate
+2026,0648U,,20260701,L,0.00,Onc sol tum tgsa 42/10/18gen,Local contractor pricing / no national rate
+2026,0649U,,20260701,L,0.00,Neuro alz ds dna ngs ad-1&2,Local contractor pricing / no national rate
+2026,0650U,,20260701,L,0.00,Rx metab advrs rxns&rspse 9,Local contractor pricing / no national rate
+2026,0651U,,20260701,L,0.00,Onc hered ca 55gen ngs dmlpa,Local contractor pricing / no national rate
+2026,0652U,,20260701,L,0.00,Rx metab adverse dna alys 13,Local contractor pricing / no national rate
+2026,0653U,,20260701,L,0.00,Nfro inh kdn do dna 700gens,Local contractor pricing / no national rate
+2026,0654U,,20260701,L,0.00,Iem pmd 1nzm complex wb alys,Local contractor pricing / no national rate
+2026,0655U,,20260701,L,0.00,Iem pmd 1nzm complex sk asy,Local contractor pricing / no national rate
+2026,0656U,,20260701,L,0.00,Iem pmd 1nzm complex radact,Local contractor pricing / no national rate
+2026,0657U,,20260701,L,0.00,Rare ds seq alys cmprtr nuc,Local contractor pricing / no national rate
+2026,0658U,,20260701,L,0.00,Rare ds nuc&mitochdrl dna,Local contractor pricing / no national rate
+2026,0659U,,20260701,L,0.00,Rare ds ultrapid wgsalys dna,Local contractor pricing / no national rate
+2026,0660U,,20261001,L,0.00,Hpv gnotyp 18/31/33/35 cfdna,Local contractor pricing / no national rate
+2026,0661U,,20261001,L,0.00,Hpv genotype 16 cfdna ddpcr,Local contractor pricing / no national rate
+2026,0662U,,20261001,L,0.00,Trnsplj med kar rtqpcr 12gen,Local contractor pricing / no national rate
+2026,0663U,,20261001,L,0.00,Ob fetal pltlt ag nipt cfdna,Local contractor pricing / no national rate
+2026,0664U,,20261001,L,0.00,Trnsplj med kaf ngs 13 genes,Local contractor pricing / no national rate
+2026,0665U,,20261001,L,0.00,Hep mash elisa ykl40 rtqpcr,Local contractor pricing / no national rate
+2026,0666U,,20261001,L,0.00,Nfct ds wnd dna mult rtpcr,Local contractor pricing / no national rate
+2026,0667U,,20261001,L,0.00,Iem pmd fgf21 conctrj elisa,Local contractor pricing / no national rate
+2026,0668U,,20261001,L,0.00,Onc pncrs dna 5hmc & glycan,Local contractor pricing / no national rate
+2026,0669U,,20261001,L,0.00,Nfct ds bbb species multdpcr,Local contractor pricing / no national rate
+2026,0670U,,20261001,L,0.00,Rare ds wgsa s/l read cmprtr,Local contractor pricing / no national rate
+2026,0671U,,20261001,L,0.00,Rare ds wgsa s/l rd 2cmprtrs,Local contractor pricing / no national rate
+2026,0672U,,20261001,L,0.00,Rare ds whole exome cmprtr,Local contractor pricing / no national rate
+2026,0673U,,20261001,L,0.00,Rare ds whole exome 2cmprtrs,Local contractor pricing / no national rate
+2026,0674U,,20261001,L,0.00,Rare ds mtdna bld/slv/gendna,Local contractor pricing / no national rate
+2026,0675U,,20261001,L,0.00,Rare ds mtdna prbnd&2cmprtrs,Local contractor pricing / no national rate
+2026,0676U,,20261001,L,0.00,Rare ds wgsa maternal cmprtr,Local contractor pricing / no national rate
+2026,0677U,,20261001,L,0.00,Rare ds wgsa fetal sample,Local contractor pricing / no national rate
+2026,0678U,,20261001,L,0.00,Onc hhm genome seq 117 genes,Local contractor pricing / no national rate
+2026,0679U,,20261001,L,0.00,Onc hhm dna alys >105 genes,Local contractor pricing / no national rate
+2026,0680U,,20261001,L,0.00,Tobac use dna alys 1mthyltn,Local contractor pricing / no national rate
+2026,0681U,,20261001,L,0.00,Tobac use dna alys 2mthyltn,Local contractor pricing / no national rate
+2026,0682U,,20261001,L,0.00,Onc lng ca dna alys 1mthyln,Local contractor pricing / no national rate
+2026,0683U,,20261001,L,0.00,Onc lng ca dna alys 2mthyln,Local contractor pricing / no national rate
+2026,0684U,,20261001,L,0.00,Aud 4mthyltn mrk pcr whl bld,Local contractor pricing / no national rate
+2026,0685U,,20261001,L,0.00,Aud 5mthyltn mrk pcr bld/slv,Local contractor pricing / no national rate
+2026,0686U,,20261001,L,0.00,Onc prst8 mrna gene xprsn 22,Local contractor pricing / no national rate
+2026,0687U,,20261001,L,0.00,Cmprtv alys str mrk dna bucc,Local contractor pricing / no national rate
+2026,0688U,,20261001,L,0.00,Onc clrct ca alys mrd ctdna,Local contractor pricing / no national rate
+2026,0689U,,20261001,L,0.00,Onc clrt ca alys mrd pt-spec,Local contractor pricing / no national rate
+2026,0690U,,20261001,L,0.00,Trnsplj med ar dpcr alys 45,Local contractor pricing / no national rate
+2026,0691U,,20261001,L,0.00,Carrier screening gsap 6gens,Local contractor pricing / no national rate
+2026,0692U,,20261001,L,0.00,Crd pad alys 3prtn ia plasma,Local contractor pricing / no national rate
+2026,0693U,,20261001,L,0.00,Onc h&n ctdna 699 genes vrnt,Local contractor pricing / no national rate
+2026,0694U,,20261001,L,0.00,Onc mg maldi-tof ms isotypes,Local contractor pricing / no national rate
+2026,0695U,,20261001,L,0.00,Onc cns wgsa csf interrog,Local contractor pricing / no national rate
+2026,0696U,,20261001,L,0.00,Onc so tgsa rna alys 350/>,Local contractor pricing / no national rate
+2026,0697U,,20261001,L,0.00,Ob dna gnotyp alys <41 genes,Local contractor pricing / no national rate
+2026,0698U,,20261001,L,0.00,Neuro tbi alys gfap uchl1,Local contractor pricing / no national rate
+2026,36415,,20260101,N,9.34,Coll venous bld venipuncture,National payment amount
+2026,78267,,20260101,N,11.06,Urea breath tst c-14 acquisj,National payment amount
+2026,78268,,20260101,N,94.41,Urea breath test c-14 alys,National payment amount
+2026,80047,,20260101,N,13.73,Basic metablc pnl ionized ca,National payment amount
+2026,80047,QW,20260101,N,13.73,Basic metablc pnl ionized ca,National payment amount
+2026,80048,,20260101,N,8.46,Basic metabolic pnl total ca,National payment amount
+2026,80048,QW,20260101,N,8.46,Basic metabolic pnl total ca,National payment amount
+2026,80051,,20260101,N,7.01,Electrolyte panel,National payment amount
+2026,80051,QW,20260101,N,7.01,Electrolyte panel,National payment amount
+2026,80053,,20260101,N,10.56,Comprehen metabolic panel,National payment amount
+2026,80053,QW,20260101,N,10.56,Comprehen metabolic panel,National payment amount
+2026,80055,,20260101,N,47.81,Obstetric panel,National payment amount
+2026,80061,,20260101,N,13.39,Lipid panel,National payment amount
+2026,80061,QW,20260101,N,13.39,Lipid panel,National payment amount
+2026,80069,,20260101,N,8.68,Renal function panel,National payment amount
+2026,80069,QW,20260101,N,8.68,Renal function panel,National payment amount
+2026,80074,,20260101,N,47.63,Acute hepatitis panel,National payment amount
+2026,80076,,20260101,N,8.17,Hepatic function panel,National payment amount
+2026,80081,,20260101,N,74.86,Obstetric panel inc hiv tstg,National payment amount
+2026,80143,,20260101,N,18.64,Drug assay acetaminophen,National payment amount
+2026,80145,,20260101,N,38.57,Drug assay adalimumab,National payment amount
+2026,80150,,20260101,N,15.08,Assay of amikacin,National payment amount
+2026,80151,,20260101,N,18.64,Drug assay amiodarone,National payment amount
+2026,80155,,20260101,N,38.57,Drug assay caffeine,National payment amount
+2026,80156,,20260101,N,14.57,Assay carbamazepine total,National payment amount
+2026,80157,,20260101,N,13.25,Assay carbamazepine free,National payment amount
+2026,80158,,20260101,N,18.05,Drug assay cyclosporine,National payment amount
+2026,80159,,20260101,N,20.15,Drug assay clozapine,National payment amount
+2026,80161,,20260101,N,18.64,"Asy carbamazepin 10,11-epxid",National payment amount
+2026,80162,,20260101,N,13.28,Assay of digoxin total,National payment amount
+2026,80163,,20260101,N,13.28,Assay of digoxin free,National payment amount
+2026,80164,,20260101,N,13.54,Assay dipropylacetic acd tot,National payment amount
+2026,80165,,20260101,N,13.54,Dipropylacetic acid free,National payment amount
+2026,80167,,20260101,N,18.64,Drug assay felbamate,National payment amount
+2026,80168,,20260101,N,16.34,Assay of ethosuximide,National payment amount
+2026,80169,,20260101,N,13.73,Drug assay everolimus,National payment amount
+2026,80170,,20260101,N,16.38,Assay of gentamicin,National payment amount
+2026,80171,,20260101,N,21.67,Drug screen quant gabapentin,National payment amount
+2026,80173,,20260101,N,15.78,Assay of haloperidol,National payment amount
+2026,80175,,20260101,N,13.25,Drug screen quan lamotrigine,National payment amount
+2026,80176,,20260101,N,14.69,Assay of lidocaine,National payment amount
+2026,80177,,20260101,N,13.25,Drug scrn quan levetiracetam,National payment amount
+2026,80178,,20260101,N,6.61,Assay of lithium,National payment amount
+2026,80178,QW,20260101,N,6.61,Assay of lithium,National payment amount
+2026,80179,,20260101,N,18.64,Drug assay salicylate,National payment amount
+2026,80180,,20260101,N,18.05,Drug scrn quan mycophenolate,National payment amount
+2026,80181,,20260101,N,18.64,Drug assay flecainide,National payment amount
+2026,80183,,20260101,N,13.25,Drug scrn quant oxcarbazepin,National payment amount
+2026,80184,,20260101,N,15.30,Assay of phenobarbital,National payment amount
+2026,80185,,20260101,N,13.25,Assay of phenytoin total,National payment amount
+2026,80186,,20260101,N,13.76,Assay of phenytoin free,National payment amount
+2026,80187,,20260101,N,27.11,Drug assay posaconazole,National payment amount
+2026,80188,,20260101,N,16.59,Assay of primidone,National payment amount
+2026,80189,,20260101,N,27.11,Drug assay itraconazole,National payment amount
+2026,80190,,20260101,N,60.00,Assay of procainamide,National payment amount
+2026,80192,,20260101,N,16.75,Assay of procainamide,National payment amount
+2026,80193,,20260101,N,38.57,Drug assay leflunomide,National payment amount
+2026,80194,,20260101,N,14.60,Assay of quinidine,National payment amount
+2026,80195,,20260101,N,13.73,Assay of sirolimus,National payment amount
+2026,80197,,20260101,N,13.73,Assay of tacrolimus,National payment amount
+2026,80198,,20260101,N,14.14,Assay of theophylline,National payment amount
+2026,80199,,20260101,N,27.11,Drug screen quant tiagabine,National payment amount
+2026,80200,,20260101,N,16.13,Assay of tobramycin,National payment amount
+2026,80201,,20260101,N,11.92,Assay of topiramate,National payment amount
+2026,80202,,20260101,N,13.54,Assay of vancomycin,National payment amount
+2026,80203,,20260101,N,13.25,Drug screen quant zonisamide,National payment amount
+2026,80204,,20260101,N,38.57,Drug assay methotrexate,National payment amount
+2026,80210,,20260101,N,27.11,Drug assay rufinamide,National payment amount
+2026,80220,,20260101,N,18.64,Drug asy hydroxychloroquine,National payment amount
+2026,80230,,20260101,N,38.57,Drug assay infliximab,National payment amount
+2026,80235,,20260101,N,27.11,Drug assay lacosamide,National payment amount
+2026,80280,,20260101,N,38.57,Drug assay vedolizumab,National payment amount
+2026,80285,,20260101,N,27.11,Drug assay voriconazole,National payment amount
+2026,80299,,20260101,N,18.64,Quantitative assay drug,National payment amount
+2026,80305,,20260101,N,12.60,Drug test prsmv dir opt obs,National payment amount
+2026,80305,QW,20260101,N,12.60,Drug test prsmv dir opt obs,National payment amount
+2026,80306,,20260101,N,17.14,Drug test prsmv instrmnt,National payment amount
+2026,80307,,20260101,N,62.14,Drug test prsmv chem anlyzr,National payment amount
+2026,80400,,20260101,N,32.62,Acth stimulation panel,National payment amount
+2026,80402,,20260101,N,86.96,Acth stimulation panel,National payment amount
+2026,80406,,20260101,N,78.26,Acth stimulation panel,National payment amount
+2026,80408,,20260101,N,125.50,Aldosterone suppression eval,National payment amount
+2026,80410,,20260101,N,80.37,Calcitonin stimul panel,National payment amount
+2026,80412,,20260101,N,801.62,Crh stimulation panel,National payment amount
+2026,80414,,20260101,N,51.64,Testosterone response panel,National payment amount
+2026,80415,,20260101,N,55.89,Tot estradiol response panel,National payment amount
+2026,80416,,20260101,N,209.32,Renin stimulation panel,National payment amount
+2026,80417,,20260101,N,43.99,Renin stimulation panel,National payment amount
+2026,80418,,20260101,N,579.48,Pituitary evaluation panel,National payment amount
+2026,80420,,20260101,N,161.88,Dexamethasone panel,National payment amount
+2026,80422,,20260101,N,46.07,Glucagon tolerance panel,National payment amount
+2026,80424,,20260101,N,50.50,Glucagon tolerance panel,National payment amount
+2026,80426,,20260101,N,148.41,Gonadotropin hormone panel,National payment amount
+2026,80428,,20260101,N,66.70,Growth hormone panel,National payment amount
+2026,80430,,20260101,N,129.33,Growth hormone panel,National payment amount
+2026,80432,,20260101,N,165.61,Insulin suppression panel,National payment amount
+2026,80434,,20260101,N,285.03,Insulin tolerance panel,National payment amount
+2026,80435,,20260101,N,103.00,Insulin tolerance panel,National payment amount
+2026,80436,,20260101,N,91.16,Metyrapone panel,National payment amount
+2026,80438,,20260101,N,50.41,Trh stimulation panel,National payment amount
+2026,80439,,20260101,N,67.21,Trh stimulation panel,National payment amount
+2026,81000,,20260101,N,4.02,Urinalysis nonauto w/scope,National payment amount
+2026,81001,,20260101,N,3.17,Urinalysis auto w/scope,National payment amount
+2026,81002,,20260101,N,3.48,Urinalysis nonauto w/o scope,National payment amount
+2026,81003,,20260101,N,2.25,Urinalysis auto w/o scope,National payment amount
+2026,81003,QW,20260101,N,2.25,Urinalysis auto w/o scope,National payment amount
+2026,81005,,20260101,N,2.17,Urinalysis,National payment amount
+2026,81007,,20260101,N,29.98,Urine screen for bacteria,National payment amount
+2026,81007,QW,20260101,N,29.98,Urine screen for bacteria,National payment amount
+2026,81015,,20260101,N,3.05,Microscopic exam of urine,National payment amount
+2026,81020,,20260101,N,4.70,Urinalysis glass test,National payment amount
+2026,81025,,20260101,N,8.61,Urine pregnancy test,National payment amount
+2026,81050,,20260101,N,3.64,Urinalysis volume measure,National payment amount
+2026,81105,,20260101,N,122.22,Hpa-1 genotyping,National payment amount
+2026,81106,,20260101,N,122.22,Hpa-2 genotyping,National payment amount
+2026,81107,,20260101,N,122.22,Hpa-3 genotyping,National payment amount
+2026,81108,,20260101,N,122.22,Hpa-4 genotyping,National payment amount
+2026,81109,,20260101,N,122.22,Hpa-5 genotyping,National payment amount
+2026,81110,,20260101,N,122.22,Hpa-6 genotyping,National payment amount
+2026,81111,,20260101,N,122.22,Hpa-9 genotyping,National payment amount
+2026,81112,,20260101,N,122.22,Hpa-15 genotyping,National payment amount
+2026,81120,,20260101,N,193.25,Idh1 common variants,National payment amount
+2026,81121,,20260101,N,295.79,Idh2 common variants,National payment amount
+2026,81161,,20260101,N,279.00,Dmd dup/delet analysis,National payment amount
+2026,81162,,20260101,N,1824.88,Brca1&2 gen full seq dup/del,National payment amount
+2026,81163,,20260101,N,468.00,Brca1&2 gene full seq alys,National payment amount
+2026,81164,,20260101,N,584.23,Brca1&2 gen ful dup/del alys,National payment amount
+2026,81165,,20260101,N,282.88,Brca1 gene full seq alys,National payment amount
+2026,81166,,20260101,N,301.35,Brca1 gene full dup/del alys,National payment amount
+2026,81167,,20260101,N,282.88,Brca2 gene full dup/del alys,National payment amount
+2026,81168,,20260101,N,207.31,Ccnd1/igh translocation alys,National payment amount
+2026,81170,,20260101,N,300.00,Abl1 gene,National payment amount
+2026,81171,,20260101,N,137.00,Aff2 gen aly detc abnl allel,National payment amount
+2026,81172,,20260101,N,274.83,Aff2 gen alys charac alleles,National payment amount
+2026,81173,,20260101,N,301.35,Ar gene full gene sequence,National payment amount
+2026,81174,,20260101,N,185.20,Ar gene known famil variant,National payment amount
+2026,81175,,20260101,N,676.50,Asxl1 full gene sequence,National payment amount
+2026,81176,,20260101,N,241.90,Asxl1 gene target seq alys,National payment amount
+2026,81177,,20260101,N,137.00,Atn1 gene detc abnor alleles,National payment amount
+2026,81178,,20260101,N,137.00,Atxn1 gene detc abnor allele,National payment amount
+2026,81179,,20260101,N,137.00,Atxn2 gene detc abnor allele,National payment amount
+2026,81180,,20260101,N,137.00,Atxn3 gene detc abnor allele,National payment amount
+2026,81181,,20260101,N,137.00,Atxn7 gene detc abnor allele,National payment amount
+2026,81182,,20260101,N,137.00,Atxn8os gen detc abnor allel,National payment amount
+2026,81183,,20260101,N,137.00,Atxn10 gene detc abnor allel,National payment amount
+2026,81184,,20260101,N,137.00,Cacna1a gen detc abnor allel,National payment amount
+2026,81185,,20260101,N,846.27,Cacna1a gene full gene seq,National payment amount
+2026,81186,,20260101,N,185.20,Cacna1a gen known famil vrnt,National payment amount
+2026,81187,,20260101,N,137.00,Cnbp gene detc abnor allele,National payment amount
+2026,81188,,20260101,N,137.00,Cstb gene detc abnor allele,National payment amount
+2026,81189,,20260101,N,274.83,Cstb gene full gene sequence,National payment amount
+2026,81190,,20260101,N,185.20,Cstb gene known famil vrnt,National payment amount
+2026,81191,,20260101,N,207.31,Ntrk1 translocation analysis,National payment amount
+2026,81192,,20260101,N,207.31,Ntrk2 translocation analysis,National payment amount
+2026,81193,,20260101,N,207.31,Ntrk3 translocation analysis,National payment amount
+2026,81194,,20260101,N,518.28,Ntrk translocation analysis,National payment amount
+2026,81195,,20260101,N,1863.22,Cytog genom-wid alys hem mal,National payment amount
+2026,81200,,20260101,N,47.25,Aspa gene,National payment amount
+2026,81201,,20260101,N,780.00,Apc gene full sequence,National payment amount
+2026,81202,,20260101,N,280.00,Apc gene known fam variants,National payment amount
+2026,81203,,20260101,N,200.00,Apc gene dup/delet variants,National payment amount
+2026,81204,,20260101,N,137.00,Ar gene charac alleles,National payment amount
+2026,81205,,20260101,N,94.99,Bckdhb gene,National payment amount
+2026,81206,,20260101,N,163.96,Bcr/abl1 gene major bp,National payment amount
+2026,81207,,20260101,N,144.84,Bcr/abl1 gene minor bp,National payment amount
+2026,81208,,20260101,N,214.62,Bcr/abl1 gene other bp,National payment amount
+2026,81209,,20260101,N,39.31,Blm gene,National payment amount
+2026,81210,,20260101,N,175.40,Braf gene,National payment amount
+2026,81212,,20260101,N,440.00,Brca1&2 185&5385&6174 vrnt,National payment amount
+2026,81215,,20260101,N,375.25,Brca1 gene known famil vrnt,National payment amount
+2026,81216,,20260101,N,185.12,Brca2 gene full seq alys,National payment amount
+2026,81217,,20260101,N,375.25,Brca2 gene known famil vrnt,National payment amount
+2026,81218,,20260101,N,241.90,Cebpa gene full sequence,National payment amount
+2026,81219,,20260101,N,121.63,Calr gene com variants,National payment amount
+2026,81220,,20260101,N,556.60,Cftr gene com variants,National payment amount
+2026,81221,,20260101,N,97.22,Cftr gene known fam variants,National payment amount
+2026,81222,,20260101,N,435.07,Cftr gene dup/delet variants,National payment amount
+2026,81223,,20260101,N,499.00,Cftr gene full sequence,National payment amount
+2026,81224,,20260101,N,168.75,Cftr gene intron poly t,National payment amount
+2026,81225,,20260101,N,291.36,Cyp2c19 gene com variants,National payment amount
+2026,81226,,20260101,N,450.91,Cyp2d6 gene com variants,National payment amount
+2026,81227,,20260101,N,174.81,Cyp2c9 gene com variants,National payment amount
+2026,81228,,20260101,N,900.00,Cytog alys chrml abnr cgh,National payment amount
+2026,81229,,20260101,N,1160.00,Cytog alys chrml abnr snpcgh,National payment amount
+2026,81230,,20260101,N,174.81,Cyp3a4 gene common variants,National payment amount
+2026,81231,,20260101,N,174.81,Cyp3a5 gene common variants,National payment amount
+2026,81232,,20260101,N,174.81,Dpyd gene common variants,National payment amount
+2026,81233,,20260101,N,175.40,Btk gene common variants,National payment amount
+2026,81234,,20260101,N,137.00,Dmpk gene detc abnor allele,National payment amount
+2026,81235,,20260101,N,324.58,Egfr gene com variants,National payment amount
+2026,81236,,20260101,N,282.88,Ezh2 gene full gene sequence,National payment amount
+2026,81237,,20260101,N,175.40,Ezh2 gene common variants,National payment amount
+2026,81238,,20260101,N,600.00,F9 full gene sequence,National payment amount
+2026,81239,,20260101,N,274.83,Dmpk gene charac alleles,National payment amount
+2026,81240,,20260101,N,65.69,F2 gene,National payment amount
+2026,81241,,20260101,N,73.37,F5 gene,National payment amount
+2026,81242,,20260101,N,36.62,Fancc gene,National payment amount
+2026,81243,,20260101,N,57.04,Fmr1 gen aly detc abnl allel,National payment amount
+2026,81244,,20260101,N,44.89,Fmr1 gen alys charac alleles,National payment amount
+2026,81245,,20260101,N,165.51,Flt3 gene,National payment amount
+2026,81246,,20260101,N,83.00,Flt3 gene analysis,National payment amount
+2026,81247,,20260101,N,174.81,G6pd gene alys cmn variant,National payment amount
+2026,81248,,20260101,N,375.25,G6pd known familial variant,National payment amount
+2026,81249,,20260101,N,600.00,G6pd full gene sequence,National payment amount
+2026,81250,,20260101,N,58.49,G6pc gene,National payment amount
+2026,81251,,20260101,N,47.25,Gba gene,National payment amount
+2026,81252,,20260101,N,101.12,Gjb2 gene full sequence,National payment amount
+2026,81253,,20260101,N,61.52,Gjb2 gene known fam variants,National payment amount
+2026,81254,,20260101,N,35.00,Gjb6 gene com variants,National payment amount
+2026,81255,,20260101,N,51.45,Hexa gene,National payment amount
+2026,81256,,20260101,N,65.36,Hfe gene,National payment amount
+2026,81257,,20260101,N,102.26,Hba1/hba2 gene,National payment amount
+2026,81258,,20260101,N,375.25,Hba1/hba2 gene fam vrnt,National payment amount
+2026,81259,,20260101,N,600.00,Hba1/hba2 full gene sequence,National payment amount
+2026,81260,,20260101,N,39.31,Ikbkap gene,National payment amount
+2026,81261,,20260101,N,197.99,Igh gene rearrange amp meth,National payment amount
+2026,81262,,20260101,N,68.55,Igh gene rearrang dir probe,National payment amount
+2026,81263,,20260101,N,294.52,Igh vari regional mutation,National payment amount
+2026,81264,,20260101,N,172.73,Igk rearrangeabn clonal pop,National payment amount
+2026,81265,,20260101,N,233.07,Str markers specimen anal,National payment amount
+2026,81266,,20260101,N,304.81,Str markers spec anal addl,National payment amount
+2026,81267,,20260101,N,207.46,Chimerism anal no cell selec,National payment amount
+2026,81268,,20260101,N,260.79,Chimerism anal w/cell select,National payment amount
+2026,81269,,20260101,N,202.40,Hba1/hba2 gene dup/del vrnts,National payment amount
+2026,81270,,20260101,N,91.66,Jak2 gene,National payment amount
+2026,81271,,20260101,N,137.00,Htt gene detc abnor alleles,National payment amount
+2026,81272,,20260101,N,329.51,Kit gene targeted seq analys,National payment amount
+2026,81273,,20260101,N,124.87,Kit gene analys d816 variant,National payment amount
+2026,81274,,20260101,N,274.83,Htt gene charac alleles,National payment amount
+2026,81275,,20260101,N,193.25,Kras gene variants exon 2,National payment amount
+2026,81276,,20260101,N,193.25,Kras gene addl variants,National payment amount
+2026,81277,,20260101,N,1160.00,Cytogenomic neo microra alys,National payment amount
+2026,81278,,20260101,N,207.31,Igh@/bcl2 translocation alys,National payment amount
+2026,81279,,20260101,N,185.20,Jak2 gene trgt sequence alys,National payment amount
+2026,81283,,20260101,N,73.37,Ifnl3 gene,National payment amount
+2026,81284,,20260101,N,137.00,Fxn gene detc abnor alleles,National payment amount
+2026,81285,,20260101,N,274.83,Fxn gene charac alleles,National payment amount
+2026,81286,,20260101,N,274.83,Fxn gene full gene sequence,National payment amount
+2026,81287,,20260101,N,124.64,Mgmt gene prmtr mthyltn alys,National payment amount
+2026,81288,,20260101,N,192.32,Mlh1 gene,National payment amount
+2026,81289,,20260101,N,185.20,Fxn gene known famil variant,National payment amount
+2026,81290,,20260101,N,39.31,Mcoln1 gene,National payment amount
+2026,81291,,20260101,N,65.34,Mthfr gene,National payment amount
+2026,81292,,20260101,N,675.40,Mlh1 gene full seq,National payment amount
+2026,81293,,20260101,N,331.00,Mlh1 gene known variants,National payment amount
+2026,81294,,20260101,N,202.40,Mlh1 gene dup/delete variant,National payment amount
+2026,81295,,20260101,N,381.70,Msh2 gene full seq,National payment amount
+2026,81296,,20260101,N,337.73,Msh2 gene known variants,National payment amount
+2026,81297,,20260101,N,213.30,Msh2 gene dup/delete variant,National payment amount
+2026,81298,,20260101,N,641.85,Msh6 gene full seq,National payment amount
+2026,81299,,20260101,N,308.00,Msh6 gene known variants,National payment amount
+2026,81300,,20260101,N,238.00,Msh6 gene dup/delete variant,National payment amount
+2026,81301,,20260101,N,348.56,Microsatellite instability,National payment amount
+2026,81302,,20260101,N,527.87,Mecp2 gene full seq,National payment amount
+2026,81303,,20260101,N,120.00,Mecp2 gene known variant,National payment amount
+2026,81304,,20260101,N,150.00,Mecp2 gene dup/delet variant,National payment amount
+2026,81305,,20260101,N,175.40,Myd88 gene p.leu265pro vrnt,National payment amount
+2026,81306,,20260101,N,291.36,Nudt15 gene common variants,National payment amount
+2026,81307,,20260101,N,676.50,Palb2 gene full gene seq,National payment amount
+2026,81308,,20260101,N,301.35,Palb2 gene known famil vrnt,National payment amount
+2026,81309,,20260101,N,274.83,Pik3ca gene trgt seq alys,National payment amount
+2026,81310,,20260101,N,246.52,Npm1 gene,National payment amount
+2026,81311,,20260101,N,295.79,Nras gene variants exon 2&3,National payment amount
+2026,81312,,20260101,N,137.00,Pabpn1 gene detc abnor allel,National payment amount
+2026,81313,,20260101,N,255.05,Pca3/klk3 antigen,National payment amount
+2026,81314,,20260101,N,329.51,Pdgfra gene,National payment amount
+2026,81315,,20260101,N,207.31,Pml/raralpha com breakpoints,National payment amount
+2026,81316,,20260101,N,207.31,Pml/raralpha 1 breakpoint,National payment amount
+2026,81317,,20260101,N,676.50,Pms2 gene full seq analysis,National payment amount
+2026,81318,,20260101,N,331.00,Pms2 known familial variants,National payment amount
+2026,81319,,20260101,N,203.50,Pms2 gene dup/delet variants,National payment amount
+2026,81320,,20260101,N,291.36,Plcg2 gene common variants,National payment amount
+2026,81321,,20260101,N,600.00,Pten gene full sequence,National payment amount
+2026,81322,,20260101,N,46.60,Pten gene known fam variant,National payment amount
+2026,81323,,20260101,N,300.00,Pten gene dup/delet variant,National payment amount
+2026,81324,,20260101,N,758.36,Pmp22 gene dup/delet,National payment amount
+2026,81325,,20260101,N,769.58,Pmp22 gene full sequence,National payment amount
+2026,81326,,20260101,N,46.60,Pmp22 gene known fam variant,National payment amount
+2026,81327,,20260101,N,192.00,Sept9 gen prmtr mthyltn alys,National payment amount
+2026,81328,,20260101,N,174.81,Slco1b1 gene com variants,National payment amount
+2026,81329,,20260101,N,137.00,Smn1 gene dos/deletion alys,National payment amount
+2026,81330,,20260101,N,47.00,Smpd1 gene common variants,National payment amount
+2026,81331,,20260101,N,51.07,Snrpn/ube3a gene,National payment amount
+2026,81332,,20260101,N,43.65,Serpina1 gene,National payment amount
+2026,81333,,20260101,N,137.00,Tgfbi gene common variants,National payment amount
+2026,81334,,20260101,N,329.51,Runx1 gene targeted seq alys,National payment amount
+2026,81335,,20260101,N,174.81,Tpmt gene com variants,National payment amount
+2026,81336,,20260101,N,301.35,Smn1 gene full gene sequence,National payment amount
+2026,81337,,20260101,N,185.20,Smn1 gen nown famil seq vrnt,National payment amount
+2026,81338,,20260101,N,150.33,Mpl gene common variants,National payment amount
+2026,81339,,20260101,N,185.20,Mpl gene seq alys exon 10,National payment amount
+2026,81340,,20260101,N,208.92,Trb@ gene rearrange amplify,National payment amount
+2026,81341,,20260101,N,49.59,Trb@ gene rearrange dirprobe,National payment amount
+2026,81342,,20260101,N,201.50,Trg gene rearrangement anal,National payment amount
+2026,81343,,20260101,N,137.00,Ppp2r2b gen detc abnor allel,National payment amount
+2026,81344,,20260101,N,137.00,Tbp gene detc abnor alleles,National payment amount
+2026,81345,,20260101,N,185.20,Tert gene targeted seq alys,National payment amount
+2026,81346,,20260101,N,174.81,Tyms gene com variants,National payment amount
+2026,81347,,20260101,N,193.25,Sf3b1 gene common variants,National payment amount
+2026,81348,,20260101,N,175.40,Srsf2 gene common variants,National payment amount
+2026,81349,,20260101,N,1197.94,Cytog alys chrml abnr lw-ps,National payment amount
+2026,81350,,20260101,N,234.00,Ugt1a1 gene common variants,National payment amount
+2026,81351,,20260101,N,641.85,Tp53 gene full gene sequence,National payment amount
+2026,81352,,20260101,N,329.51,Tp53 gene trgt sequence alys,National payment amount
+2026,81353,,20260101,N,308.00,Tp53 gene known famil vrnt,National payment amount
+2026,81354,,20260101,N,1263.53,Cytog alys chrml abnor ogm,National payment amount
+2026,81355,,20260101,N,88.20,Vkorc1 gene,National payment amount
+2026,81357,,20260101,N,193.25,U2af1 gene common variants,National payment amount
+2026,81360,,20260101,N,193.25,Zrsr2 gene common variants,National payment amount
+2026,81361,,20260101,N,174.81,Hbb gene com variants,National payment amount
+2026,81362,,20260101,N,375.25,Hbb gene known fam variant,National payment amount
+2026,81363,,20260101,N,202.40,Hbb gene dup/del variants,National payment amount
+2026,81364,,20260101,N,324.58,Hbb full gene sequence,National payment amount
+2026,81370,,20260101,N,402.12,Hla i & ii typing lr,National payment amount
+2026,81371,,20260101,N,404.52,Hla i & ii type verify lr,National payment amount
+2026,81372,,20260101,N,403.59,Hla i typing complete lr,National payment amount
+2026,81373,,20260101,N,127.43,Hla i typing 1 locus lr,National payment amount
+2026,81374,,20260101,N,74.33,Hla i typing 1 antigen lr,National payment amount
+2026,81375,,20260101,N,220.74,Hla ii typing ag equiv lr,National payment amount
+2026,81376,,20260101,N,122.22,Hla ii typing 1 locus lr,National payment amount
+2026,81377,,20260101,N,94.74,Hla ii type 1 ag equiv lr,National payment amount
+2026,81378,,20260101,N,345.57,Hla i & ii typing hr,National payment amount
+2026,81379,,20260101,N,335.38,Hla i typing complete hr,National payment amount
+2026,81380,,20260101,N,177.25,Hla i typing 1 locus hr,National payment amount
+2026,81381,,20260101,N,169.90,Hla i typing 1 allele hr,National payment amount
+2026,81382,,20260101,N,123.68,Hla ii typing 1 loc hr,National payment amount
+2026,81383,,20260101,N,109.13,Hla ii typing 1 allele hr,National payment amount
+2026,81400,,20260101,N,63.96,Mopath procedure level 1,National payment amount
+2026,81401,,20260101,N,137.00,Mopath procedure level 2,National payment amount
+2026,81402,,20260101,N,150.33,Mopath procedure level 3,National payment amount
+2026,81403,,20260101,N,185.20,Mopath procedure level 4,National payment amount
+2026,81404,,20260101,N,274.83,Mopath procedure level 5,National payment amount
+2026,81405,,20260101,N,301.35,Mopath procedure level 6,National payment amount
+2026,81406,,20260101,N,282.88,Mopath procedure level 7,National payment amount
+2026,81407,,20260101,N,846.27,Mopath procedure level 8,National payment amount
+2026,81408,,20260101,N,2000.00,Mopath procedure level 9,National payment amount
+2026,81410,,20260101,N,504.00,Aortic dysfunction/dilation,National payment amount
+2026,81411,,20260101,N,1350.19,Aortic dysfunction/dilation,National payment amount
+2026,81412,,20260101,N,2448.56,Ashkenazi jewish assoc dis,National payment amount
+2026,81413,,20260101,N,584.90,Car ion chnnlpath inc 10 gns,National payment amount
+2026,81414,,20260101,N,584.90,Car ion chnnlpath inc 2 gns,National payment amount
+2026,81415,,20260101,N,4780.00,Exome sequence analysis,National payment amount
+2026,81416,,20260101,N,12000.00,Exome sequence analysis,National payment amount
+2026,81417,,20260101,N,320.00,Exome re-evaluation,National payment amount
+2026,81418,,20260101,N,917.08,Rx metab gen seq alys pnl 6,National payment amount
+2026,81419,,20260101,N,2448.56,Epilepsy gen seq alys panel,National payment amount
+2026,81420,,20260101,N,759.05,Fetal chrmoml aneuploidy,National payment amount
+2026,81422,,20260101,N,759.05,Fetal chrmoml microdeltj,National payment amount
+2026,81425,,20260101,N,5031.20,Genome sequence analysis,National payment amount
+2026,81426,,20260101,N,2709.95,Genome sequence analysis,National payment amount
+2026,81427,,20260101,N,2337.65,Genome re-evaluation,National payment amount
+2026,81430,,20260101,N,1625.00,Hearing loss sequence analys,National payment amount
+2026,81431,,20260101,N,679.57,Hearing loss dup/del analys,National payment amount
+2026,81432,,20260101,N,1303.95,Hrdtry brst ca-rlatd do 5+,National payment amount
+2026,81434,,20260101,N,597.91,Hered rta do gen seq 15,National payment amount
+2026,81435,,20260101,N,1303.95,Hered colon ca-rlatd do 5+,National payment amount
+2026,81437,,20260101,N,1303.95,Hered neuroend tum-rlt do 5+,National payment amount
+2026,81439,,20260101,N,584.90,Hrdtry cardmypy gene panel,National payment amount
+2026,81440,,20260101,N,3324.00,Mitochondrial gene,National payment amount
+2026,81441,,20260101,N,2448.56,Ibmfs seq alys pnl 30 genes,National payment amount
+2026,81442,,20260101,N,2143.60,Noonan spectrum disorders,National payment amount
+2026,81443,,20260101,N,2448.56,Genetic tstg severe inh cond,National payment amount
+2026,81445,,20260101,N,597.91,So neo gsap 5-50dna/dna&rna,National payment amount
+2026,81448,,20260101,N,584.90,Hrdtry perph neurphy panel,National payment amount
+2026,81449,,20260101,N,597.91,So neo gsap 5-50 rna alys,National payment amount
+2026,81450,,20260101,N,759.53,Hl neo gsap 5-50dna/dna&rna,National payment amount
+2026,81451,,20260101,N,759.53,Hl neo gsap 5-50 rna alys,National payment amount
+2026,81455,,20260101,N,2919.60,So/hl 51/>gsap dna/dna&rna,National payment amount
+2026,81456,,20260101,N,2919.60,So/hl 51/>gsap rna alys,National payment amount
+2026,81457,,20260101,N,896.87,So neo gsap dna mcrstl ins,National payment amount
+2026,81458,,20260101,N,1046.35,So gsap dna cpy nmbr&mcrstl,National payment amount
+2026,81459,,20260101,N,2989.55,So neo gsap dna/dna&rna,National payment amount
+2026,81460,,20260101,N,1287.00,Whole mitochondrial genome,National payment amount
+2026,81462,,20260101,N,1195.83,So gsap cll fr dna/dna&rna,National payment amount
+2026,81463,,20260101,N,1345.31,So gsap cl fr cpy nmbr&mcrst,National payment amount
+2026,81464,,20260101,N,3288.51,So gsap cll fr mcrstl ins,National payment amount
+2026,81465,,20260101,N,936.00,Whole mitochondrial genome,National payment amount
+2026,81470,,20260101,N,914.00,X-linked intellectual dblt,National payment amount
+2026,81471,,20260101,N,914.00,X-linked intellectual dblt,National payment amount
+2026,81490,,20260101,N,840.65,Autoimmune ra alys 12 bmrk,National payment amount
+2026,81493,,20260101,N,1050.00,Cor artery disease mrna,National payment amount
+2026,81500,,20260101,N,260.50,Onco (ovar) two proteins,National payment amount
+2026,81503,,20260101,N,897.00,Onco (ovar) five proteins,National payment amount
+2026,81504,,20260101,N,520.00,Oncology tissue of origin,National payment amount
+2026,81506,,20260101,N,68.92,Endo assay seven anal,National payment amount
+2026,81507,,20260101,N,795.00,Fetal aneuploidy trisom risk,National payment amount
+2026,81508,,20260101,N,54.30,Ftl cgen abnor two proteins,National payment amount
+2026,81509,,20260101,N,1487.37,Ftl cgen abnor 3 proteins,National payment amount
+2026,81510,,20260101,N,55.54,Ftl cgen abnor three anal,National payment amount
+2026,81511,,20260101,N,153.50,Ftl cgen abnor four anal,National payment amount
+2026,81512,,20260101,N,69.52,Ftl cgen abnor five anal,National payment amount
+2026,81513,,20260101,N,142.63,Nfct ds bv rna vag flu alg,National payment amount
+2026,81514,,20260101,N,262.99,Nfct ds bv&vaginitis dna alg,National payment amount
+2026,81514,QW,20260101,N,262.99,Nfct ds bv&vaginitis dna alg,National payment amount
+2026,81515,,20260101,N,262.99,Nfct ds bv&vaginitis dna alg,National payment amount
+2026,81515,QW,20260101,N,262.99,Nfct ds bv&vaginitis dna alg,National payment amount
+2026,81517,,20260101,N,176.19,Liver ds alys 3 bmrk srm alg,National payment amount
+2026,81518,,20260101,N,3873.00,Onc brst mrna 11 genes,National payment amount
+2026,81519,,20260101,N,3873.00,Oncology breast mrna,National payment amount
+2026,81520,,20260101,N,2510.21,Onc breast mrna 58 genes,National payment amount
+2026,81521,,20260101,N,3873.00,Onc breast mrna 70 genes,National payment amount
+2026,81522,,20260101,N,3873.00,Onc breast mrna 12 genes,National payment amount
+2026,81523,,20260101,N,3873.00,Onc brst mrna 70 cnt 31 gene,National payment amount
+2026,81524,,20260101,L,0.00,"Onc cns tum dna mthyl 10,000",Local contractor pricing / no national rate
+2026,81525,,20260101,N,3116.00,Oncology colon mrna,National payment amount
+2026,81528,,20260101,N,508.87,Oncology colorectal scr,National payment amount
+2026,81529,,20260101,N,7193.00,Onc cutan mlnma mrna 31 gene,National payment amount
+2026,81535,,20260101,N,579.46,Oncology gynecologic,National payment amount
+2026,81536,,20260101,N,177.56,Oncology gynecologic,National payment amount
+2026,81538,,20260101,N,2871.00,Oncology lung,National payment amount
+2026,81539,,20260101,N,760.00,Oncology prostate prob score,National payment amount
+2026,81540,,20260101,N,3750.00,Oncology tum unknown origin,National payment amount
+2026,81541,,20260101,N,3873.00,Onc prostate mrna 46 genes,National payment amount
+2026,81542,,20260101,N,3873.00,Onc prostate mrna 22 cnt gen,National payment amount
+2026,81546,,20260101,N,3600.00,"Onc thyr mrna 10,196 gen alg",National payment amount
+2026,81551,,20260101,N,2030.00,Onc prostate 3 genes,National payment amount
+2026,81552,,20260101,N,7776.00,Onc uveal mlnma mrna 15 gene,National payment amount
+2026,81554,,20260101,N,5409.60,Pulm ds ipf mrna 190 gen alg,National payment amount
+2026,81558,,20260101,N,3240.00,Trnspl rej kdn mrna qpcr 139,National payment amount
+2026,81560,,20260101,N,640.73,Trnsplj pd lvr&bwl cd154+cll,National payment amount
+2026,81595,,20260101,N,3240.00,Cardiology hrt trnspl mrna,National payment amount
+2026,81596,,20260101,N,72.19,Nfct ds chrnc hcv 6 assays,National payment amount
+2026,82009,,20260101,N,4.52,Ketone bodys qual,National payment amount
+2026,82010,,20260101,N,8.17,Ketone bodys quan,National payment amount
+2026,82010,QW,20260101,N,8.17,Ketone bodys quan,National payment amount
+2026,82013,,20260101,N,12.29,Acetylcholinesterase assay,National payment amount
+2026,82016,,20260101,N,16.49,Acylcarnitines qual,National payment amount
+2026,82017,,20260101,N,16.87,Acylcarnitines quant,National payment amount
+2026,82024,,20260101,N,38.62,Assay of acth,National payment amount
+2026,82030,,20260101,N,25.80,Assay of adp & amp,National payment amount
+2026,82040,,20260101,N,4.95,Assay of serum albumin,National payment amount
+2026,82040,QW,20260101,N,4.95,Assay of serum albumin,National payment amount
+2026,82042,,20260101,N,7.78,Other source albumin quan ea,National payment amount
+2026,82042,QW,20260101,N,7.78,Other source albumin quan ea,National payment amount
+2026,82043,,20260101,N,5.78,Ur albumin quantitative,National payment amount
+2026,82043,QW,20260101,N,5.78,Ur albumin quantitative,National payment amount
+2026,82044,,20260101,N,6.23,Ur albumin semiquantitative,National payment amount
+2026,82044,QW,20260101,N,6.23,Ur albumin semiquantitative,National payment amount
+2026,82045,,20260101,N,33.94,Albumin ischemia modified,National payment amount
+2026,82075,,20260101,N,30.00,Assay of breath ethanol,National payment amount
+2026,82077,,20260101,N,17.27,Assay spec xcp ur&breath ia,National payment amount
+2026,82085,,20260101,N,9.71,Assay of aldolase,National payment amount
+2026,82088,,20260101,N,40.75,Assay of aldosterone,National payment amount
+2026,82103,,20260101,N,13.44,Alpha-1-antitrypsin total,National payment amount
+2026,82104,,20260101,N,14.46,Alpha-1-antitrypsin pheno,National payment amount
+2026,82105,,20260101,N,16.77,Alpha-fetoprotein serum,National payment amount
+2026,82106,,20260101,N,17.00,Alpha-fetoprotein amniotic,National payment amount
+2026,82107,,20260101,N,64.41,Alpha-fetoprotein l3,National payment amount
+2026,82108,,20260101,N,25.48,Assay of aluminum,National payment amount
+2026,82120,,20260101,N,5.99,Amines vaginal fluid qual,National payment amount
+2026,82120,QW,20260101,N,5.99,Amines vaginal fluid qual,National payment amount
+2026,82127,,20260101,N,14.18,Amino acid single qual,National payment amount
+2026,82128,,20260101,N,13.87,Amino acids mult qual,National payment amount
+2026,82131,,20260101,N,22.98,Amino acids single quant,National payment amount
+2026,82135,,20260101,N,16.45,Assay aminolevulinic acid,National payment amount
+2026,82136,,20260101,N,19.61,Amino acids quant 2-5,National payment amount
+2026,82139,,20260101,N,16.87,Amino acids quan 6 or more,National payment amount
+2026,82140,,20260101,N,14.57,Assay of ammonia,National payment amount
+2026,82143,,20260101,N,9.35,Amniotic fluid scan,National payment amount
+2026,82150,,20260101,N,6.48,Assay of amylase,National payment amount
+2026,82150,QW,20260101,N,6.48,Assay of amylase,National payment amount
+2026,82154,,20260101,N,28.83,Androstanediol glucuronide,National payment amount
+2026,82157,,20260101,N,29.28,Assay of androstenedione,National payment amount
+2026,82160,,20260101,N,25.55,Assay of androsterone,National payment amount
+2026,82163,,20260101,N,20.52,Assay of angiotensin ii,National payment amount
+2026,82164,,20260101,N,14.60,Angiotensin i enzyme test,National payment amount
+2026,82166,,20260101,N,38.62,Assay anti-mullerian horm,National payment amount
+2026,82172,,20260101,N,21.09,Assay of apolipoprotein,National payment amount
+2026,82175,,20260101,N,18.97,Assay of arsenic,National payment amount
+2026,82180,,20260101,N,9.89,Assay of ascorbic acid,National payment amount
+2026,82190,,20260101,N,15.90,Atomic absorption,National payment amount
+2026,82232,,20260101,N,16.18,Assay of beta-2 protein,National payment amount
+2026,82233,,20260101,N,128.92,Beta-amyloid 1-40 (abeta 40),National payment amount
+2026,82234,,20260101,N,128.92,Beta-amyloid 1-42 (abeta 42),National payment amount
+2026,82239,,20260101,N,17.12,Bile acids total,National payment amount
+2026,82240,,20260101,N,26.58,Bile acids cholylglycine,National payment amount
+2026,82247,,20260101,N,5.02,Bilirubin total,National payment amount
+2026,82247,QW,20260101,N,5.02,Bilirubin total,National payment amount
+2026,82248,,20260101,N,5.02,Bilirubin direct,National payment amount
+2026,82252,,20260101,N,4.56,Fecal bilirubin test,National payment amount
+2026,82261,,20260101,N,16.87,Assay of biotinidase,National payment amount
+2026,82270,,20260101,N,4.38,Occult blood feces,National payment amount
+2026,82271,,20260101,N,5.32,Occult blood other sources,National payment amount
+2026,82271,QW,20260101,N,5.32,Occult blood other sources,National payment amount
+2026,82272,,20260101,N,4.23,Occult bld feces 1-3 tests,National payment amount
+2026,82274,,20260101,N,15.92,Assay test for blood fecal,National payment amount
+2026,82274,QW,20260101,N,15.92,Assay test for blood fecal,National payment amount
+2026,82286,,20260101,N,5.16,Assay of bradykinin,National payment amount
+2026,82300,,20260101,N,23.64,Assay of cadmium,National payment amount
+2026,82306,,20260101,N,29.60,Vitamin d 25 hydroxy,National payment amount
+2026,82308,,20260101,N,26.79,Assay of calcitonin,National payment amount
+2026,82310,,20260101,N,5.16,Assay of calcium,National payment amount
+2026,82310,QW,20260101,N,5.16,Assay of calcium,National payment amount
+2026,82330,,20260101,N,13.68,Assay of calcium,National payment amount
+2026,82330,QW,20260101,N,13.68,Assay of calcium,National payment amount
+2026,82331,,20260101,N,13.34,Calcium infusion test,National payment amount
+2026,82340,,20260101,N,6.03,Assay of calcium in urine,National payment amount
+2026,82355,,20260101,N,11.58,Calculus analysis qual,National payment amount
+2026,82360,,20260101,N,12.87,Calculus assay quant,National payment amount
+2026,82365,,20260101,N,12.90,Calculus spectroscopy,National payment amount
+2026,82370,,20260101,N,12.52,X-ray assay calculus,National payment amount
+2026,82373,,20260101,N,18.06,Assay c-d transfer measure,National payment amount
+2026,82374,,20260101,N,4.88,Assay blood carbon dioxide,National payment amount
+2026,82374,QW,20260101,N,4.88,Assay blood carbon dioxide,National payment amount
+2026,82375,,20260101,N,12.32,Assay carboxyhb quant,National payment amount
+2026,82376,,20260101,N,14.07,Assay carboxyhb qual,National payment amount
+2026,82378,,20260101,N,18.96,Carcinoembryonic antigen,National payment amount
+2026,82379,,20260101,N,16.87,Assay of carnitine,National payment amount
+2026,82380,,20260101,N,9.22,Assay of carotene,National payment amount
+2026,82382,,20260101,N,27.30,Assay urine catecholamines,National payment amount
+2026,82383,,20260101,N,29.08,Assay blood catecholamines,National payment amount
+2026,82384,,20260101,N,25.25,Assay three catecholamines,National payment amount
+2026,82387,,20260101,N,18.06,Assay of cathepsin-d,National payment amount
+2026,82390,,20260101,N,10.74,Assay of ceruloplasmin,National payment amount
+2026,82397,,20260101,N,14.12,Chemiluminescent assay,National payment amount
+2026,82415,,20260101,N,12.67,Assay of chloramphenicol,National payment amount
+2026,82435,,20260101,N,4.60,Assay of blood chloride,National payment amount
+2026,82435,QW,20260101,N,4.60,Assay of blood chloride,National payment amount
+2026,82436,,20260101,N,5.75,Assay of urine chloride,National payment amount
+2026,82438,,20260101,N,5.00,Assay other fluid chlorides,National payment amount
+2026,82441,,20260101,N,6.01,Test for chlorohydrocarbons,National payment amount
+2026,82465,,20260101,N,4.35,Assay bld/serum cholesterol,National payment amount
+2026,82465,QW,20260101,N,4.35,Assay bld/serum cholesterol,National payment amount
+2026,82480,,20260101,N,7.87,Assay serum cholinesterase,National payment amount
+2026,82482,,20260101,N,9.81,Assay rbc cholinesterase,National payment amount
+2026,82485,,20260101,N,20.65,Assay chondroitin sulfate,National payment amount
+2026,82495,,20260101,N,20.28,Assay of chromium,National payment amount
+2026,82507,,20260101,N,27.80,Assay of citrate,National payment amount
+2026,82523,,20260101,N,18.68,Collagen crosslinks,National payment amount
+2026,82523,QW,20260101,N,18.68,Collagen crosslinks,National payment amount
+2026,82525,,20260101,N,12.41,Assay of copper,National payment amount
+2026,82528,,20260101,N,22.52,Assay of corticosterone,National payment amount
+2026,82530,,20260101,N,16.71,Cortisol free,National payment amount
+2026,82533,,20260101,N,16.30,Total cortisol,National payment amount
+2026,82540,,20260101,N,4.64,Assay of creatine,National payment amount
+2026,82542,,20260101,N,24.09,Col chromotography qual/quan,National payment amount
+2026,82550,,20260101,N,6.51,Assay of ck (cpk),National payment amount
+2026,82550,QW,20260101,N,6.51,Assay of ck (cpk),National payment amount
+2026,82552,,20260101,N,13.39,Assay of cpk in blood,National payment amount
+2026,82553,,20260101,N,11.55,Creatine mb fraction,National payment amount
+2026,82554,,20260101,N,11.87,Creatine isoforms,National payment amount
+2026,82565,,20260101,N,5.12,Assay of creatinine,National payment amount
+2026,82565,QW,20260101,N,5.12,Assay of creatinine,National payment amount
+2026,82570,,20260101,N,5.18,Assay of urine creatinine,National payment amount
+2026,82570,QW,20260101,N,5.18,Assay of urine creatinine,National payment amount
+2026,82575,,20260101,N,9.46,Creatinine clearance test,National payment amount
+2026,82585,,20260101,N,14.14,Assay of cryofibrinogen,National payment amount
+2026,82595,,20260101,N,6.47,Assay of cryoglobulin,National payment amount
+2026,82600,,20260101,N,19.40,Assay of cyanide,National payment amount
+2026,82607,,20260101,N,15.08,Vitamin b-12,National payment amount
+2026,82608,,20260101,N,14.32,B-12 binding capacity,National payment amount
+2026,82610,,20260101,N,18.52,Cystatin c,National payment amount
+2026,82615,,20260101,N,9.55,Test for urine cystines,National payment amount
+2026,82626,,20260101,N,25.27,Dehydroepiandrosterone,National payment amount
+2026,82627,,20260101,N,22.23,Dehydroepiandrosterone,National payment amount
+2026,82633,,20260101,N,30.98,Desoxycorticosterone,National payment amount
+2026,82634,,20260101,N,29.28,Deoxycortisol,National payment amount
+2026,82638,,20260101,N,12.25,Assay of dibucaine number,National payment amount
+2026,82642,,20260101,N,29.28,Dihydrotestosterone,National payment amount
+2026,82652,,20260101,N,38.50,Vit d 1 25-dihydroxy,National payment amount
+2026,82653,,20260101,N,22.97,El-1 fecal quantitative,National payment amount
+2026,82656,,20260101,N,11.53,El-1 fecal qual/semiq,National payment amount
+2026,82657,,20260101,N,22.17,Enzyme cell activity,National payment amount
+2026,82658,,20260101,N,44.03,Enzyme cell activity ra,National payment amount
+2026,82664,,20260101,N,61.50,Electrophoretic test,National payment amount
+2026,82668,,20260101,N,18.79,Assay of erythropoietin,National payment amount
+2026,82670,,20260101,N,27.94,Assay of total estradiol,National payment amount
+2026,82671,,20260101,N,32.30,Assay of estrogens,National payment amount
+2026,82672,,20260101,N,21.70,Assay of estrogen,National payment amount
+2026,82677,,20260101,N,24.18,Assay of estriol,National payment amount
+2026,82679,,20260101,N,24.95,Assay of estrone,National payment amount
+2026,82679,QW,20260101,N,24.95,Assay of estrone,National payment amount
+2026,82681,,20260101,N,27.94,Assay dir meas fr estradiol,National payment amount
+2026,82693,,20260101,N,14.90,Assay of ethylene glycol,National payment amount
+2026,82696,,20260101,N,26.24,Assay of etiocholanolone,National payment amount
+2026,82705,,20260101,N,5.10,Fats/lipids feces qual,National payment amount
+2026,82710,,20260101,N,16.80,Fats/lipids feces quant,National payment amount
+2026,82715,,20260101,N,22.97,Assay of fecal fat,National payment amount
+2026,82725,,20260101,N,18.77,Assay of blood fatty acids,National payment amount
+2026,82726,,20260101,N,19.75,Long chain fatty acids,National payment amount
+2026,82728,,20260101,N,13.63,Assay of ferritin,National payment amount
+2026,82731,,20260101,N,64.41,Assay of fetal fibronectin,National payment amount
+2026,82735,,20260101,N,18.54,Assay of fluoride,National payment amount
+2026,82746,,20260101,N,14.70,Assay of folic acid serum,National payment amount
+2026,82747,,20260101,N,17.65,Assay of folic acid rbc,National payment amount
+2026,82757,,20260101,N,17.34,Assay of semen fructose,National payment amount
+2026,82759,,20260101,N,21.48,Assay of rbc galactokinase,National payment amount
+2026,82760,,20260101,N,11.20,Assay of galactose,National payment amount
+2026,82775,,20260101,N,21.07,Assay galactose transferase,National payment amount
+2026,82776,,20260101,N,11.74,Galactose transferase test,National payment amount
+2026,82777,,20260101,N,44.25,Galectin-3,National payment amount
+2026,82784,,20260101,N,9.30,Assay iga/igd/igg/igm each,National payment amount
+2026,82785,,20260101,N,16.46,Assay of ige,National payment amount
+2026,82787,,20260101,N,8.02,Igg 1 2 3 or 4 each,National payment amount
+2026,82800,,20260101,N,11.00,Blood ph,National payment amount
+2026,82803,,20260101,N,26.07,Blood gases any combination,National payment amount
+2026,82805,,20260101,N,78.77,Blood gases w/o2 saturation,National payment amount
+2026,82810,,20260101,N,9.77,Blood gases o2 sat only,National payment amount
+2026,82820,,20260101,N,13.34,Hemoglobin-oxygen affinity,National payment amount
+2026,82930,,20260101,N,6.71,Gastric analy w/ph ea spec,National payment amount
+2026,82938,,20260101,N,17.69,Gastrin test,National payment amount
+2026,82941,,20260101,N,17.63,Assay of gastrin,National payment amount
+2026,82943,,20260101,N,14.29,Assay of glucagon,National payment amount
+2026,82945,,20260101,N,3.93,Glucose other fluid,National payment amount
+2026,82946,,20260101,N,17.77,Glucagon tolerance test,National payment amount
+2026,82947,,20260101,N,3.93,Assay glucose blood quant,National payment amount
+2026,82947,QW,20260101,N,3.93,Assay glucose blood quant,National payment amount
+2026,82948,,20260101,N,5.04,Reagent strip/blood glucose,National payment amount
+2026,82950,,20260101,N,4.75,Glucose test,National payment amount
+2026,82950,QW,20260101,N,4.75,Glucose test,National payment amount
+2026,82951,,20260101,N,12.87,Glucose tolerance test (gtt),National payment amount
+2026,82951,QW,20260101,N,12.87,Glucose tolerance test (gtt),National payment amount
+2026,82952,,20260101,N,3.92,Gtt-added samples,National payment amount
+2026,82952,QW,20260101,N,3.92,Gtt-added samples,National payment amount
+2026,82955,,20260101,N,9.70,Assay of g6pd enzyme,National payment amount
+2026,82960,,20260101,N,6.05,Test for g6pd enzyme,National payment amount
+2026,82962,,20260101,N,3.28,Glucose blood test,National payment amount
+2026,82963,,20260101,N,21.48,Assay of glucosidase,National payment amount
+2026,82965,,20260101,N,13.15,Assay of gdh enzyme,National payment amount
+2026,82977,,20260101,N,7.20,Assay of ggt,National payment amount
+2026,82977,QW,20260101,N,7.20,Assay of ggt,National payment amount
+2026,82978,,20260101,N,15.45,Assay of glutathione,National payment amount
+2026,82979,,20260101,N,9.44,Assay rbc glutathione,National payment amount
+2026,82985,,20260101,N,16.76,Assay of glycated protein,National payment amount
+2026,82985,QW,20260101,N,16.76,Assay of glycated protein,National payment amount
+2026,83001,,20260101,N,18.58,Assay of gonadotropin (fsh),National payment amount
+2026,83001,QW,20260101,N,18.58,Assay of gonadotropin (fsh),National payment amount
+2026,83002,,20260101,N,18.52,Assay of gonadotropin (lh),National payment amount
+2026,83002,QW,20260101,N,18.52,Assay of gonadotropin (lh),National payment amount
+2026,83003,,20260101,N,16.67,Assay growth hormone (hgh),National payment amount
+2026,83006,,20260101,N,75.60,Growth stimulation gene 2,National payment amount
+2026,83009,,20260101,N,67.36,H pylori (c-13) blood,National payment amount
+2026,83010,,20260101,N,12.58,Assay of haptoglobin quant,National payment amount
+2026,83012,,20260101,N,26.89,Assay of haptoglobins,National payment amount
+2026,83013,,20260101,N,67.36,H pylori (c-13) breath,National payment amount
+2026,83014,,20260101,N,7.86,H pylori drug admin,National payment amount
+2026,83015,,20260101,N,20.94,Heavy metal qual any number,National payment amount
+2026,83018,,20260101,N,21.96,Heavy metal quan each nes,National payment amount
+2026,83020,,20260101,N,12.87,Hemoglobin electrophoresis,National payment amount
+2026,83021,,20260101,N,18.06,Hemoglobin chromotography,National payment amount
+2026,83026,,20260101,N,4.01,Hemoglobin copper sulfate,National payment amount
+2026,83030,,20260101,N,10.74,Hemoglobin f fetal chemical,National payment amount
+2026,83033,,20260101,N,8.00,Hemoglobin ftl f assay qual,National payment amount
+2026,83036,,20260101,N,9.71,Hemoglobin glycosylated a1c,National payment amount
+2026,83036,QW,20260101,N,9.71,Hemoglobin glycosylated a1c,National payment amount
+2026,83037,,20260101,N,9.71,Hb glycosylated a1c home dev,National payment amount
+2026,83037,QW,20260101,N,9.71,Hb glycosylated a1c home dev,National payment amount
+2026,83045,,20260101,N,6.49,Hgb methemoglobin qual,National payment amount
+2026,83050,,20260101,N,8.20,Hgb methemoglobin quan,National payment amount
+2026,83051,,20260101,N,7.31,Hemoglobin plasma,National payment amount
+2026,83060,,20260101,N,8.80,Hgb sulfhemoglobin quan,National payment amount
+2026,83065,,20260101,N,9.00,Hemoglobin thermolabile,National payment amount
+2026,83068,,20260101,N,9.47,Hemoglobin unstable screen,National payment amount
+2026,83069,,20260101,N,3.95,Hemoglobin urine,National payment amount
+2026,83070,,20260101,N,4.75,Assay of hemosiderin qual,National payment amount
+2026,83080,,20260101,N,16.87,Assay of b hexosaminidase ea,National payment amount
+2026,83088,,20260101,N,29.53,Assay of histamine,National payment amount
+2026,83090,,20260101,N,17.92,Assay of homocysteine,National payment amount
+2026,83150,,20260101,N,22.41,Assay of homovanillic acid,National payment amount
+2026,83491,,20260101,N,17.90,Asy hydroxycorticosteroids17,National payment amount
+2026,83497,,20260101,N,12.90,Assay of 5-hiaa,National payment amount
+2026,83498,,20260101,N,27.17,Asy hydroxyprogesterone 17-d,National payment amount
+2026,83500,,20260101,N,22.65,Assay free hydroxyproline,National payment amount
+2026,83505,,20260101,N,24.30,Assay total hydroxyproline,National payment amount
+2026,83516,,20260101,N,11.53,Immunoassay nonantibody,National payment amount
+2026,83516,QW,20260101,N,11.53,Immunoassay nonantibody,National payment amount
+2026,83518,,20260101,N,9.64,Immunoassay dipstick,National payment amount
+2026,83518,QW,20260101,N,9.64,Immunoassay dipstick,National payment amount
+2026,83519,,20260101,N,18.40,Ria nonantibody,National payment amount
+2026,83520,,20260101,N,17.27,Immunoassay quant nos nonab,National payment amount
+2026,83520,QW,20260101,N,17.27,Immunoassay quant nos nonab,National payment amount
+2026,83521,,20260101,N,17.27,Ig light chains free each,National payment amount
+2026,83525,,20260101,N,11.43,Assay of insulin,National payment amount
+2026,83527,,20260101,N,12.95,Assay of insulin,National payment amount
+2026,83528,,20260101,N,19.82,Assay of intrinsic factor,National payment amount
+2026,83529,,20260101,N,17.27,Asay of interleukin-6 (il-6),National payment amount
+2026,83540,,20260101,N,6.47,Assay of iron,National payment amount
+2026,83550,,20260101,N,8.74,Iron binding test,National payment amount
+2026,83570,,20260101,N,8.85,Assay of idh enzyme,National payment amount
+2026,83582,,20260101,N,15.47,Assay of ketogenic steroids,National payment amount
+2026,83586,,20260101,N,12.80,Assay 17- ketosteroids,National payment amount
+2026,83593,,20260101,N,28.50,Fractionation ketosteroids,National payment amount
+2026,83605,,20260101,N,11.57,Assay of lactic acid,National payment amount
+2026,83605,QW,20260101,N,11.57,Assay of lactic acid,National payment amount
+2026,83615,,20260101,N,6.04,Lactate (ld) (ldh) enzyme,National payment amount
+2026,83625,,20260101,N,12.79,Assay of ldh enzymes,National payment amount
+2026,83630,,20260101,N,19.70,Lactoferrin fecal (qual),National payment amount
+2026,83631,,20260101,N,19.63,Lactoferrin fecal (quant),National payment amount
+2026,83632,,20260101,N,20.22,Placental lactogen,National payment amount
+2026,83633,,20260101,N,11.25,Test urine for lactose,National payment amount
+2026,83655,,20260101,N,12.11,Assay of lead,National payment amount
+2026,83655,QW,20260101,N,12.11,Assay of lead,National payment amount
+2026,83661,,20260101,N,21.99,L/s ratio fetal lung,National payment amount
+2026,83662,,20260101,N,18.91,Foam stability fetal lung,National payment amount
+2026,83663,,20260101,N,18.91,Fluoro polarize fetal lung,National payment amount
+2026,83664,,20260101,N,19.32,Lamellar bdy fetal lung,National payment amount
+2026,83670,,20260101,N,9.81,Assay of lap enzyme,National payment amount
+2026,83690,,20260101,N,6.89,Assay of lipase,National payment amount
+2026,83695,,20260101,N,14.32,Assay of lipoprotein(a),National payment amount
+2026,83698,,20260101,N,46.31,Assay lipoprotein pla2,National payment amount
+2026,83700,,20260101,N,11.26,Lipopro bld electrophoretic,National payment amount
+2026,83701,,20260101,N,33.86,Lipoprotein bld hr fraction,National payment amount
+2026,83704,,20260101,N,34.19,Lipoprotein bld quan part,National payment amount
+2026,83718,,20260101,N,8.19,Assay of lipoprotein,National payment amount
+2026,83718,QW,20260101,N,8.19,Assay of lipoprotein,National payment amount
+2026,83719,,20260101,N,12.75,Assay of blood lipoprotein,National payment amount
+2026,83721,,20260101,N,10.50,Assay of blood lipoprotein,National payment amount
+2026,83721,QW,20260101,N,10.50,Assay of blood lipoprotein,National payment amount
+2026,83722,,20260101,N,34.19,Lipoprtn dir meas sd ldl chl,National payment amount
+2026,83727,,20260101,N,17.19,Assay of lrh hormone,National payment amount
+2026,83735,,20260101,N,6.70,Assay of magnesium,National payment amount
+2026,83775,,20260101,N,7.37,Assay malate dehydrogenase,National payment amount
+2026,83785,,20260101,N,26.65,Assay of manganese,National payment amount
+2026,83789,,20260101,N,24.11,Mass spectrometry qual/quan,National payment amount
+2026,83825,,20260101,N,16.26,Assay of mercury,National payment amount
+2026,83835,,20260101,N,16.94,Assay of metanephrines,National payment amount
+2026,83857,,20260101,N,10.74,Assay of methemalbumin,National payment amount
+2026,83861,,20260101,N,22.48,Microfluid analy tears,National payment amount
+2026,83861,QW,20260101,N,22.48,Microfluid analy tears,National payment amount
+2026,83864,,20260101,N,28.50,Mucopolysaccharides,National payment amount
+2026,83872,,20260101,N,5.86,Assay synovial fluid mucin,National payment amount
+2026,83873,,20260101,N,17.20,Assay of csf protein,National payment amount
+2026,83874,,20260101,N,12.92,Assay of myoglobin,National payment amount
+2026,83876,,20260101,N,50.86,Assay myeloperoxidase,National payment amount
+2026,83880,,20260101,N,39.26,Assay of natriuretic peptide,National payment amount
+2026,83880,QW,20260101,N,39.26,Assay of natriuretic peptide,National payment amount
+2026,83883,,20260101,N,13.60,Assay nephelometry not spec,National payment amount
+2026,83884,,20260101,N,116.23,Assay neurflmnt light chain,National payment amount
+2026,83885,,20260101,N,24.51,Assay of nickel,National payment amount
+2026,83915,,20260101,N,11.15,Assay of nucleotidase,National payment amount
+2026,83916,,20260101,N,27.39,Oligoclonal bands,National payment amount
+2026,83918,,20260101,N,23.60,Organic acids total quant,National payment amount
+2026,83919,,20260101,N,16.45,Organic acids qual each,National payment amount
+2026,83921,,20260101,N,21.21,Organic acid single quant,National payment amount
+2026,83930,,20260101,N,6.61,Assay of blood osmolality,National payment amount
+2026,83935,,20260101,N,6.82,Assay of urine osmolality,National payment amount
+2026,83937,,20260101,N,29.85,Assay of osteocalcin,National payment amount
+2026,83945,,20260101,N,14.45,Assay of oxalate,National payment amount
+2026,83950,,20260101,N,64.41,Oncoprotein her-2/neu,National payment amount
+2026,83951,,20260101,N,64.41,Oncoprotein dcp,National payment amount
+2026,83970,,20260101,N,41.28,Assay of parathormone,National payment amount
+2026,83986,,20260101,N,3.58,Assay ph body fluid nos,National payment amount
+2026,83986,QW,20260101,N,3.58,Assay ph body fluid nos,National payment amount
+2026,83987,,20260101,N,3.58,Exhaled breath condensate,National payment amount
+2026,83993,,20260101,N,19.63,Assay for calprotectin fecal,National payment amount
+2026,84030,,20260101,N,5.50,Assay of blood pku,National payment amount
+2026,84035,,20260101,N,3.98,Assay of phenylketones,National payment amount
+2026,84060,,20260101,N,7.64,Assay acid phosphatase,National payment amount
+2026,84066,,20260101,N,9.66,Assay prostate phosphatase,National payment amount
+2026,84075,,20260101,N,5.18,Assay alkaline phosphatase,National payment amount
+2026,84075,QW,20260101,N,5.18,Assay alkaline phosphatase,National payment amount
+2026,84078,,20260101,N,8.26,Assay alkaline phosphatase,National payment amount
+2026,84080,,20260101,N,14.78,Assay alkaline phosphatases,National payment amount
+2026,84081,,20260101,N,16.52,Assay phosphatidylglycerol,National payment amount
+2026,84085,,20260101,N,9.44,Assay of rbc pg6d enzyme,National payment amount
+2026,84087,,20260101,N,10.73,Assay phosphohexose enzymes,National payment amount
+2026,84100,,20260101,N,4.74,Assay of phosphorus,National payment amount
+2026,84105,,20260101,N,5.78,Assay of urine phosphorus,National payment amount
+2026,84106,,20260101,N,5.82,Test for porphobilinogen,National payment amount
+2026,84110,,20260101,N,8.44,Assay of porphobilinogen,National payment amount
+2026,84112,,20260101,N,98.11,Eval amniotic fluid protein,National payment amount
+2026,84119,,20260101,N,13.36,Test urine for porphyrins,National payment amount
+2026,84120,,20260101,N,14.71,Assay of urine porphyrins,National payment amount
+2026,84126,,20260101,N,39.11,Assay of feces porphyrins,National payment amount
+2026,84132,,20260101,N,4.76,Assay of serum potassium,National payment amount
+2026,84132,QW,20260101,N,4.76,Assay of serum potassium,National payment amount
+2026,84133,,20260101,N,4.73,Assay of urine potassium,National payment amount
+2026,84134,,20260101,N,14.59,Assay of prealbumin,National payment amount
+2026,84135,,20260101,N,21.27,Assay of pregnanediol,National payment amount
+2026,84138,,20260101,N,21.05,Assay of pregnanetriol,National payment amount
+2026,84140,,20260101,N,20.67,Assay of pregnenolone,National payment amount
+2026,84143,,20260101,N,22.81,Assay of 17-hydroxypregneno,National payment amount
+2026,84144,,20260101,N,20.86,Assay of progesterone,National payment amount
+2026,84145,,20260101,N,27.22,Procalcitonin (pct),National payment amount
+2026,84146,,20260101,N,19.38,Assay of prolactin,National payment amount
+2026,84150,,20260101,N,41.77,Assay of prostaglandin,National payment amount
+2026,84152,,20260101,N,18.39,Assay of psa complexed,National payment amount
+2026,84153,,20260101,N,18.39,Assay of psa total,National payment amount
+2026,84154,,20260101,N,18.39,Assay of psa free,National payment amount
+2026,84155,,20260101,N,3.67,Assay of protein serum,National payment amount
+2026,84155,QW,20260101,N,3.67,Assay of protein serum,National payment amount
+2026,84156,,20260101,N,3.67,Assay of protein urine,National payment amount
+2026,84157,,20260101,N,4.00,Assay of protein other,National payment amount
+2026,84157,QW,20260101,N,4.00,Assay of protein other,National payment amount
+2026,84160,,20260101,N,5.61,Assay of protein any source,National payment amount
+2026,84163,,20260101,N,15.05,Pappa serum,National payment amount
+2026,84165,,20260101,N,10.74,Protein e-phoresis serum,National payment amount
+2026,84166,,20260101,N,17.83,Protein e-phoresis/urine/csf,National payment amount
+2026,84181,,20260101,N,17.03,Western blot test,National payment amount
+2026,84182,,20260101,N,29.21,Protein western blot test,National payment amount
+2026,84202,,20260101,N,14.35,Assay rbc protoporphyrin,National payment amount
+2026,84203,,20260101,N,9.74,Test rbc protoporphyrin,National payment amount
+2026,84206,,20260101,N,26.69,Assay of proinsulin,National payment amount
+2026,84207,,20260101,N,28.10,Assay of vitamin b-6,National payment amount
+2026,84210,,20260101,N,14.48,Assay of pyruvate,National payment amount
+2026,84220,,20260101,N,9.44,Assay of pyruvate kinase,National payment amount
+2026,84228,,20260101,N,11.63,Assay of quinine,National payment amount
+2026,84233,,20260101,N,87.88,Assay of estrogen,National payment amount
+2026,84234,,20260101,N,64.88,Assay of progesterone,National payment amount
+2026,84235,,20260101,N,71.23,Assay of endocrine hormone,National payment amount
+2026,84238,,20260101,N,36.57,Assay nonendocrine receptor,National payment amount
+2026,84244,,20260101,N,21.99,Assay of renin,National payment amount
+2026,84252,,20260101,N,20.24,Assay of vitamin b-2,National payment amount
+2026,84255,,20260101,N,25.53,Assay of selenium,National payment amount
+2026,84260,,20260101,N,30.98,Assay of serotonin,National payment amount
+2026,84270,,20260101,N,21.73,Assay of sex hormone globul,National payment amount
+2026,84275,,20260101,N,13.44,Assay of sialic acid,National payment amount
+2026,84285,,20260101,N,25.21,Assay of silica,National payment amount
+2026,84295,,20260101,N,4.81,Assay of serum sodium,National payment amount
+2026,84295,QW,20260101,N,4.81,Assay of serum sodium,National payment amount
+2026,84300,,20260101,N,5.06,Assay of urine sodium,National payment amount
+2026,84302,,20260101,N,4.86,Assay of sweat sodium,National payment amount
+2026,84305,,20260101,N,21.26,Assay of somatomedin,National payment amount
+2026,84307,,20260101,N,18.28,Assay of somatostatin,National payment amount
+2026,84311,,20260101,N,8.10,Spectrophotometry,National payment amount
+2026,84315,,20260101,N,3.28,Body fluid specific gravity,National payment amount
+2026,84375,,20260101,N,39.00,Chromatogram assay sugars,National payment amount
+2026,84376,,20260101,N,5.50,Sugars single qual,National payment amount
+2026,84377,,20260101,N,5.50,Sugars multiple qual,National payment amount
+2026,84378,,20260101,N,11.53,Sugars single quant,National payment amount
+2026,84379,,20260101,N,11.53,Sugars multiple quant,National payment amount
+2026,84392,,20260101,N,5.49,Assay of urine sulfate,National payment amount
+2026,84393,,20260101,N,128.92,Tau phosphorylated ea,National payment amount
+2026,84394,,20260101,N,128.92,Total tau,National payment amount
+2026,84402,,20260101,N,25.47,Assay of free testosterone,National payment amount
+2026,84403,,20260101,N,25.81,Assay of total testosterone,National payment amount
+2026,84410,,20260101,N,51.28,Testosterone bioavailable,National payment amount
+2026,84425,,20260101,N,21.23,Assay of vitamin b-1,National payment amount
+2026,84430,,20260101,N,11.63,Assay of thiocyanate,National payment amount
+2026,84431,,20260101,N,35.11,Thromboxane urine,National payment amount
+2026,84432,,20260101,N,16.06,Assay of thyroglobulin,National payment amount
+2026,84433,,20260101,N,22.17,Asy thiopurin s-mthyltrnsfrs,National payment amount
+2026,84436,,20260101,N,6.87,Assay of total thyroxine,National payment amount
+2026,84437,,20260101,N,6.47,Assay of neonatal thyroxine,National payment amount
+2026,84439,,20260101,N,9.02,Assay of free thyroxine,National payment amount
+2026,84442,,20260101,N,14.78,Assay of thyroid activity,National payment amount
+2026,84443,,20260101,N,16.80,Assay thyroid stim hormone,National payment amount
+2026,84443,QW,20260101,N,16.80,Assay thyroid stim hormone,National payment amount
+2026,84445,,20260101,N,50.86,Assay of tsi globulin,National payment amount
+2026,84446,,20260101,N,14.18,Assay of vitamin e,National payment amount
+2026,84449,,20260101,N,18.00,Assay of transcortin,National payment amount
+2026,84450,,20260101,N,5.18,Transferase (ast) (sgot),National payment amount
+2026,84450,QW,20260101,N,5.18,Transferase (ast) (sgot),National payment amount
+2026,84460,,20260101,N,5.30,Alanine amino (alt) (sgpt),National payment amount
+2026,84460,QW,20260101,N,5.30,Alanine amino (alt) (sgpt),National payment amount
+2026,84466,,20260101,N,12.76,Assay of transferrin,National payment amount
+2026,84478,,20260101,N,5.74,Assay of triglycerides,National payment amount
+2026,84478,QW,20260101,N,5.74,Assay of triglycerides,National payment amount
+2026,84479,,20260101,N,6.47,Assay of thyroid (t3 or t4),National payment amount
+2026,84480,,20260101,N,14.18,Assay triiodothyronine (t3),National payment amount
+2026,84481,,20260101,N,16.94,Free assay (ft-3),National payment amount
+2026,84482,,20260101,N,15.76,T3 reverse,National payment amount
+2026,84484,,20260101,N,12.47,Assay of troponin quant,National payment amount
+2026,84485,,20260101,N,7.20,Assay duodenal fluid trypsin,National payment amount
+2026,84488,,20260101,N,7.30,Test feces for trypsin,National payment amount
+2026,84490,,20260101,N,9.93,Assay of feces for trypsin,National payment amount
+2026,84510,,20260101,N,10.63,Assay of tyrosine,National payment amount
+2026,84512,,20260101,N,10.09,Assay of troponin qual,National payment amount
+2026,84520,,20260101,N,3.95,Assay of urea nitrogen,National payment amount
+2026,84520,QW,20260101,N,3.95,Assay of urea nitrogen,National payment amount
+2026,84525,,20260101,N,5.13,Urea nitrogen semi-quant,National payment amount
+2026,84540,,20260101,N,5.56,Assay of urine/urea-n,National payment amount
+2026,84545,,20260101,N,7.20,Urea-n clearance test,National payment amount
+2026,84550,,20260101,N,4.52,Assay of blood/uric acid,National payment amount
+2026,84550,QW,20260101,N,4.52,Assay of blood/uric acid,National payment amount
+2026,84560,,20260101,N,5.08,Assay of urine/uric acid,National payment amount
+2026,84577,,20260101,N,16.80,Assay of feces/urobilinogen,National payment amount
+2026,84578,,20260101,N,4.47,Test urine urobilinogen,National payment amount
+2026,84580,,20260101,N,9.55,Assay of urine urobilinogen,National payment amount
+2026,84583,,20260101,N,6.05,Assay of urine urobilinogen,National payment amount
+2026,84585,,20260101,N,15.50,Assay of urine vma,National payment amount
+2026,84586,,20260101,N,35.33,Assay of vip,National payment amount
+2026,84588,,20260101,N,33.94,Assay of vasopressin,National payment amount
+2026,84590,,20260101,N,11.61,Assay of vitamin a,National payment amount
+2026,84591,,20260101,N,17.06,Assay of nos vitamin,National payment amount
+2026,84597,,20260101,N,13.72,Assay of vitamin k,National payment amount
+2026,84600,,20260101,N,17.11,Assay of volatiles,National payment amount
+2026,84620,,20260101,N,12.91,Xylose tolerance test,National payment amount
+2026,84630,,20260101,N,11.39,Assay of zinc,National payment amount
+2026,84681,,20260101,N,20.81,Assay of c-peptide,National payment amount
+2026,84702,,20260101,N,15.05,Chorionic gonadotropin test,National payment amount
+2026,84703,,20260101,N,7.52,Chorionic gonadotropin assay,National payment amount
+2026,84703,QW,20260101,N,7.52,Chorionic gonadotropin assay,National payment amount
+2026,84704,,20260101,N,15.29,Hcg free betachain test,National payment amount
+2026,84830,,20260101,N,12.70,Ovulation tests,National payment amount
+2026,85002,,20260101,N,4.82,Bleeding time test,National payment amount
+2026,85004,,20260101,N,6.47,Automated diff wbc count,National payment amount
+2026,85007,,20260101,N,3.80,Bl smear w/diff wbc count,National payment amount
+2026,85008,,20260101,N,3.43,Bl smear w/o diff wbc count,National payment amount
+2026,85009,,20260101,N,5.07,Manual diff wbc count b-coat,National payment amount
+2026,85013,,20260101,N,7.00,Spun microhematocrit,National payment amount
+2026,85014,,20260101,N,2.37,Hematocrit,National payment amount
+2026,85014,QW,20260101,N,2.37,Hematocrit,National payment amount
+2026,85018,,20260101,N,2.37,Hemoglobin,National payment amount
+2026,85018,QW,20260101,N,2.37,Hemoglobin,National payment amount
+2026,85025,,20260101,N,7.77,Complete cbc w/auto diff wbc,National payment amount
+2026,85025,QW,20260101,N,7.77,Complete cbc w/auto diff wbc,National payment amount
+2026,85027,,20260101,N,6.47,Complete cbc automated,National payment amount
+2026,85032,,20260101,N,4.31,Manual cell count each,National payment amount
+2026,85041,,20260101,N,3.02,Automated rbc count,National payment amount
+2026,85044,,20260101,N,4.31,Manual reticulocyte count,National payment amount
+2026,85045,,20260101,N,3.99,Automated reticulocyte count,National payment amount
+2026,85046,,20260101,N,5.57,Reticyte/hgb concentrate,National payment amount
+2026,85048,,20260101,N,2.54,Automated leukocyte count,National payment amount
+2026,85049,,20260101,N,4.48,Automated platelet count,National payment amount
+2026,85055,,20260101,N,35.74,Reticulated platelet assay,National payment amount
+2026,85130,,20260101,N,11.89,Chromogenic substrate assay,National payment amount
+2026,85170,,20260101,N,16.30,Blood clot retraction,National payment amount
+2026,85175,,20260101,N,20.37,Blood clot lysis time,National payment amount
+2026,85210,,20260101,N,12.98,Clot factor ii prothrom spec,National payment amount
+2026,85220,,20260101,N,17.65,Blooc clot factor v test,National payment amount
+2026,85230,,20260101,N,17.90,Clot factor vii proconvertin,National payment amount
+2026,85240,,20260101,N,17.90,Clot factor viii ahg 1 stage,National payment amount
+2026,85244,,20260101,N,20.42,Clot factor viii reltd antgn,National payment amount
+2026,85245,,20260101,N,22.94,Clot factor viii vw ristoctn,National payment amount
+2026,85246,,20260101,N,22.94,Clot factor viii vw antigen,National payment amount
+2026,85247,,20260101,N,22.94,Clot factor viii multimetric,National payment amount
+2026,85250,,20260101,N,19.04,Clot factor ix ptc/chrstmas,National payment amount
+2026,85260,,20260101,N,17.90,Clot factor x stuart-power,National payment amount
+2026,85270,,20260101,N,17.90,Clot factor xi pta,National payment amount
+2026,85280,,20260101,N,19.35,Clot factor xii hageman,National payment amount
+2026,85290,,20260101,N,16.34,Clot factor xiii fibrin stab,National payment amount
+2026,85291,,20260101,N,9.11,Clot factor xiii fibrin scrn,National payment amount
+2026,85292,,20260101,N,18.93,Clot factor fletcher fact,National payment amount
+2026,85293,,20260101,N,18.93,Clot factor wght kininogen,National payment amount
+2026,85300,,20260101,N,11.85,Antithrombin iii activity,National payment amount
+2026,85301,,20260101,N,10.81,Antithrombin iii antigen,National payment amount
+2026,85302,,20260101,N,12.01,Clot inhibit prot c antigen,National payment amount
+2026,85303,,20260101,N,13.84,Clot inhibit prot c activity,National payment amount
+2026,85305,,20260101,N,11.61,Clot inhibit prot s total,National payment amount
+2026,85306,,20260101,N,15.32,Clot inhibit prot s free,National payment amount
+2026,85307,,20260101,N,15.32,Assay activated protein c,National payment amount
+2026,85335,,20260101,N,12.87,Factor inhibitor test,National payment amount
+2026,85337,,20260101,N,17.27,Thrombomodulin,National payment amount
+2026,85345,,20260101,N,4.69,Coagulation time lee & white,National payment amount
+2026,85347,,20260101,N,4.28,Coagulation time activated,National payment amount
+2026,85348,,20260101,N,4.49,Coagulation time otr method,National payment amount
+2026,85360,,20260101,N,8.41,Euglobulin lysis,National payment amount
+2026,85362,,20260101,N,6.89,Fibrin degradation products,National payment amount
+2026,85366,,20260101,N,80.46,Fibrinogen test,National payment amount
+2026,85370,,20260101,N,12.43,Fibrinogen test,National payment amount
+2026,85378,,20260101,N,9.72,Fibrin degrade semiquant,National payment amount
+2026,85379,,20260101,N,10.18,Fibrin degradation quant,National payment amount
+2026,85380,,20260101,N,10.18,Fibrin degradj d-dimer,National payment amount
+2026,85384,,20260101,N,9.72,Fibrinogen activity,National payment amount
+2026,85385,,20260101,N,14.46,Fibrinogen antigen,National payment amount
+2026,85390,,20260101,N,15.48,Fibrinolysins screen i&r,National payment amount
+2026,85397,,20260101,N,30.86,Clotting funct activity,National payment amount
+2026,85400,,20260101,N,7.71,Fibrinolytic plasmin,National payment amount
+2026,85410,,20260101,N,7.71,Fibrinolytic antiplasmin,National payment amount
+2026,85415,,20260101,N,17.19,Fibrinolytic plasminogen,National payment amount
+2026,85420,,20260101,N,6.53,Fibrinolytic plasminogen,National payment amount
+2026,85421,,20260101,N,10.18,Fibrinolytic plasminogen,National payment amount
+2026,85441,,20260101,N,4.20,Heinz bodies direct,National payment amount
+2026,85445,,20260101,N,6.82,Heinz bodies induced,National payment amount
+2026,85460,,20260101,N,7.73,Hemoglobin fetal,National payment amount
+2026,85461,,20260101,N,9.36,Hemoglobin fetal,National payment amount
+2026,85475,,20260101,N,8.87,Hemolysin acid,National payment amount
+2026,85520,,20260101,N,13.09,Heparin assay,National payment amount
+2026,85525,,20260101,N,11.84,Heparin neutralization,National payment amount
+2026,85530,,20260101,N,13.09,Heparin-protamine tolerance,National payment amount
+2026,85536,,20260101,N,6.88,Iron stain peripheral blood,National payment amount
+2026,85540,,20260101,N,8.60,Wbc alkaline phosphatase,National payment amount
+2026,85547,,20260101,N,8.60,Rbc mechanical fragility,National payment amount
+2026,85549,,20260101,N,18.75,Muramidase,National payment amount
+2026,85555,,20260101,N,7.47,Rbc osmotic fragility,National payment amount
+2026,85557,,20260101,N,13.36,Rbc osmotic fragility,National payment amount
+2026,85576,,20260101,N,24.91,Blood platelet aggregation,National payment amount
+2026,85576,QW,20260101,N,24.91,Blood platelet aggregation,National payment amount
+2026,85597,,20260101,N,17.98,Phospholipid pltlt neutraliz,National payment amount
+2026,85598,,20260101,N,17.98,Hexagnal phosph pltlt neutrl,National payment amount
+2026,85610,,20260101,N,4.29,Prothrombin time,National payment amount
+2026,85610,QW,20260101,N,4.29,Prothrombin time,National payment amount
+2026,85611,,20260101,N,3.94,Prothrombin test,National payment amount
+2026,85612,,20260101,N,17.49,Viper venom prothrombin time,National payment amount
+2026,85613,,20260101,N,9.58,Russell viper venom diluted,National payment amount
+2026,85635,,20260101,N,9.85,Reptilase test,National payment amount
+2026,85651,,20260101,N,4.27,Rbc sed rate nonautomated,National payment amount
+2026,85652,,20260101,N,2.70,Rbc sed rate automated,National payment amount
+2026,85660,,20260101,N,5.51,Rbc sickle cell test,National payment amount
+2026,85670,,20260101,N,5.77,Thrombin time plasma,National payment amount
+2026,85675,,20260101,N,6.85,Thrombin time titer,National payment amount
+2026,85705,,20260101,N,9.63,Thromboplastin inhibition,National payment amount
+2026,85730,,20260101,N,6.01,Thromboplastin time partial,National payment amount
+2026,85732,,20260101,N,6.47,Thromboplastin time partial,National payment amount
+2026,85810,,20260101,N,11.67,Blood viscosity examination,National payment amount
+2026,86000,,20260101,N,6.98,Agglutinins febrile antigen,National payment amount
+2026,86001,,20260101,N,7.82,Allergen specific igg,National payment amount
+2026,86003,,20260101,N,5.22,Allg spec ige crude xtrc ea,National payment amount
+2026,86005,,20260101,N,7.97,Allg spec ige multiallg scr,National payment amount
+2026,86008,,20260101,N,17.93,Allg spec ige recomb ea,National payment amount
+2026,86015,,20260101,N,12.05,Actin antibody each,National payment amount
+2026,86021,,20260101,N,15.05,Wbc antibody identification,National payment amount
+2026,86022,,20260101,N,18.37,Platelet antibodies,National payment amount
+2026,86023,,20260101,N,12.46,Immunoglobulin assay,National payment amount
+2026,86036,,20260101,N,12.05,Anca screen each antibody,National payment amount
+2026,86037,,20260101,N,12.05,Anca titer each antibody,National payment amount
+2026,86038,,20260101,N,12.09,Antinuclear antibodies,National payment amount
+2026,86039,,20260101,N,11.16,Antinuclear antibodies (ana),National payment amount
+2026,86041,,20260101,N,18.40,Acetylcholn rcptr bndng antb,National payment amount
+2026,86042,,20260101,N,18.40,Acetylcholn rcptr blckg antb,National payment amount
+2026,86043,,20260101,N,12.05,Acetylcholn rcptr modlg antb,National payment amount
+2026,86051,,20260101,N,11.53,Aquaporin-4 antb elisa,National payment amount
+2026,86052,,20260101,N,12.05,Aquaporin-4 antb cba each,National payment amount
+2026,86053,,20260101,N,37.73,Aqaprn-4 antb flo cytmtry ea,National payment amount
+2026,86060,,20260101,N,7.30,Antistreptolysin o titer,National payment amount
+2026,86063,,20260101,N,5.77,Antistreptolysin o screen,National payment amount
+2026,86140,,20260101,N,5.18,C-reactive protein,National payment amount
+2026,86141,,20260101,N,12.95,C-reactive protein hs,National payment amount
+2026,86146,,20260101,N,25.45,Beta-2 glycoprotein antibody,National payment amount
+2026,86147,,20260101,N,25.45,Cardiolipin antibody ea ig,National payment amount
+2026,86148,,20260101,N,16.07,Anti-phospholipid antibody,National payment amount
+2026,86152,,20260101,N,250.78,Cell enumeration & id,National payment amount
+2026,86155,,20260101,N,15.99,Chemotaxis assay,National payment amount
+2026,86156,,20260101,N,8.07,Cold agglutinin screen,National payment amount
+2026,86157,,20260101,N,8.06,Cold agglutinin titer,National payment amount
+2026,86160,,20260101,N,12.00,Complement antigen,National payment amount
+2026,86161,,20260101,N,12.00,Complement/function activity,National payment amount
+2026,86162,,20260101,N,20.32,Complement total (ch50),National payment amount
+2026,86171,,20260101,N,10.01,Complement fixation each,National payment amount
+2026,86200,,20260101,N,12.95,Ccp antibody,National payment amount
+2026,86215,,20260101,N,13.25,Deoxyribonuclease antibody,National payment amount
+2026,86225,,20260101,N,13.74,Dna antibody native,National payment amount
+2026,86226,,20260101,N,12.11,Dna antibody single strand,National payment amount
+2026,86231,,20260101,N,12.09,Ema each ig class,National payment amount
+2026,86235,,20260101,N,17.93,Nuclear antigen antibody,National payment amount
+2026,86255,,20260101,N,12.05,Fluorescent antibody screen,National payment amount
+2026,86256,,20260101,N,12.05,Fluorescent antibody titer,National payment amount
+2026,86258,,20260101,N,12.05,Dgp antibody each ig class,National payment amount
+2026,86277,,20260101,N,15.74,Growth hormone antibody,National payment amount
+2026,86280,,20260101,N,8.19,Hemagglutination inhibition,National payment amount
+2026,86294,,20260101,N,25.57,Immunoassay tumor qual,National payment amount
+2026,86294,QW,20260101,N,25.57,Immunoassay tumor qual,National payment amount
+2026,86300,,20260101,N,20.81,Immunoassay tumor ca 15-3,National payment amount
+2026,86301,,20260101,N,20.81,Immunoassay tumor ca 19-9,National payment amount
+2026,86304,,20260101,N,20.81,Immunoassay tumor ca 125,National payment amount
+2026,86305,,20260101,N,20.81,Human epididymis protein 4,National payment amount
+2026,86308,,20260101,N,5.18,Heterophile antibody screen,National payment amount
+2026,86308,QW,20260101,N,5.18,Heterophile antibody screen,National payment amount
+2026,86309,,20260101,N,6.47,Heterophile antibody titer,National payment amount
+2026,86310,,20260101,N,7.37,Heterophile antibody absrbj,National payment amount
+2026,86316,,20260101,N,20.81,Immunoassay tumor other,National payment amount
+2026,86317,,20260101,N,14.99,Immunoassay infectious agent,National payment amount
+2026,86318,,20260101,N,18.09,Ia infectious agent antibody,National payment amount
+2026,86318,QW,20260101,N,18.09,Ia infectious agent antibody,National payment amount
+2026,86320,,20260101,N,29.92,Serum immunoelectrophoresis,National payment amount
+2026,86325,,20260101,N,23.13,Other immunoelectrophoresis,National payment amount
+2026,86328,,20260101,N,45.28,Ia nfct ab sarscov2 covid19,National payment amount
+2026,86328,QW,20260101,N,45.28,Ia nfct ab sarscov2 covid19,National payment amount
+2026,86329,,20260101,N,14.05,Immunodiffusion nes,National payment amount
+2026,86331,,20260101,N,11.98,Immunodiffusion ouchterlony,National payment amount
+2026,86332,,20260101,N,24.37,Immune complex assay,National payment amount
+2026,86334,,20260101,N,22.34,Immunofix e-phoresis serum,National payment amount
+2026,86335,,20260101,N,29.35,Immunfix e-phorsis/urine/csf,National payment amount
+2026,86336,,20260101,N,15.59,Inhibin a,National payment amount
+2026,86337,,20260101,N,21.41,Insulin antibodies,National payment amount
+2026,86340,,20260101,N,15.08,Intrinsic factor antibody,National payment amount
+2026,86341,,20260101,N,23.57,Islet cell antibody,National payment amount
+2026,86343,,20260101,N,12.46,Leukocyte histamine release,National payment amount
+2026,86344,,20260101,N,10.39,Leukocyte phagocytosis,National payment amount
+2026,86352,,20260101,N,135.86,Cell function assay w/stim,National payment amount
+2026,86353,,20260101,N,49.03,Lymphocyte transformation,National payment amount
+2026,86355,,20260101,N,37.73,B cells total count,National payment amount
+2026,86356,,20260101,N,26.78,Mononuclear cell antigen,National payment amount
+2026,86357,,20260101,N,37.73,Nk cells total count,National payment amount
+2026,86359,,20260101,N,37.73,T cells total count,National payment amount
+2026,86360,,20260101,N,46.98,T cell absolute count/ratio,National payment amount
+2026,86361,,20260101,N,26.78,T cell absolute count,National payment amount
+2026,86362,,20260101,N,12.05,Mog-igg1 antb cba each,National payment amount
+2026,86363,,20260101,N,37.73,Mog-igg1 antb flo cytmtry ea,National payment amount
+2026,86364,,20260101,N,11.53,Tiss trnsgltmnase ea ig clas,National payment amount
+2026,86366,,20260101,N,18.40,Muscle-specific kinase antb,National payment amount
+2026,86367,,20260101,N,77.78,Stem cells total count,National payment amount
+2026,86376,,20260101,N,14.55,Microsomal antibody each,National payment amount
+2026,86381,,20260101,N,25.45,Mitochondrial antibody each,National payment amount
+2026,86382,,20260101,N,16.91,Neutralization test viral,National payment amount
+2026,86384,,20260101,N,13.61,Nitroblue tetrazolium dye,National payment amount
+2026,86386,,20260101,N,21.78,Nuclear matrix protein 22,National payment amount
+2026,86386,QW,20260101,N,21.78,Nuclear matrix protein 22,National payment amount
+2026,86403,,20260101,N,11.54,Particle agglut antbdy scrn,National payment amount
+2026,86406,,20260101,N,10.64,Particle agglut antbdy titr,National payment amount
+2026,86408,,20260101,N,42.13,Neutrlzg antb sarscov2 scr,National payment amount
+2026,86409,,20260101,N,79.61,Neutrlzg antb sarscov2 titer,National payment amount
+2026,86413,,20260101,N,51.43,Sars-cov-2 antb quantitative,National payment amount
+2026,86430,,20260101,N,6.14,Rheumatoid factor test qual,National payment amount
+2026,86431,,20260101,N,5.67,Rheumatoid factor quant,National payment amount
+2026,86480,,20260101,N,61.98,Tb test cell immun measure,National payment amount
+2026,86481,,20260101,N,100.00,Tb ag response t-cell susp,National payment amount
+2026,86581,,20260101,N,92.03,Strptcs pneum antb serot ia,National payment amount
+2026,86590,,20260101,N,12.66,Streptokinase antibody,National payment amount
+2026,86592,,20260101,N,4.27,Syphilis test non-trep qual,National payment amount
+2026,86593,,20260101,N,4.40,Syphilis test non-trep quant,National payment amount
+2026,86596,,20260101,N,12.05,Voltage-gtd ca chnl antb ea,National payment amount
+2026,86602,,20260101,N,10.18,Antinomyces antibody,National payment amount
+2026,86603,,20260101,N,12.87,Adenovirus antibody,National payment amount
+2026,86606,,20260101,N,15.05,Aspergillus antibody,National payment amount
+2026,86609,,20260101,N,12.88,Bacterium antibody,National payment amount
+2026,86611,,20260101,N,10.18,Bartonella antibody,National payment amount
+2026,86612,,20260101,N,12.90,Blastomyces antibody,National payment amount
+2026,86615,,20260101,N,13.19,Bordetella antibody,National payment amount
+2026,86617,,20260101,N,15.49,Lyme disease antibody,National payment amount
+2026,86618,,20260101,N,17.03,Lyme disease antibody,National payment amount
+2026,86618,QW,20260101,N,17.03,Lyme disease antibody,National payment amount
+2026,86619,,20260101,N,13.38,Borrelia antibody,National payment amount
+2026,86622,,20260101,N,8.93,Brucella antibody,National payment amount
+2026,86625,,20260101,N,13.12,Campylobacter antibody,National payment amount
+2026,86628,,20260101,N,12.01,Candida antibody,National payment amount
+2026,86631,,20260101,N,11.82,Chlamydia antibody,National payment amount
+2026,86632,,20260101,N,12.68,Chlamydia igm antibody,National payment amount
+2026,86635,,20260101,N,11.47,Coccidioides antibody,National payment amount
+2026,86638,,20260101,N,12.12,Q fever antibody,National payment amount
+2026,86641,,20260101,N,14.41,Cryptococcus antibody,National payment amount
+2026,86644,,20260101,N,14.39,Cmv antibody,National payment amount
+2026,86645,,20260101,N,16.85,Cmv antibody igm,National payment amount
+2026,86648,,20260101,N,15.21,Diphtheria antibody,National payment amount
+2026,86651,,20260101,N,13.19,Encephalitis californ antbdy,National payment amount
+2026,86652,,20260101,N,13.19,Encephaltis east eqne anbdy,National payment amount
+2026,86653,,20260101,N,13.19,Encephaltis st louis antbody,National payment amount
+2026,86654,,20260101,N,13.19,Encephaltis west eqne antbdy,National payment amount
+2026,86658,,20260101,N,13.03,Enterovirus antibody,National payment amount
+2026,86663,,20260101,N,13.12,Epstein-barr antibody,National payment amount
+2026,86664,,20260101,N,15.29,Epstein-barr nuclear antigen,National payment amount
+2026,86665,,20260101,N,18.14,Epstein-barr capsid vca,National payment amount
+2026,86666,,20260101,N,10.18,Ehrlichia antibody,National payment amount
+2026,86668,,20260101,N,14.16,Francisella tularensis,National payment amount
+2026,86671,,20260101,N,12.25,Fungus nes antibody,National payment amount
+2026,86674,,20260101,N,14.72,Giardia lamblia antibody,National payment amount
+2026,86677,,20260101,N,16.85,Helicobacter pylori antibody,National payment amount
+2026,86682,,20260101,N,13.01,Helminth antibody,National payment amount
+2026,86684,,20260101,N,15.84,Hemophilus influenza antibdy,National payment amount
+2026,86687,,20260101,N,9.09,Htlv-i antibody,National payment amount
+2026,86688,,20260101,N,14.00,Htlv-ii antibody,National payment amount
+2026,86689,,20260101,N,19.35,Htlv/hiv confirmj antibody,National payment amount
+2026,86692,,20260101,N,17.16,Hepatitis delta agent antbdy,National payment amount
+2026,86694,,20260101,N,14.39,Herpes simplex nes antbdy,National payment amount
+2026,86695,,20260101,N,13.19,Herpes simplex type 1 test,National payment amount
+2026,86696,,20260101,N,19.35,Herpes simplex type 2 test,National payment amount
+2026,86698,,20260101,N,13.79,Histoplasma antibody,National payment amount
+2026,86701,,20260101,N,8.89,Hiv-1antibody,National payment amount
+2026,86701,QW,20260101,N,8.89,Hiv-1antibody,National payment amount
+2026,86702,,20260101,N,13.52,Hiv-2 antibody,National payment amount
+2026,86703,,20260101,N,13.71,Hiv-1/hiv-2 1 result antbdy,National payment amount
+2026,86704,,20260101,N,12.05,Hep b core antibody total,National payment amount
+2026,86705,,20260101,N,11.77,Hep b core antibody igm,National payment amount
+2026,86706,,20260101,N,10.74,Hep b surface antibody,National payment amount
+2026,86707,,20260101,N,11.57,Hepatitis be antibody,National payment amount
+2026,86708,,20260101,N,12.39,Hepatitis a antibody,National payment amount
+2026,86709,,20260101,N,11.26,Hepatitis a igm antibody,National payment amount
+2026,86710,,20260101,N,13.55,Influenza virus antibody,National payment amount
+2026,86711,,20260101,N,16.89,John cunningham antibody,National payment amount
+2026,86713,,20260101,N,15.30,Legionella antibody,National payment amount
+2026,86717,,20260101,N,12.25,Leishmania antibody,National payment amount
+2026,86720,,20260101,N,16.20,Leptospira antibody,National payment amount
+2026,86723,,20260101,N,13.19,Listeria monocytogenes,National payment amount
+2026,86727,,20260101,N,12.87,Lymph choriomeningitis ab,National payment amount
+2026,86732,,20260101,N,15.00,Mucormycosis antibody,National payment amount
+2026,86735,,20260101,N,13.05,Mumps antibody,National payment amount
+2026,86738,,20260101,N,13.24,Mycoplasma antibody,National payment amount
+2026,86741,,20260101,N,13.19,Neisseria meningitidis,National payment amount
+2026,86744,,20260101,N,15.99,Nocardia antibody,National payment amount
+2026,86747,,20260101,N,15.03,Parvovirus antibody,National payment amount
+2026,86750,,20260101,N,13.19,Malaria antibody,National payment amount
+2026,86753,,20260101,N,12.39,Protozoa antibody nos,National payment amount
+2026,86756,,20260101,N,15.89,Respiratory virus antibody,National payment amount
+2026,86757,,20260101,N,19.35,Rickettsia antibody,National payment amount
+2026,86759,,20260101,N,18.23,Rotavirus antibody,National payment amount
+2026,86762,,20260101,N,14.39,Rubella antibody,National payment amount
+2026,86765,,20260101,N,12.88,Rubeola antibody,National payment amount
+2026,86768,,20260101,N,13.19,Salmonella antibody,National payment amount
+2026,86769,,20260101,N,42.13,Sars-cov-2 covid-19 antibody,National payment amount
+2026,86769,QW,20260101,N,42.13,Sars-cov-2 covid-19 antibody,National payment amount
+2026,86771,,20260101,N,24.48,Shigella antibody,National payment amount
+2026,86774,,20260101,N,14.80,Tetanus antibody,National payment amount
+2026,86777,,20260101,N,14.39,Toxoplasma antibody,National payment amount
+2026,86778,,20260101,N,14.41,Toxoplasma antibody igm,National payment amount
+2026,86780,,20260101,N,13.24,Treponema pallidum,National payment amount
+2026,86780,QW,20260101,N,13.24,Treponema pallidum,National payment amount
+2026,86784,,20260101,N,12.56,Trichinella antibody,National payment amount
+2026,86787,,20260101,N,12.88,Varicella-zoster antibody,National payment amount
+2026,86788,,20260101,N,16.85,West nile virus ab igm,National payment amount
+2026,86789,,20260101,N,14.39,West nile virus antibody,National payment amount
+2026,86790,,20260101,N,12.88,Virus antibody nos,National payment amount
+2026,86793,,20260101,N,13.19,Yersinia antibody,National payment amount
+2026,86794,,20260101,N,16.85,Zika virus igm antibody,National payment amount
+2026,86800,,20260101,N,15.91,Thyroglobulin antibody,National payment amount
+2026,86803,,20260101,N,14.27,Hepatitis c ab test,National payment amount
+2026,86803,QW,20260101,N,14.27,Hepatitis c ab test,National payment amount
+2026,86804,,20260101,N,15.49,Hep c ab test confirm,National payment amount
+2026,86805,,20260101,N,189.51,Lymphocytotoxicity assay,National payment amount
+2026,86806,,20260101,N,47.59,Lymphocytotoxicity assay,National payment amount
+2026,86807,,20260101,N,78.65,Cytotoxic antibody screening,National payment amount
+2026,86808,,20260101,N,29.68,Cytotoxic antibody screening,National payment amount
+2026,86812,,20260101,N,25.81,Hla typing a b or c,National payment amount
+2026,86813,,20260101,N,58.00,Hla typing a b or c,National payment amount
+2026,86816,,20260101,N,30.17,Hla typing dr/dq,National payment amount
+2026,86817,,20260101,N,106.14,Hla typing dr/dq,National payment amount
+2026,86821,,20260101,N,36.56,Lymphocyte culture mixed,National payment amount
+2026,86825,,20260101,N,109.49,Hla x-math non-cytotoxic,National payment amount
+2026,86826,,20260101,N,36.53,Hla x-match noncytotoxc addl,National payment amount
+2026,86828,,20260101,N,64.19,Hla class i&ii antibody qual,National payment amount
+2026,86829,,20260101,N,64.19,Hla class i/ii antibody qual,National payment amount
+2026,86830,,20260101,N,95.52,Hla class i phenotype qual,National payment amount
+2026,86831,,20260101,N,81.88,Hla class ii phenotype qual,National payment amount
+2026,86832,,20260101,N,323.75,Hla class i high defin qual,National payment amount
+2026,86833,,20260101,N,325.80,Hla class ii high defin qual,National payment amount
+2026,86834,,20260101,N,357.56,Hla class i semiquant panel,National payment amount
+2026,86835,,20260101,N,322.96,Hla class ii semiquant panel,National payment amount
+2026,86850,,20260101,N,9.77,Rbc antibody screen,National payment amount
+2026,86880,,20260101,N,5.39,Coombs test direct,National payment amount
+2026,86885,,20260101,N,5.72,Coombs test indirect qual,National payment amount
+2026,86886,,20260101,N,5.18,Coombs test indirect titer,National payment amount
+2026,86900,,20260101,N,2.99,Blood typing serologic abo,National payment amount
+2026,86901,,20260101,N,2.99,Blood typing serologic rh(d),National payment amount
+2026,86902,,20260101,N,6.35,Blood type antigen donor ea,National payment amount
+2026,86904,,20260101,N,16.34,Blood typing patient serum,National payment amount
+2026,86905,,20260101,N,3.83,Blood typing rbc antigens,National payment amount
+2026,86906,,20260101,N,7.75,Bld typing serologic rh phnt,National payment amount
+2026,86940,,20260101,N,8.77,Hemolysins/agglutinins auto,National payment amount
+2026,86941,,20260101,N,12.11,Hemolysins/agglutinins,National payment amount
+2026,87003,,20260101,N,16.84,Small animal inoculation,National payment amount
+2026,87015,,20260101,N,6.68,Specimen infect agnt concntj,National payment amount
+2026,87040,,20260101,N,10.32,Blood culture for bacteria,National payment amount
+2026,87045,,20260101,N,9.44,Feces culture aerobic bact,National payment amount
+2026,87046,,20260101,N,9.44,Stool cultr aerobic bact ea,National payment amount
+2026,87070,,20260101,N,8.62,Culture othr specimn aerobic,National payment amount
+2026,87071,,20260101,N,9.89,Culture aerobic quant other,National payment amount
+2026,87073,,20260101,N,9.66,Culture bacteria anaerobic,National payment amount
+2026,87075,,20260101,N,9.47,Cultr bacteria except blood,National payment amount
+2026,87076,,20260101,N,8.08,Culture anaerobe ident each,National payment amount
+2026,87077,,20260101,N,8.08,Culture aerobic identify,National payment amount
+2026,87077,QW,20260101,N,8.08,Culture aerobic identify,National payment amount
+2026,87081,,20260101,N,6.63,Culture screen only,National payment amount
+2026,87084,,20260101,N,27.07,Culture of specimen by kit,National payment amount
+2026,87086,,20260101,N,8.07,Urine culture/colony count,National payment amount
+2026,87088,,20260101,N,8.09,Urine bacteria culture,National payment amount
+2026,87101,,20260101,N,7.71,Skin fungi culture,National payment amount
+2026,87102,,20260101,N,8.41,Fungus isolation culture,National payment amount
+2026,87103,,20260101,N,20.46,Blood fungus culture,National payment amount
+2026,87106,,20260101,N,10.32,Fungi identification yeast,National payment amount
+2026,87107,,20260101,N,10.32,Fungi identification mold,National payment amount
+2026,87109,,20260101,N,15.39,Mycoplasma,National payment amount
+2026,87110,,20260101,N,19.60,Chlamydia culture,National payment amount
+2026,87116,,20260101,N,10.80,Mycobacteria culture,National payment amount
+2026,87118,,20260101,N,14.61,Mycobacteric identification,National payment amount
+2026,87140,,20260101,N,5.57,Culture type immunofluoresc,National payment amount
+2026,87143,,20260101,N,12.52,Culture typing glc/hplc,National payment amount
+2026,87147,,20260101,N,5.18,Culture type immunologic,National payment amount
+2026,87149,,20260101,N,20.05,Dna/rna direct probe,National payment amount
+2026,87150,,20260101,N,35.09,Dna/rna amplified probe,National payment amount
+2026,87152,,20260101,N,7.74,Culture type pulse field gel,National payment amount
+2026,87153,,20260101,N,115.36,Dna/rna sequencing,National payment amount
+2026,87154,,20260101,N,218.06,Cul typ id bld pthgn 6+ trgt,National payment amount
+2026,87158,,20260101,N,7.74,Culture typing added method,National payment amount
+2026,87164,,20260101,N,10.74,Dark field exam spec collj,National payment amount
+2026,87166,,20260101,N,11.30,Dark field exam w/o collj,National payment amount
+2026,87168,,20260101,N,4.27,Macroscopic exam arthropod,National payment amount
+2026,87169,,20260101,N,4.31,Macroscopic exam parasite,National payment amount
+2026,87172,,20260101,N,4.27,Pinworm exam,National payment amount
+2026,87176,,20260101,N,5.88,Tissue homogenization cultr,National payment amount
+2026,87177,,20260101,N,8.90,Ova and parasites smears,National payment amount
+2026,87181,,20260101,N,4.75,Sc std agar dilution per agt,National payment amount
+2026,87182,,20260101,L,0.00,Sc std carbapenemase nzm det,Local contractor pricing / no national rate
+2026,87183,,20260101,N,35.09,Sc std carbapenem resist gen,National payment amount
+2026,87184,,20260101,N,7.48,Sc std disk method per plate,National payment amount
+2026,87185,,20260101,N,4.75,Sc std enzyme detcj per nzm,National payment amount
+2026,87186,,20260101,N,8.65,Sc std microdil/agar dil,National payment amount
+2026,87187,,20260101,N,40.17,Sc std microdil/agar mlc,National payment amount
+2026,87188,,20260101,N,6.64,Sc std macrobroth dil meth,National payment amount
+2026,87190,,20260101,N,7.31,Sc std myobacteria prop meth,National payment amount
+2026,87197,,20260101,N,15.02,Serum bactericidal titer,National payment amount
+2026,87205,,20260101,N,4.27,Smear gram stain,National payment amount
+2026,87206,,20260101,N,5.39,Smear fluorescent/acid stai,National payment amount
+2026,87207,,20260101,N,5.99,Smear special stain,National payment amount
+2026,87209,,20260101,N,17.98,Smear complex stain,National payment amount
+2026,87210,,20260101,N,5.82,Smear wet mount saline/ink,National payment amount
+2026,87210,QW,20260101,N,5.82,Smear wet mount saline/ink,National payment amount
+2026,87220,,20260101,N,4.27,Tissue exam for fungi,National payment amount
+2026,87230,,20260101,N,19.74,Toxin/antitoxin asy tiss cul,National payment amount
+2026,87250,,20260101,N,19.56,Virus inoculate eggs/animal,National payment amount
+2026,87252,,20260101,N,26.07,Virus inoculation tissue,National payment amount
+2026,87253,,20260101,N,20.20,Virus inoculate tissue addl,National payment amount
+2026,87254,,20260101,N,19.56,Virus inoculation shell via,National payment amount
+2026,87255,,20260101,N,33.86,Genet virus isolate hsv,National payment amount
+2026,87260,,20260101,N,14.43,Adenovirus ag if,National payment amount
+2026,87265,,20260101,N,11.98,Pertussis ag if,National payment amount
+2026,87267,,20260101,N,13.42,Enterovirus antibody dfa,National payment amount
+2026,87269,,20260101,N,13.61,Giardia ag if,National payment amount
+2026,87270,,20260101,N,11.98,Chlamydia trachomatis ag if,National payment amount
+2026,87271,,20260101,N,13.42,Cytomegalovirus dfa,National payment amount
+2026,87272,,20260101,N,11.98,Cryptosporidium ag if,National payment amount
+2026,87273,,20260101,N,11.98,Herpes simplex 2 ag if,National payment amount
+2026,87274,,20260101,N,11.98,Herpes simplex 1 ag if,National payment amount
+2026,87275,,20260101,N,12.25,Influenza b ag if,National payment amount
+2026,87276,,20260101,N,16.07,Influenza a ag if,National payment amount
+2026,87278,,20260101,N,15.60,Legion pneumophilia ag if,National payment amount
+2026,87279,,20260101,N,16.43,Parainfluenza ag if,National payment amount
+2026,87280,,20260101,N,13.42,Respiratory syncytial ag if,National payment amount
+2026,87281,,20260101,N,11.98,Pneumocystis carinii ag if,National payment amount
+2026,87283,,20260101,N,60.80,Rubeola ag if,National payment amount
+2026,87285,,20260101,N,12.18,Treponema pallidum ag if,National payment amount
+2026,87290,,20260101,N,13.42,Varicella zoster ag if,National payment amount
+2026,87299,,20260101,N,16.10,Antibody detection nos if,National payment amount
+2026,87300,,20260101,N,11.98,Ag detection polyval if,National payment amount
+2026,87301,,20260101,N,11.98,Adenovirus ag ia,National payment amount
+2026,87305,,20260101,N,11.98,Aspergillus ag ia,National payment amount
+2026,87320,,20260101,N,15.00,Chlmyd trach ag ia,National payment amount
+2026,87324,,20260101,N,11.98,Clostridium ag ia,National payment amount
+2026,87327,,20260101,N,13.42,Cryptococcus neoform ag ia,National payment amount
+2026,87328,,20260101,N,13.82,Cryptosporidium ag ia,National payment amount
+2026,87329,,20260101,N,11.98,Giardia ag ia,National payment amount
+2026,87332,,20260101,N,11.98,Cytomegalovirus ag ia,National payment amount
+2026,87335,,20260101,N,12.66,E coli 0157 ag ia,National payment amount
+2026,87336,,20260101,N,16.00,Entamoeb hist dispr ag ia,National payment amount
+2026,87337,,20260101,N,11.98,Entamoeb hist group ag ia,National payment amount
+2026,87338,,20260101,N,14.38,Hpylori stool ag ia,National payment amount
+2026,87338,QW,20260101,N,14.38,Hpylori stool ag ia,National payment amount
+2026,87339,,20260101,N,16.00,H pylori ag ia,National payment amount
+2026,87340,,20260101,N,10.33,Hepatitis b surface ag ia,National payment amount
+2026,87341,,20260101,N,10.33,Hep b surface ag neutrlzj ia,National payment amount
+2026,87350,,20260101,N,11.53,Hepatitis be ag ia,National payment amount
+2026,87380,,20260101,N,18.36,Hepatitis delta agent ag ia,National payment amount
+2026,87385,,20260101,N,13.25,Histoplasma capsul ag ia,National payment amount
+2026,87389,,20260101,N,24.08,Hiv-1 ag w/hiv-1&-2 ab ag ia,National payment amount
+2026,87389,QW,20260101,N,24.08,Hiv-1 ag w/hiv-1&-2 ab ag ia,National payment amount
+2026,87390,,20260101,N,24.06,Hiv-1 ag ia,National payment amount
+2026,87391,,20260101,N,21.90,Hiv-2 ag ia,National payment amount
+2026,87400,,20260101,N,14.13,Influenza a/b each ag ia,National payment amount
+2026,87400,QW,20260101,N,14.13,Influenza a/b each ag ia,National payment amount
+2026,87420,,20260101,N,13.91,Resp syncytial virus ag ia,National payment amount
+2026,87420,QW,20260101,N,13.91,Resp syncytial virus ag ia,National payment amount
+2026,87425,,20260101,N,11.98,Rotavirus ag ia,National payment amount
+2026,87426,,20260101,N,35.33,Sarscov coronavirus ag ia,National payment amount
+2026,87426,QW,20260101,N,35.33,Sarscov coronavirus ag ia,National payment amount
+2026,87427,,20260101,N,11.98,Shiga-like toxin ag ia,National payment amount
+2026,87428,,20260101,N,70.29,Sarscov & inf vir a&b ag ia,National payment amount
+2026,87428,QW,20260101,N,70.29,Sarscov & inf vir a&b ag ia,National payment amount
+2026,87430,,20260101,N,16.81,Strep a ag ia,National payment amount
+2026,87430,QW,20260101,N,16.81,Strep a ag ia,National payment amount
+2026,87449,,20260101,N,11.98,Nos each organism ag ia,National payment amount
+2026,87449,QW,20260101,N,11.98,Nos each organism ag ia,National payment amount
+2026,87451,,20260101,N,10.51,Polyvalent mult org ea ag ia,National payment amount
+2026,87467,,20260101,N,25.32,Hepatitis b surface ag quan,National payment amount
+2026,87468,,20260101,N,35.09,Anaplsma phgcytophlm amp prb,National payment amount
+2026,87469,,20260101,N,35.09,Babesia microti amp prb,National payment amount
+2026,87471,,20260101,N,35.09,Bartonella dna amp probe,National payment amount
+2026,87472,,20260101,N,42.84,Bartonella dna quant,National payment amount
+2026,87475,,20260101,N,20.05,Lyme dis dna dir probe,National payment amount
+2026,87476,,20260101,N,35.09,Lyme dis dna amp probe,National payment amount
+2026,87478,,20260101,N,35.09,Borrelia miyamotoi amp prb,National payment amount
+2026,87480,,20260101,N,20.05,Candida dna dir probe,National payment amount
+2026,87481,,20260101,N,35.09,Candida dna amp probe,National payment amount
+2026,87482,,20260101,N,55.74,Candida dna quant,National payment amount
+2026,87483,,20260101,N,416.78,Cns dna amp probe type 12-25,National payment amount
+2026,87484,,20260101,N,35.09,Ehrlicha chaffeensis amp prb,National payment amount
+2026,87485,,20260101,N,20.05,Chlmyd pneum dna dir probe,National payment amount
+2026,87486,,20260101,N,35.09,Chlmyd pneum dna amp probe,National payment amount
+2026,87487,,20260101,N,42.84,Chlmyd pneum dna quant,National payment amount
+2026,87490,,20260101,N,22.75,Chlmyd trach dna dir probe,National payment amount
+2026,87491,,20260101,N,35.09,Chlmyd trach dna amp probe,National payment amount
+2026,87491,QW,20260101,N,35.09,Chlmyd trach dna amp probe,National payment amount
+2026,87492,,20260101,N,53.47,Chlmyd trach dna quant,National payment amount
+2026,87493,,20260101,N,37.27,C diff amplified probe,National payment amount
+2026,87494,,20260101,N,70.18,Chlmy trch&neisra gonor mult,National payment amount
+2026,87494,QW,20260101,N,70.18,Chlmy trch&neisra gonor mult,National payment amount
+2026,87495,,20260101,N,30.03,Cytomeg dna dir probe,National payment amount
+2026,87496,,20260101,N,35.09,Cytomeg dna amp probe,National payment amount
+2026,87497,,20260101,N,42.84,Cytomeg dna quant,National payment amount
+2026,87498,,20260101,N,35.09,Enterovirus probe&revrs trns,National payment amount
+2026,87500,,20260101,N,35.09,Vanomycin dna amp probe,National payment amount
+2026,87501,,20260101,N,51.31,Influenza dna amp prob 1+,National payment amount
+2026,87502,,20260101,N,95.80,Influenza dna amp probe,National payment amount
+2026,87502,QW,20260101,N,95.80,Influenza dna amp probe,National payment amount
+2026,87503,,20260101,N,29.22,Influenza dna amp prob addl,National payment amount
+2026,87505,,20260101,N,128.29,Nfct agent detection gi,National payment amount
+2026,87506,,20260101,N,262.99,Iadna-dna/rna probe tq 6-11,National payment amount
+2026,87507,,20260101,N,416.78,Iadna-dna/rna probe tq 12-25,National payment amount
+2026,87510,,20260101,N,20.05,Gardner vag dna dir probe,National payment amount
+2026,87511,,20260101,N,35.09,Gardner vag dna amp probe,National payment amount
+2026,87512,,20260101,N,41.76,Gardner vag dna quant,National payment amount
+2026,87513,,20260101,N,35.09,H pylri clrthmcn rst amp prb,National payment amount
+2026,87516,,20260101,N,35.09,Hepatitis b dna amp probe,National payment amount
+2026,87517,,20260101,N,42.84,Hepatitis b dna quant,National payment amount
+2026,87520,,20260101,N,31.22,Hepatitis c rna dir probe,National payment amount
+2026,87521,,20260101,N,35.09,Hepatitis c probe&rvrs trnsc,National payment amount
+2026,87521,QW,20260101,N,35.09,Hepatitis c probe&rvrs trnsc,National payment amount
+2026,87522,,20260101,N,42.84,Hepatitis c revrs trnscrpj,National payment amount
+2026,87523,,20260101,N,42.84,Hepatitis d quantification,National payment amount
+2026,87525,,20260101,N,29.80,Hepatitis g dna dir probe,National payment amount
+2026,87526,,20260101,N,39.26,Hepatitis g dna amp probe,National payment amount
+2026,87527,,20260101,N,41.76,Hepatitis g dna quant,National payment amount
+2026,87528,,20260101,N,20.05,Hsv dna dir probe,National payment amount
+2026,87529,,20260101,N,35.09,Hsv dna amp probe,National payment amount
+2026,87530,,20260101,N,42.84,Hsv dna quant,National payment amount
+2026,87531,,20260101,N,58.00,Hhv-6 dna dir probe,National payment amount
+2026,87532,,20260101,N,35.09,Hhv-6 dna amp probe,National payment amount
+2026,87533,,20260101,N,41.76,Hhv-6 dna quant,National payment amount
+2026,87534,,20260101,N,21.92,Hiv-1 dna dir probe,National payment amount
+2026,87535,,20260101,N,35.09,Hiv-1 probe&reverse trnscrpj,National payment amount
+2026,87536,,20260101,N,85.10,Hiv-1 quant&revrse trnscrpj,National payment amount
+2026,87537,,20260101,N,21.92,Hiv-2 dna dir probe,National payment amount
+2026,87538,,20260101,N,35.09,Hiv-2 probe&revrse trnscripj,National payment amount
+2026,87539,,20260101,N,58.62,Hiv-2 quant&revrse trnscripj,National payment amount
+2026,87540,,20260101,N,20.05,Legion pneumo dna dir prob,National payment amount
+2026,87541,,20260101,N,35.09,Legion pneumo dna amp prob,National payment amount
+2026,87542,,20260101,N,41.76,Legion pneumo dna quant,National payment amount
+2026,87550,,20260101,N,20.05,Mycobacteria dna dir probe,National payment amount
+2026,87551,,20260101,N,48.24,Mycobacteria dna amp probe,National payment amount
+2026,87552,,20260101,N,42.84,Mycobacteria dna quant,National payment amount
+2026,87555,,20260101,N,26.88,M.tuberculo dna dir probe,National payment amount
+2026,87556,,20260101,N,41.68,M.tuberculo dna amp probe,National payment amount
+2026,87557,,20260101,N,42.84,M.tuberculo dna quant,National payment amount
+2026,87560,,20260101,N,27.29,M.avium-intra dna dir prob,National payment amount
+2026,87561,,20260101,N,35.09,M.avium-intra dna amp prob,National payment amount
+2026,87562,,20260101,N,42.84,M.avium-intra dna quant,National payment amount
+2026,87563,,20260101,N,35.09,M. genitalium amp probe,National payment amount
+2026,87563,QW,20260101,N,35.09,M. genitalium amp probe,National payment amount
+2026,87564,,20260101,N,76.77,Mtb rifampin rst amp prb tq,National payment amount
+2026,87580,,20260101,N,20.05,M.pneumon dna dir probe,National payment amount
+2026,87581,,20260101,N,35.09,M.pneumon dna amp probe,National payment amount
+2026,87582,,20260101,N,302.62,M.pneumon dna quant,National payment amount
+2026,87590,,20260101,N,26.88,N.gonorrhoeae dna dir prob,National payment amount
+2026,87591,,20260101,N,35.09,N.gonorrhoeae dna amp prob,National payment amount
+2026,87591,QW,20260101,N,35.09,N.gonorrhoeae dna amp prob,National payment amount
+2026,87592,,20260101,N,42.84,N.gonorrhoeae dna quant,National payment amount
+2026,87593,,20260101,N,51.31,Orthopoxvirus amp prb each,National payment amount
+2026,87594,,20260101,N,35.09,Pneumcysts jirovecii amp prb,National payment amount
+2026,87623,,20260101,N,35.09,Hpv low-risk types,National payment amount
+2026,87624,,20260101,N,35.09,Hpv hi-risk typ pooled rslt,National payment amount
+2026,87625,,20260101,N,40.55,Hpv types 16 & 18 only,National payment amount
+2026,87626,,20260101,N,70.20,Hpv sep hi-rsk typ&pool rslt,National payment amount
+2026,87627,,20260101,N,679.77,Jt spc pthgn&rx rsist gen26+,National payment amount
+2026,87631,,20260101,N,142.63,Resp virus 3-5 targets,National payment amount
+2026,87631,QW,20260101,N,142.63,Resp virus 3-5 targets,National payment amount
+2026,87632,,20260101,N,218.06,Resp virus 6-11 targets,National payment amount
+2026,87633,,20260101,N,416.78,Resp virus 12-25 targets,National payment amount
+2026,87633,QW,20260101,N,416.78,Resp virus 12-25 targets,National payment amount
+2026,87634,,20260101,N,70.20,Rsv dna/rna amp probe,National payment amount
+2026,87634,QW,20260101,N,70.20,Rsv dna/rna amp probe,National payment amount
+2026,87635,,20260101,N,51.31,Sars-cov-2 covid-19 amp prb,National payment amount
+2026,87635,QW,20260101,N,51.31,Sars-cov-2 covid-19 amp prb,National payment amount
+2026,87636,,20260101,N,142.63,Sarscov2 & inf a&b amp prb,National payment amount
+2026,87636,QW,20260101,N,142.63,Sarscov2 & inf a&b amp prb,National payment amount
+2026,87637,,20260101,N,142.63,Sarscov2&inf a&b&rsv amp prb,National payment amount
+2026,87637,QW,20260101,N,142.63,Sarscov2&inf a&b&rsv amp prb,National payment amount
+2026,87638,,20260515,L,0.00,Iadna dna/rna rubeola measls,Local contractor pricing / no national rate
+2026,87640,,20260101,N,35.09,Staph a dna amp probe,National payment amount
+2026,87641,,20260101,N,35.09,Mr-staph dna amp probe,National payment amount
+2026,87650,,20260101,N,20.05,Strep a dna dir probe,National payment amount
+2026,87650,QW,20260101,N,20.05,Strep a dna dir probe,National payment amount
+2026,87651,,20260101,N,35.09,Strep a dna amp probe,National payment amount
+2026,87651,QW,20260101,N,35.09,Strep a dna amp probe,National payment amount
+2026,87652,,20260101,N,41.76,Strep a dna quant,National payment amount
+2026,87653,,20260101,N,35.09,Strep b dna amp probe,National payment amount
+2026,87660,,20260101,N,20.05,Trichomonas vagin dir probe,National payment amount
+2026,87661,,20260101,N,35.09,Trichomonas vaginalis amplif,National payment amount
+2026,87662,,20260101,N,51.31,Zika virus dna/rna amp probe,National payment amount
+2026,87797,,20260101,N,30.03,Detect agent nos dna dir,National payment amount
+2026,87798,,20260101,N,35.09,Detect agent nos dna amp,National payment amount
+2026,87798,QW,20260701,N,35.09,Detect agent nos dna amp,National payment amount
+2026,87799,,20260101,N,42.84,Detect agent nos dna quant,National payment amount
+2026,87800,,20260101,N,43.67,Detect agnt mult dna direc,National payment amount
+2026,87801,,20260101,N,70.20,Detect agnt mult dna ampli,National payment amount
+2026,87801,QW,20260101,N,70.20,Detect agnt mult dna ampli,National payment amount
+2026,87802,,20260101,N,12.73,Strep b assay w/optic,National payment amount
+2026,87803,,20260101,N,16.00,Clostridium toxin a w/optic,National payment amount
+2026,87804,,20260101,N,16.55,Influenza assay w/optic,National payment amount
+2026,87804,QW,20260101,N,16.55,Influenza assay w/optic,National payment amount
+2026,87806,,20260101,N,32.77,Hiv ag w/hiv1&2 antb w/optic,National payment amount
+2026,87806,QW,20260101,N,32.77,Hiv ag w/hiv1&2 antb w/optic,National payment amount
+2026,87807,,20260101,N,13.10,Rsv assay w/optic,National payment amount
+2026,87807,QW,20260101,N,13.10,Rsv assay w/optic,National payment amount
+2026,87808,,20260101,N,15.29,Trichomonas assay w/optic,National payment amount
+2026,87808,QW,20260101,N,15.29,Trichomonas assay w/optic,National payment amount
+2026,87809,,20260101,N,21.76,Adenovirus assay w/optic,National payment amount
+2026,87809,QW,20260101,N,21.76,Adenovirus assay w/optic,National payment amount
+2026,87810,,20260101,N,35.29,Chlmyd trach assay w/optic,National payment amount
+2026,87811,,20260101,N,41.38,Sars-cov-2 covid19 w/optic,National payment amount
+2026,87811,QW,20260101,N,41.38,Sars-cov-2 covid19 w/optic,National payment amount
+2026,87812,,20260101,N,74.48,Sarscov2&inf typ a&b w/optic,National payment amount
+2026,87812,QW,20260101,N,74.48,Sarscov2&inf typ a&b w/optic,National payment amount
+2026,87850,,20260101,N,24.56,N. gonorrhoeae assay w/optic,National payment amount
+2026,87880,,20260101,N,16.53,Strep a assay w/optic,National payment amount
+2026,87880,QW,20260101,N,16.53,Strep a assay w/optic,National payment amount
+2026,87899,,20260101,N,16.07,Agent nos assay w/optic,National payment amount
+2026,87899,QW,20260101,N,16.07,Agent nos assay w/optic,National payment amount
+2026,87900,,20260101,N,130.35,Phenotype infect agent drug,National payment amount
+2026,87901,,20260101,N,257.45,Nfct agt gntyp alys hiv1 rev,National payment amount
+2026,87902,,20260101,N,257.45,Nfct agt gntyp alys hep c,National payment amount
+2026,87903,,20260101,N,488.66,Phenotype dna hiv w/culture,National payment amount
+2026,87904,,20260101,N,26.07,Phenotype dna hiv w/clt add,National payment amount
+2026,87905,,20260101,N,12.22,Ia nzmtc actv oth/thn virus,National payment amount
+2026,87905,QW,20260101,N,12.22,Ia nzmtc actv oth/thn virus,National payment amount
+2026,87906,,20260101,N,128.73,Nfct agt gntyp alys hiv1,National payment amount
+2026,87910,,20260101,N,257.45,Nfct agt gntyp alys cmv,National payment amount
+2026,87912,,20260101,N,257.45,Nfct agt gntyp alys hep b,National payment amount
+2026,87913,,20260101,N,257.45,Nfct agt gntyp alys sarscov2,National payment amount
+2026,88130,,20260101,N,17.98,Sex chromatin identification,National payment amount
+2026,88140,,20260101,N,7.99,Sex chromatin identification,National payment amount
+2026,88142,,20260101,N,20.26,Cytopath c/v thin layer,National payment amount
+2026,88143,,20260101,N,23.04,Cytopath c/v thin layer redo,National payment amount
+2026,88147,,20260101,N,50.56,Cytopath c/v automated,National payment amount
+2026,88148,,20260101,N,18.54,Cytopath c/v auto rescreen,National payment amount
+2026,88150,,20260101,N,18.54,Cytopath c/v manual,National payment amount
+2026,88152,,20260101,N,27.64,Cytopath c/v auto redo,National payment amount
+2026,88153,,20260101,N,24.03,Cytopath c/v redo,National payment amount
+2026,88155,,20260101,N,14.65,Cytopath c/v index add-on,National payment amount
+2026,88164,,20260101,N,18.54,Cytopath tbs c/v manual,National payment amount
+2026,88165,,20260101,N,42.22,Cytopath tbs c/v redo,National payment amount
+2026,88166,,20260101,N,18.54,Cytopath tbs c/v auto redo,National payment amount
+2026,88167,,20260101,N,18.54,Cytopath tbs c/v select,National payment amount
+2026,88174,,20260101,N,25.37,Cytopath c/v auto in fluid,National payment amount
+2026,88175,,20260101,N,26.61,Cytopath c/v auto fluid redo,National payment amount
+2026,88230,,20260101,N,116.49,Tissue culture lymphocyte,National payment amount
+2026,88233,,20260101,N,140.73,Tissue culture skin/biopsy,National payment amount
+2026,88235,,20260101,N,150.30,Tissue culture placenta,National payment amount
+2026,88237,,20260101,N,143.75,Tissue culture bone marrow,National payment amount
+2026,88239,,20260101,N,147.52,Tissue culture tumor,National payment amount
+2026,88240,,20260101,N,13.07,Cell cryopreserve/storage,National payment amount
+2026,88241,,20260101,N,12.09,Frozen cell preparation,National payment amount
+2026,88245,,20260101,N,173.17,Chromosome analysis 20-25,National payment amount
+2026,88248,,20260101,N,173.17,Chromosome analysis 50-100,National payment amount
+2026,88249,,20260101,N,173.17,Chromosome analysis 100,National payment amount
+2026,88261,,20260101,N,264.34,Chromosome analysis 5,National payment amount
+2026,88262,,20260101,N,125.49,Chromosome analysis 15-20,National payment amount
+2026,88263,,20260101,N,150.29,Chromosome analysis 45,National payment amount
+2026,88264,,20260101,N,144.61,Chromosome analysis 20-25,National payment amount
+2026,88267,,20260101,N,188.57,Chromosome analys placenta,National payment amount
+2026,88269,,20260101,N,173.66,Chromosome analys amniotic,National payment amount
+2026,88271,,20260101,N,21.42,Cytogenetics dna probe,National payment amount
+2026,88272,,20260101,N,40.70,Cytogenetics 3-5,National payment amount
+2026,88273,,20260101,N,34.81,Cytogenetics 10-30,National payment amount
+2026,88274,,20260101,N,42.38,Cytogenetics 25-99,National payment amount
+2026,88275,,20260101,N,51.19,Cytogenetics 100-300,National payment amount
+2026,88280,,20260101,N,33.47,Chromosome karyotype study,National payment amount
+2026,88283,,20260101,N,68.60,Chromosome banding study,National payment amount
+2026,88285,,20260101,N,26.91,Chromosome count additional,National payment amount
+2026,88289,,20260101,N,34.43,Chromosome study additional,National payment amount
+2026,88371,,20260101,N,22.23,Protein western blot tissue,National payment amount
+2026,88372,,20260101,N,26.22,Protein analysis w/probe,National payment amount
+2026,88720,,20260101,N,5.02,Bilirubin total transcut,National payment amount
+2026,88738,,20260101,N,5.02,Hgb quant transcutaneous,National payment amount
+2026,88740,,20260101,N,9.37,Transcutaneous carboxyhb,National payment amount
+2026,88741,,20260101,N,9.37,Transcutaneous methb,National payment amount
+2026,89050,,20260101,N,4.72,Body fluid cell count,National payment amount
+2026,89051,,20260101,N,5.60,Body fluid cell count,National payment amount
+2026,89055,,20260101,N,4.27,Leukocyte assessment fecal,National payment amount
+2026,89060,,20260101,N,7.33,Exam synovial fluid crystals,National payment amount
+2026,89125,,20260101,N,5.88,Specimen fat stain,National payment amount
+2026,89160,,20260101,N,4.85,Exam feces for meat fibers,National payment amount
+2026,89190,,20260101,N,5.79,Nasal smear for eosinophils,National payment amount
+2026,89300,,20260101,N,9.84,Semen analysis w/huhner,National payment amount
+2026,89300,QW,20260101,N,9.84,Semen analysis w/huhner,National payment amount
+2026,89310,,20260101,N,8.61,Semen analysis w/count,National payment amount
+2026,89320,,20260101,N,12.31,Semen anal vol/count/mot,National payment amount
+2026,89321,,20260101,N,12.05,Semen anal sperm detection,National payment amount
+2026,89321,QW,20260101,N,12.05,Semen anal sperm detection,National payment amount
+2026,89322,,20260101,N,15.50,Semen anal strict criteria,National payment amount
+2026,89325,,20260101,N,10.67,Sperm antibody test,National payment amount
+2026,89329,,20260101,N,19.59,Sperm evaluation test,National payment amount
+2026,89330,,20260101,N,10.38,Evaluation cervical mucus,National payment amount
+2026,89331,,20260101,N,19.59,Retrograde ejaculation anal,National payment amount
+2026,G0027,,20260101,N,6.50,Semen analysis,National payment amount
+2026,G0103,,20260101,N,19.31,Psa screening,National payment amount
+2026,G0123,,20260101,N,20.26,Screen cerv/vag thin layer,National payment amount
+2026,G0143,,20260101,N,27.05,"Scr c/v cyto,thinlayer,rescr",National payment amount
+2026,G0144,,20260101,N,43.97,"Scr c/v cyto,thinlayer,rescr",National payment amount
+2026,G0145,,20260101,N,26.49,"Scr c/v cyto,thinlayer,rescr",National payment amount
+2026,G0147,,20260101,N,18.54,"Scr c/v cyto, automated sys",National payment amount
+2026,G0148,,20260101,N,31.94,"Scr c/v cyto, autosys, rescr",National payment amount
+2026,G0306,,20260101,N,7.77,Cbc/diffwbc w/o platelet,National payment amount
+2026,G0307,,20260101,N,6.47,Cbc without platelet,National payment amount
+2026,G0327,,20260101,L,0.00,Colon ca scrn;bld-bsd biomrk,Local contractor pricing / no national rate
+2026,G0328,,20260101,N,18.05,Fecal blood scrn immunoassay,National payment amount
+2026,G0328,QW,20260101,N,18.05,Fecal blood scrn immunoassay,National payment amount
+2026,G0432,,20260101,N,19.57,Eia hiv-1/hiv-2 screen,National payment amount
+2026,G0433,,20260101,N,18.29,Elisa hiv-1/hiv-2 screen,National payment amount
+2026,G0433,QW,20260101,N,18.29,Elisa hiv-1/hiv-2 screen,National payment amount
+2026,G0435,,20260101,N,11.98,Oral hiv-1/hiv-2 screen,National payment amount
+2026,G0471,,20260101,N,11.34,Ven blood coll snf/hha,National payment amount
+2026,G0472,,20260101,N,46.35,Hep c screen high risk/other,National payment amount
+2026,G0472,QW,20260101,N,46.35,Hep c screen high risk/other,National payment amount
+2026,G0475,,20260101,N,24.08,Hiv combination assay,National payment amount
+2026,G0475,QW,20260101,N,24.08,Hiv combination assay,National payment amount
+2026,G0476,,20260101,N,35.09,Hpv combo assay ca screen,National payment amount
+2026,G0480,,20260101,N,114.43,Drug test def 1-7 classes,National payment amount
+2026,G0481,,20260101,N,156.59,Drug test def 8-14 classes,National payment amount
+2026,G0482,,20260101,N,198.74,Drug test def 15-21 classes,National payment amount
+2026,G0483,,20260101,N,246.92,Drug test def 22+ classes,National payment amount
+2026,G0499,,20260101,N,28.27,Hepb screen high risk indiv,National payment amount
+2026,G0567,,20260101,N,35.09,Screening hep c detect,National payment amount
+2026,G0567,QW,20260101,N,35.09,Screening hep c detect,National payment amount
+2026,G0659,,20260101,N,62.14,Drug test def simple all cl,National payment amount
+2026,G9143,,20260101,N,120.72,Warfarin respon genetic test,National payment amount
+2026,P2028,,20260101,N,4.95,Cephalin floculation test,National payment amount
+2026,P2029,,20260101,N,4.95,Congo red blood test,National payment amount
+2026,P2031,,20260101,N,4.95,Hair analysis,National payment amount
+2026,P2033,,20260101,N,4.95,Blood thymol turbidity,National payment amount
+2026,P2038,,20260101,N,4.95,Blood mucoprotein,National payment amount
+2026,P3000,,20260101,N,18.54,Screen pap by tech w md supv,National payment amount
+2026,P9612,,20260101,N,9.34,Catheterize for urine spec,National payment amount
+2026,P9615,,20260101,N,9.34,Urine specimen collect mult,National payment amount
+2026,Q0111,,20260101,N,18.54,Wet mounts/ w preparations,National payment amount
+2026,Q0112,,20260101,N,5.83,Potassium hydroxide preps,National payment amount
+2026,Q0113,,20260101,N,4.27,Pinworm examinations,National payment amount
+2026,Q0114,,20260101,N,9.74,Fern test,National payment amount
+2026,Q0115,,20260101,N,25.00,Post-coital mucous exam,National payment amount
+2026,U0001,,20260101,N,35.92,2019-ncov diagnostic p,National payment amount
+2026,U0002,,20260101,N,51.31,Covid-19 lab test non-cdc,National payment amount
+2026,U0002,QW,20260101,N,51.31,Covid-19 lab test non-cdc,National payment amount
