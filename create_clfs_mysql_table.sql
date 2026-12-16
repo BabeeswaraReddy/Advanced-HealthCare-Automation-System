@@ -23,6 +23,9 @@ CREATE TABLE IF NOT EXISTS cms_data.cms_clfs_fee_schedule (
     extended_long_description TEXT NULL,
     source_file          VARCHAR(255) NOT NULL,
     loaded_at            TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    fee_schedule_program ENUM('CLFS', 'PFS') NOT NULL DEFAULT 'CLFS',
+    pfs_qpp_indicator    CHAR(1) NOT NULL DEFAULT '',
+    pfs_source_fields    JSON NULL,
 
     PRIMARY KEY (
         procedure_code,
@@ -30,7 +33,9 @@ CREATE TABLE IF NOT EXISTS cms_data.cms_clfs_fee_schedule (
         mdcr_fee_schd_id,
         pcd_modifier,
         procedure_fee_year,
-        effective_date
+        effective_date,
+        fee_schedule_program,
+        pfs_qpp_indicator
     ),
     KEY ix_clfs_carrier_schedule (mdcr_carrier_id, mdcr_fee_schd_id, procedure_fee_year),
     CONSTRAINT ck_clfs_prices_nonnegative CHECK (

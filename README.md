@@ -10,6 +10,8 @@ The table also includes the carrier, fee-schedule ID, and type-code columns from
 - `upgrade_clfs_mysql_table.sql` adds the preprocessing columns to the earlier eight-column table without deleting its rows.
 - `load_clfs_to_mysql.py` validates, normalizes, and upserts CMS rows.
 - `PUF_CLFS_CY2026_Q4V1.csv` is the preferred source because it includes the long descriptions.
+- `extend_cms_table_for_pfs.sql` extends the existing table for PFALL27A; it does not create a second table.
+- `load_pfs_to_existing_mysql_table.py` streams and loads physician-fee data in 5,000-row batches.
 
 ## Create or upgrade the table
 
@@ -26,6 +28,16 @@ python load_clfs_to_mysql.py --host localhost --port 3306 --source PUF_CLFS_CY20
 ```
 
 The load is repeatable: matching records are updated instead of duplicated.
+
+## Load the physician fee schedule into the same table
+
+Run `extend_cms_table_for_pfs.sql` once in MySQL Workbench, then run:
+
+```powershell
+python load_pfs_to_existing_mysql_table.py --source "C:\Users\irala\Downloads\pfrev27a\PFALL27A.txt" --host localhost --port 3306 --database cms_data --user Bunny --password "YOUR_PASSWORD"
+```
+
+The 2027 physician file has 17 fields per record. Its shared pricing fields are loaded into the existing columns; all 17 original fields are preserved in `pfs_source_fields` JSON. No new table is created.
 
 ## Verify
 
