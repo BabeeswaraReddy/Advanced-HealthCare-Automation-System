@@ -1,34 +1,45 @@
-# CMS CLFS data loader
+# CMS CLFS MySQL preprocessing project
 
-This project loads the CMS Clinical Laboratory Fee Schedule (CLFS) public-use
-file into a local SQLite database and produces portable output files.
+This project preprocesses the CMS Clinical Laboratory Fee Schedule (CLFS) public-use file and loads it into MySQL. It retains all nine CMS fields available in the expanded CSV: year, HCPCS, modifier, effective date, indicator, rate, short description, long description, and extended long description.
 
-## Requirements
+The table also includes the carrier, fee-schedule ID, and type-code columns from the sample fee-schedule layout.
 
-- Python 3.10 or later
-- No third-party packages
+## Files
 
-## Run
+- `create_clfs_mysql_table.sql` creates the `cms_data` schema and full table for a new database.
+- `upgrade_clfs_mysql_table.sql` adds the preprocessing columns to the earlier eight-column table without deleting its rows.
+- `load_clfs_to_mysql.py` validates, normalizes, and upserts CMS rows.
+- `PUF_CLFS_CY2026_Q4V1.csv` is the preferred source because it includes the long descriptions.
 
-```powershell
-& "$env:LOCALAPPDATA\Programs\Python\Python313\python.exe" .\cms_clfs_loader.py
-```
+## Create or upgrade the table
 
-The command creates these local files:
+In MySQL Workbench, connect to `Bunny@localhost:3306` and execute one script:
 
-- `cms_clfs.db` — SQLite database with the `cms_clfs_rate` table and
-  `vw_cms_clfs_rate` view.
-- `output/cms_clfs_rates.csv` — clean, query-ready rate table.
-- `output/cms_clfs_summary.json` — record counts and output schema.
+- New database/table: `create_clfs_mysql_table.sql`
+- Existing eight-column table: `upgrade_clfs_mysql_table.sql`
 
-Generated files are excluded by `.gitignore`, so source code can be committed
-without committing derived database/output artifacts.
-
-## Custom paths
+## Install and load
 
 ```powershell
-& "$env:LOCALAPPDATA\Programs\Python\Python313\python.exe" .\cms_clfs_loader.py `
-  --source .\PUF_CLFS_CY2026_Q4V1.txt `
-  --database .\cms_clfs.db `
-  --output-dir .\output
+python -m pip install mysql-connector-python
+python load_clfs_to_mysql.py --host localhost --port 3306 --source PUF_CLFS_CY2026_Q4V1.csv --carrier-id 01112 --fee-schedule-id 05 --database cms_data --user Bunny --password "YOUR_PASSWORD"
 ```
+
+The load is repeatable: matching records are updated instead of duplicated.
+
+## Verify
+
+```sql
+SELECT COUNT(*) AS total_rows
+FROM cms_data.cms_clfs_fee_schedule;
+
+SELECT procedure_code, pcd_modifier, effective_date, fee_schd_price,
+       pricing_indicator, short_description, long_description
+FROM cms_data.cms_clfs_fee_schedule
+ORDER BY procedure_code
+LIMIT 20;
+```
+
+## GitHub notes
+
+Commit the SQL scripts, Python loader, README, and `.gitignore`. Do not commit passwords, MySQL connection settings, or local database files. Review CMS and AMA licensing before publishing source data or description fields to a public repository.
