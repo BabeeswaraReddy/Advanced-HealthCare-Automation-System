@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import getpass
 import os
 from datetime import datetime
 from decimal import Decimal
@@ -34,11 +35,29 @@ def find_data_start(lines: list[str]) -> tuple[int, str]:
     raise ValueError("The CMS CLFS header (YEAR~HCPCS~...) was not found.")
 
 
-def read_clfs_rows(source: Path, carrier_id: str, schedule_id: str, type_code: str):
-    lines = source.read_text(encoding="utf-8-sig").splitlines()
+def normalize_column_name(value: str) -> str:
+    return "_".join(value.strip().upper().split())
+
+
+def read_clfs_rows(
+    source: Path,
+    carrier_id: str,
+    schedule_id: str,
+    type_code: str,
+    expected_year: int | None = None,
+):
+    try:
+        text = source.read_text(encoding="utf-8-sig")
+    except UnicodeDecodeError:
+        text = source.read_text(encoding="cp1252")
+
+    lines = text.splitlines()
     header_index, delimiter = find_data_start(lines)
     reader = csv.DictReader(lines[header_index:], delimiter=delimiter)
-    columns = {field.strip() for field in reader.fieldnames or []}
+    if not reader.fieldnames:
+        raise ValueError("The CMS CLFS source file has no column header.")
+    reader.fieldnames = [normalize_column_name(field) for field in reader.fieldnames]
+    columns = set(reader.fieldnames)
     missing = REQUIRED_COLUMNS - columns
     if missing:
         raise ValueError(f"Required columns missing: {sorted(missing)}")
@@ -53,12 +72,24 @@ def read_clfs_rows(source: Path, carrier_id: str, schedule_id: str, type_code: s
             indicator = row["INDICATOR"].strip().upper()
             if indicator not in {"N", "L"}:
                 raise ValueError(f"unexpected INDICATOR {indicator!r}")
+            hcpcs = row["HCPCS"].strip().upper()
+            year = int(row["YEAR"].strip())
+            if expected_year is not None and year != expected_year:
+                raise ValueError(f"expected year {expected_year}, found {year}")
+            if len(hcpcs) != 5 or not hcpcs.isalnum():
+                raise ValueError(f"invalid HCPCS code {hcpcs!r}")
+            if effective_date.year != year:
+                raise ValueError(
+                    f"YEAR/EFF_DATE mismatch: {year} vs {effective_date:%Y%m%d}"
+                )
+            if rate < 0:
+                raise ValueError(f"negative RATE {rate}")
             yield (
-                row["HCPCS"].strip().upper(),       # procedure_code
+                hcpcs,                                # procedure_code
                 carrier_id,                           # mdcr_carrier_id
                 schedule_id,                          # mdcr_fee_schd_id
                 row["MOD"].strip().upper(),          # pcd_modifier
-                int(row["YEAR"].strip()),            # procedure_fee_year
+                year,                                 # procedure_fee_year
                 effective_date,                        # effective_date
                 indicator,                             # pricing_indicator
                 rate,                                 # fee_schd_price
@@ -66,7 +97,7 @@ def read_clfs_rows(source: Path, carrier_id: str, schedule_id: str, type_code: s
                 type_code,                            # fee_schd_type_code
                 row["SHORTDESC"].strip(),            # short_description
                 (row.get("LONGDESC") or "").strip() or None,
-                (row.get("EXTENDEDLONGDESC") or "").strip() or None,
+                (row.get("EXTENDED_LONGDESC") or "").strip() or None,
                 source.name,                          # source_file
             )
         except (KeyError, ValueError, ArithmeticError) as exc:
@@ -99,6 +130,7 @@ def main() -> None:
     parser.add_argument("--carrier-id", required=True, help="Example: 01112")
     parser.add_argument("--fee-schedule-id", required=True, help="Example: 05")
     parser.add_argument("--type-code", default="R", help="Default: R")
+    parser.add_argument("--expected-year", type=int, help="Reject source rows outside this year.")
     parser.add_argument("--host", default=os.getenv("MYSQL_HOST", "localhost"))
     parser.add_argument("--port", type=int, default=int(os.getenv("MYSQL_PORT", "3306")))
     parser.add_argument("--database", default=os.getenv("MYSQL_DATABASE"))
@@ -106,8 +138,12 @@ def main() -> None:
     parser.add_argument("--password", default=os.getenv("MYSQL_PASSWORD"))
     args = parser.parse_args()
 
-    if not all((args.database, args.user, args.password)):
-        parser.error("Provide --database, --user, and --password, or set MYSQL_DATABASE, MYSQL_USER, MYSQL_PASSWORD.")
+    if not args.database or not args.user:
+        parser.error("Provide --database and --user, or set MYSQL_DATABASE and MYSQL_USER.")
+    if not args.password:
+        args.password = getpass.getpass("MySQL password: ")
+    if not args.password:
+        parser.error("A MySQL password is required.")
     if len(args.carrier_id) > 5 or len(args.fee_schedule_id) > 2 or len(args.type_code) != 1:
         parser.error("carrier-id must be at most 5 characters; fee-schedule-id at most 2; type-code exactly 1.")
 
@@ -116,7 +152,15 @@ def main() -> None:
     except ImportError as exc:
         raise SystemExit("Install the MySQL driver first: python -m pip install mysql-connector-python") from exc
 
-    records = list(read_clfs_rows(Path(args.source), args.carrier_id, args.fee_schedule_id, args.type_code))
+    records = list(
+        read_clfs_rows(
+            Path(args.source),
+            args.carrier_id,
+            args.fee_schedule_id,
+            args.type_code,
+            args.expected_year,
+        )
+    )
     connection = mysql.connector.connect(
         host=args.host, port=args.port, database=args.database,
         user=args.user, password=args.password,
