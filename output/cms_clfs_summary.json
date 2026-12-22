@@ -1,0 +1,18 @@
+{
+  "database": "cms_clfs.db",
+  "total_records": 2243,
+  "records_by_indicator": {
+    "L": 118,
+    "N": 2125
+  },
+  "output_columns": [
+    "year",
+    "hcpcs",
+    "modifier",
+    "effective_date",
+    "indicator",
+    "rate",
+    "short_description",
+    "pricing_type"
+  ]
+}
